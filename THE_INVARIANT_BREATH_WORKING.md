@@ -1,6 +1,6 @@
 # The Invariant Breath — Working Atlas
 
-Status: 27/486 examined; 3/54 comparative studies completed.
+Status: 36/486 examined; 4/54 comparative studies completed.
 
 Source: [Selected Atlas](THE_54_BEST_EXAMPLES_01-54.md), blob 745d576ac7543d9c9398a383e204947ee7709b96. Canonical reference: [The 54](THE_54_CONTROL.md).
 
@@ -3233,116 +3233,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** A small epithelial wound regains a continuous surface barrier
 - **TCP:** Repair × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A locally disrupted surface barrier.
+- **Y:** A restored continuous surface barrier.
+- **X → Y:** Discontinuity → Restored continuity.
+- **Operative Centre:** A local breach is repaired so that the required continuity stands restored.
+- **Underlined sentence:** A small epithelial <u>wound regains a continuous surface barrier</u>
+- **Candidate invariant breath:** wound regains a continuous surface barrier
+- **Review / uncertainty:** The restoration of continuity is foregrounded.
 
 #### 28.2 — Mathematics
 
 - **Original:** A mistaken numerical entry is replaced by the correct value under a specified constraint.
 - **TCP:** Repair × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A numerical entry failing the required constraint.
+- **Y:** A corrected entry satisfying that constraint.
+- **X → Y:** Incorrect determination → Corrected determination.
+- **Operative Centre:** A particular numerical misfit is resolved through its replacement by the required value.
+- **Underlined sentence:** A <u>mistaken</u> numerical entry <u>is replaced by the correct value under a specified constraint</u>.
+- **Candidate invariant breath:** mistaken … is replaced by the correct value under a specified constraint
+- **Review / uncertainty:** The criterion of correctness is explicit.
 
 #### 28.3 — Music
 
 - **Original:** A wrong accidental is corrected at one decisive note in a score.
 - **TCP:** Repair × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A score containing a locally incorrect accidental.
+- **Y:** A score with the decisive note correctly specified.
+- **X → Y:** Local musical misfit → Corrected musical determination.
+- **Operative Centre:** The fault at one decisive musical point is corrected.
+- **Underlined sentence:** A <u>wrong</u> accidental <u>is corrected at one decisive note</u> in a score.
+- **Candidate invariant breath:** wrong … is corrected at one decisive note
+- **Review / uncertainty:** The decisive local point is explicit.
 
 #### 28.4 — Visual art
 
 - **Original:** A misplaced mark is corrected to restore the intended contour.
 - **TCP:** Repair × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A contour compromised by a misplaced mark.
+- **Y:** The intended contour restored.
+- **X → Y:** Local misfit → Restored determination.
+- **Operative Centre:** Correction at the point of misfit restores the intended form.
+- **Underlined sentence:** A <u>misplaced</u> mark <u>is corrected to restore</u> the <u>intended</u> contour.
+- **Candidate invariant breath:** misplaced … is corrected to restore … intended
+- **Review / uncertainty:** The intended contour supplies the criterion.
 
 #### 28.5 — Narrative
 
 - **Original:** A mistaken date in a confession is corrected.
 - **TCP:** Repair × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A confession containing an incorrect date.
+- **Y:** A confession with that date correctly established.
+- **X → Y:** Mistaken determination → Corrected determination.
+- **Operative Centre:** A particular factual error is replaced by its correct determination.
+- **Underlined sentence:** A <u>mistaken date</u> in a confession <u>is corrected</u>.
+- **Candidate invariant breath:** mistaken date … is corrected
+- **Review / uncertainty:** The correct date itself is unspecified.
 
 #### 28.6 — Architecture
 
 - **Original:** A wrongly positioned support is reset.
 - **TCP:** Repair × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A support occupying an incorrect position.
+- **Y:** A support restored to its proper position.
+- **X → Y:** Misplacement → Correct placement.
+- **Operative Centre:** A particular positional fault is resolved through the restoration of proper placement.
+- **Underlined sentence:** A <u>wrongly positioned</u> support <u>is reset</u>.
+- **Candidate invariant breath:** wrongly positioned … is reset
+- **Review / uncertainty:** The intended position is implicit.
 
 #### 28.7 — Social
 
 - **Original:** A false claim about one person's availability is corrected.
 - **TCP:** Repair × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An incorrect determination of someone's availability.
+- **Y:** A corrected determination of their availability.
+- **X → Y:** False assertion → Corrected assertion.
+- **Operative Centre:** A particular misrepresentation is corrected so that the sound determination stands in its place.
+- **Underlined sentence:** A <u>false claim</u> about one person's availability <u>is corrected</u>.
+- **Candidate invariant breath:** false claim … is corrected
+- **Review / uncertainty:** The corrected claim is unspecified.
 
 #### 28.8 — Perception
 
 - **Original:** An illusion's local mistaken boundary is corrected by added depth information.
 - **TCP:** Repair × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A perceptually misidentified boundary.
+- **Y:** A correctly apprehended boundary.
+- **X → Y:** Perceptual misfit → Corrected perception.
+- **Operative Centre:** A local error in perceptual organisation is resolved through the corrected determination of a boundary.
+- **Underlined sentence:** An illusion's <u>local mistaken boundary is corrected</u> by added depth information.
+- **Candidate invariant breath:** local mistaken boundary is corrected
+- **Review / uncertainty:** Additional depth information supplies the means; the result is the corrected boundary itself.
 
 #### 28.9 — Computation
 
 - **Original:** A bad constant is corrected in source code.
 - **TCP:** Repair × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Source code containing an incorrect constant.
+- **Y:** Source code containing the corrected constant.
+- **X → Y:** Incorrect specification → Corrected specification.
+- **Operative Centre:** A particular fault in the code is resolved through its corrected specification.
+- **Underlined sentence:** A <u>bad constant is corrected</u> in source code.
+- **Candidate invariant breath:** bad constant is corrected
+- **Review / uncertainty:** The criterion and corrected value are implicit.
 
 #### Cell 28 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. wound regains a continuous surface barrier | 2. mistaken … is replaced by the correct value under a specified constraint | 3. wrong … is corrected at one decisive note | 4. misplaced … is corrected to restore … intended | 5. mistaken date … is corrected | 6. wrongly positioned … is reset | 7. false claim … is corrected | 8. local mistaken boundary is corrected | 9. bad constant is corrected
+- **Shared structural movement:** … what is wrong becomes set right …
+- **Differences / missing evidence:** Mistaken, wrong, misplaced, false and bad articulate a misfit relative to a criterion. Regains, corrected, restore and reset speak the accomplished fit. The criterion or exact corrected determination may be implicit. Repair often speaks both X and Y explicitly.
+- **Consolidated recognition:** Set right. The required fit stands restored at the point of misfit. Compare Cell 01 (identity), Cell 10 (access), Cell 19 (connection) and Cell 28 (correction), all Focal × Standing. Provisional examination; canonical assignments unchanged.
 
 ---
 
