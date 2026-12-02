@@ -1,6 +1,6 @@
 # The Invariant Breath — Working Atlas
 
-Status: 18/486 examined; 2/54 comparative studies completed.
+Status: 27/486 examined; 3/54 comparative studies completed.
 
 Source: [Selected Atlas](THE_54_BEST_EXAMPLES_01-54.md), blob 745d576ac7543d9c9398a383e204947ee7709b96. Canonical reference: [The 54](THE_54_CONTROL.md).
 
@@ -2160,116 +2160,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** A mycorrhizal fungus establishes a functional interface inside a plant root cell
 - **TCP:** Relating × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Fungus and root cell without an established interface.
+- **Y:** Fungus and root cell definitely connected through an interface.
+- **X → Y:** Unestablished connection → Established connection.
+- **Operative Centre:** A definite point of connection becomes established between two living structures.
+- **Underlined sentence:** A mycorrhizal fungus <u>establishes a functional interface inside</u> a plant root cell
+- **Candidate invariant breath:** establishes a functional interface inside
+- **Review / uncertainty:** The achievement is read as establishment of the interface rather than the subsequent exchange it enables.
 
 #### 19.2 — Mathematics
 
 - **Original:** A designated map sends an element to one uniquely specified image.
 - **TCP:** Relating × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An element whose corresponding image is undetermined.
+- **Y:** An element definitely related to its specified image.
+- **X → Y:** Undetermined correspondence → Established correspondence.
+- **Operative Centre:** A definite correspondence becomes established between an element and its image.
+- **Underlined sentence:** A designated map <u>sends an element to one uniquely specified image</u>.
+- **Candidate invariant breath:** sends an element to one uniquely specified image
+- **Review / uncertainty:** X is implicit; the map specifies the correspondence rather than a temporal change in the element.
 
 #### 19.3 — Music
 
 - **Original:** A bass note is established as the destination of a suspended upper voice.
 - **TCP:** Relating × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A suspended voice whose destination is undetermined.
+- **Y:** A suspended voice with a definitely established destination.
+- **X → Y:** Undetermined destination → Established bearing.
+- **Operative Centre:** The suspended voice acquires a definite bearing upon its destination.
+- **Underlined sentence:** A bass note <u>is established as the destination of</u> a suspended upper voice.
+- **Candidate invariant breath:** is established as the destination of
+- **Review / uncertainty:** The governing achievement is establishment of the musical bearing rather than identification of the bass note in isolation.
 
 #### 19.4 — Visual art
 
 - **Original:** A drawn line attaches unambiguously to one depicted figure.
 - **TCP:** Relating × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A line whose attachment is undetermined.
+- **Y:** A line definitely attached to one figure.
+- **X → Y:** Unresolved attachment → Definite attachment.
+- **Operative Centre:** A particular connection becomes unambiguously established.
+- **Underlined sentence:** A drawn line <u>attaches unambiguously to one</u> depicted figure.
+- **Candidate invariant breath:** attaches unambiguously to one
+- **Review / uncertainty:** The attachment is the achieved determination.
 
 #### 19.5 — Narrative
 
 - **Original:** A pronoun is definitively attached to the person it denotes.
 - **TCP:** Relating × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A pronoun whose referent is undetermined.
+- **Y:** A pronoun definitely attached to its referent.
+- **X → Y:** Unresolved reference → Established reference.
+- **Operative Centre:** A referring expression acquires its definite connection to what it denotes.
+- **Underlined sentence:** A pronoun <u>is definitively attached to</u> the person <u>it denotes</u>.
+- **Candidate invariant breath:** is definitively attached to … it denotes
+- **Review / uncertainty:** The sentence foregrounds the established reference.
 
 #### 19.6 — Architecture
 
 - **Original:** A beam's end acquires a definite seat at a column.
 - **TCP:** Relating × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A beam end without an established structural connection.
+- **Y:** A beam end with a definite seating at a column.
+- **X → Y:** Unestablished attachment → Established attachment.
+- **Operative Centre:** A definite structural connection becomes established at the meeting of two members.
+- **Underlined sentence:** A beam's end <u>acquires a definite seat at</u> a column.
+- **Candidate invariant breath:** acquires a definite seat at
+- **Review / uncertainty:** The reading foregrounds seating rather than load-bearing effects.
 
 #### 19.7 — Social
 
 - **Original:** Two people settle where a message is directed.
 - **TCP:** Relating × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A message whose destination is undetermined.
+- **Y:** A message with a definitely established destination.
+- **X → Y:** Undetermined direction → Established direction.
+- **Operative Centre:** The message acquires a definite bearing upon its destination.
+- **Underlined sentence:** Two people <u>settle where</u> a message <u>is directed</u>.
+- **Candidate invariant breath:** settle where … is directed
+- **Review / uncertainty:** Although the sentence uses settle, the assigned reading foregrounds the determination of the message's bearing, not the discharge of the discussion itself.
 
 #### 19.8 — Perception
 
 - **Original:** A pointing gesture acquires one definite visual referent.
 - **TCP:** Relating × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A gesture whose referent is undetermined.
+- **Y:** A gesture definitely connected to what it indicates.
+- **X → Y:** Unresolved reference → Established reference.
+- **Operative Centre:** A pointing gesture becomes definitely related to the particular thing it indicates.
+- **Underlined sentence:** A pointing gesture <u>acquires one definite visual referent</u>.
+- **Candidate invariant breath:** acquires one definite visual referent
+- **Review / uncertainty:** The achievement resides in the established connection.
 
 #### 19.9 — Computation
 
 - **Original:** A symbolic reference resolves to its exact target object.
 - **TCP:** Relating × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A symbolic reference whose target is unresolved.
+- **Y:** A symbolic reference definitely connected to its target.
+- **X → Y:** Unresolved reference → Established correspondence.
+- **Operative Centre:** The connection between a referring symbol and its particular target becomes definite.
+- **Underlined sentence:** A symbolic reference <u>resolves to its exact target</u> object.
+- **Candidate invariant breath:** resolves to its exact target
+- **Review / uncertainty:** Compare resolves as in Cell 01; here the governing movement is reference to a target.
 
 #### Cell 19 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. establishes a functional interface inside | 2. sends an element to one uniquely specified image | 3. is established as the destination of | 4. attaches unambiguously to one | 5. is definitively attached to … it denotes | 6. acquires a definite seat at | 7. settle where … is directed | 8. acquires one definite visual referent | 9. resolves to its exact target
+- **Shared structural movement:** … becomes definitely connected to …
+- **Differences / missing evidence:** The same verb resolves occurs in Cell 01 and Cell 19; resolves as speaks identity, whereas resolves to speaks connection in these examples. The Nature and Social examples retain their noted alternative emphases. Some opening conditions are implicit.
+- **Consolidated recognition:** This bears on that. A definite connection stands established. Compare Cell 01 (identity) and Cell 10 (access), all sharing Focal × Standing. The invariant breath resides in the intelligible conjunction, not isolated words. Provisional examination; canonical assignments unchanged.
 
 ---
 
