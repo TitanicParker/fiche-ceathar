@@ -1,6 +1,6 @@
 # The Invariant Breath — Working Atlas
 
-Status: 378/486 examined; 42/54 comparative studies completed.
+Status: 432/486 examined; 48/54 comparative studies completed.
 
 Source: [Selected Atlas](THE_54_BEST_EXAMPLES_01-54.md), blob 745d576ac7543d9c9398a383e204947ee7709b96. Canonical reference: [The 54](THE_54_CONTROL.md).
 
@@ -847,116 +847,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** Two migrating fronts meet and form a measurable compositional gradient
 - **TCP:** Differentiation × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Separate compositional fronts
+- **Y:** A measurable gradient between fronts
+- **X → Y:** Separate compositional fronts → A measurable gradient between fronts
+- **Operative Centre:** Compositional difference becomes determinate through the gradient joining the fronts.
+- **Underlined sentence:** Two migrating fronts <u>meet and form a measurable compositional gradient</u>
+- **Candidate invariant breath:** meet and form a measurable compositional gradient
+- **Review / uncertainty:** No formerly privileged norm is stated; Release is weakly evidenced.
 
 #### 08.2 — Mathematics
 
 - **Original:** Two quantities are compared by a ratio after rejecting one as the privileged unit.
 - **TCP:** Differentiation × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Comparison governed by one privileged unit
+- **Y:** Ratio-based comparison without that privilege
+- **X → Y:** Comparison governed by one privileged unit → Ratio-based comparison without that privilege
+- **Operative Centre:** Difference becomes determinate through proportion independent of a compulsory standard.
+- **Underlined sentence:** Two quantities <u>are compared by a ratio after rejecting one as the privileged unit</u>.
+- **Candidate invariant breath:** are compared by a ratio after rejecting one as the privileged unit
+- **Review / uncertainty:** A ratio still has an ordered denominator; rejecting privilege does not eliminate direction.
 
 #### 08.3 — Music
 
 - **Original:** Two drummers compare timing deviations without one drummer being assumed the perfect metronome.
 - **TCP:** Differentiation × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Timing comparison governed by one drummer as norm
+- **Y:** Comparative timing differences without that norm
+- **X → Y:** Timing comparison governed by one drummer as norm → Comparative timing differences without that norm
+- **Operative Centre:** Timing differences acquire comparative standing beyond the assumption of a perfect drummer.
+- **Underlined sentence:** Two drummers <u>compare timing deviations without one drummer being assumed the perfect metronome</u>.
+- **Candidate invariant breath:** compare timing deviations without one drummer being assumed the perfect metronome
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 08.4 — Visual art
 
 - **Original:** Two colour gradients become comparable without declaring one the neutral standard.
 - **TCP:** Differentiation × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Comparison governed by one neutral standard
+- **Y:** Comparability without a privileged gradient
+- **X → Y:** Comparison governed by one neutral standard → Comparability without a privileged gradient
+- **Operative Centre:** Colour differences become determinate through comparison without an imposed neutral baseline.
+- **Underlined sentence:** Two colour gradients <u>become comparable without declaring one the neutral standard</u>.
+- **Candidate invariant breath:** become comparable without declaring one the neutral standard
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 08.5 — Narrative
 
 - **Original:** Rival narrators are compared without letting one version define normality.
 - **TCP:** Differentiation × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Comparison governed by one narrative as normal
+- **Y:** Comparative distinctions without that normative privilege
+- **X → Y:** Comparison governed by one narrative as normal → Comparative distinctions without that normative privilege
+- **Operative Centre:** Narrative differences acquire comparative standing beyond one version's authority.
+- **Underlined sentence:** Rival narrators <u>are compared without letting one version define normality</u>.
+- **Candidate invariant breath:** are compared without letting one version define normality
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 08.6 — Architecture
 
 - **Original:** Two façades are assessed by relative proportions without a dominant reference style.
 - **TCP:** Differentiation × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Assessment governed by a dominant style
+- **Y:** Proportional distinctions without stylistic privilege
+- **X → Y:** Assessment governed by a dominant style → Proportional distinctions without stylistic privilege
+- **Operative Centre:** Architectural differences become determinate through relative proportion independent of a dominant style.
+- **Underlined sentence:** Two façades <u>are assessed by relative proportions without a dominant reference style</u>.
+- **Candidate invariant breath:** are assessed by relative proportions without a dominant reference style
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 08.7 — Social
 
 - **Original:** Two friends compare their different capacities without assigning one the norm.
 - **TCP:** Differentiation × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Capacity comparison governed by one person's norm
+- **Y:** Comparative capacities without normative hierarchy
+- **X → Y:** Capacity comparison governed by one person's norm → Comparative capacities without normative hierarchy
+- **Operative Centre:** Differences in capacity become available through comparison beyond a privileged person.
+- **Underlined sentence:** Two friends <u>compare their different capacities without assigning one the norm</u>.
+- **Candidate invariant breath:** compare their different capacities without assigning one the norm
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 08.8 — Perception
 
 - **Original:** Two colours are compared without either being treated as neutral white.
 - **TCP:** Differentiation × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Colour comparison governed by a privileged neutral
+- **Y:** Comparative colour differences without either colour as neutral
+- **X → Y:** Colour comparison governed by a privileged neutral → Comparative colour differences without either colour as neutral
+- **Operative Centre:** Colour distinctions acquire comparative standing without imposed neutrality.
+- **Underlined sentence:** Two colours <u>are compared without either being treated as neutral white</u>.
+- **Candidate invariant breath:** are compared without either being treated as neutral white
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 08.9 — Computation
 
 - **Original:** Two algorithms are compared under symmetric cost measures rather than one privileged baseline.
 - **TCP:** Differentiation × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Comparison governed by one algorithm as baseline
+- **Y:** Symmetrically measured comparative differences
+- **X → Y:** Comparison governed by one algorithm as baseline → Symmetrically measured comparative differences
+- **Operative Centre:** Algorithmic differences are determined through shared comparative measures beyond a privileged baseline.
+- **Underlined sentence:** Two algorithms <u>are compared under symmetric cost measures rather than one privileged baseline</u>.
+- **Candidate invariant breath:** are compared under symmetric cost measures rather than one privileged baseline
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### Cell 08 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. meet and form a measurable compositional gradient | 2. are compared by a ratio after rejecting one as the privileged unit | 3. compare timing deviations without one drummer being assumed the perfect metronome | 4. become comparable without declaring one the neutral standard | 5. are compared without letting one version define normality | 6. are assessed by relative proportions without a dominant reference style | 7. compare their different capacities without assigning one the norm | 8. are compared without either being treated as neutral white | 9. are compared under symmetric cost measures rather than one privileged baseline
+- **Shared structural movement:** … differences become comparable without one term governing as the norm …
+- **Differences / missing evidence:** Nature does not explicitly speak the loss of a privileged norm. Several examples state absence of privilege rather than an actual previous regime; the traversal may be logical.
+- **Consolidated recognition:** More and less. Comparative distinction holds through a positive measure or relation beyond a privileged standard. Compare 02: distinction through focal contrast; 05: distinctions through contexts; 08: comparison beyond normative privilege. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -1920,116 +1920,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** Seasonal river flow becomes perennial after a persistent groundwater connection develops
 - **TCP:** Opening × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Flow limited by seasonal supply
+- **Y:** Perennial flow sustained by groundwater connection
+- **X → Y:** Flow limited by seasonal supply → Perennial flow sustained by groundwater connection
+- **Operative Centre:** A continuing avenue of flow becomes available through support independent of seasonal limitation.
+- **Underlined sentence:** Seasonal river flow <u>becomes perennial after a persistent groundwater connection develops</u>
+- **Candidate invariant breath:** becomes perennial after a persistent groundwater connection develops
+- **Review / uncertainty:** The former restriction is inferred from seasonal flow; actual flow also suggests Efficacy.
 
 #### 17.2 — Mathematics
 
 - **Original:** A spanning route remains available through an alternate edge after the old bottleneck loses authority.
 - **TCP:** Opening × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Passage governed by an old bottleneck
+- **Y:** Passage sustained through an alternate edge
+- **X → Y:** Passage governed by an old bottleneck → Passage sustained through an alternate edge
+- **Operative Centre:** Access remains available through an enabling link beyond the old bottleneck.
+- **Underlined sentence:** A spanning route <u>remains available through an alternate edge after the old bottleneck loses authority</u>.
+- **Candidate invariant breath:** remains available through an alternate edge after the old bottleneck loses authority
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 17.3 — Music
 
 - **Original:** A sustained drone allows melodic passage across a former harmony-dependent break.
 - **TCP:** Opening × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Melodic passage restricted by a harmonic break
+- **Y:** Melodic passage supported by the drone
+- **X → Y:** Melodic passage restricted by a harmonic break → Melodic passage supported by the drone
+- **Operative Centre:** The drone constitutes an available passage beyond the former harmonic restriction.
+- **Underlined sentence:** A <u>sustained drone allows melodic passage across a former harmony-dependent break</u>.
+- **Candidate invariant breath:** sustained drone allows melodic passage across a former harmony-dependent break
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 17.4 — Visual art
 
 - **Original:** An alternate sightline allows a mural to be encountered despite an old barrier.
 - **TCP:** Opening × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Encounter governed by a visual barrier
+- **Y:** Encounter available through an alternate sightline
+- **X → Y:** Encounter governed by a visual barrier → Encounter available through an alternate sightline
+- **Operative Centre:** Visual access is sustained by an alternate bearing independent of the old barrier.
+- **Underlined sentence:** An <u>alternate sightline allows</u> a mural <u>to be encountered despite an old barrier</u>.
+- **Candidate invariant breath:** alternate sightline allows … to be encountered despite an old barrier
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 17.5 — Narrative
 
 - **Original:** A friendship opens a route to truth no longer dependent on a gatekeeper's permission.
 - **TCP:** Opening × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Access to truth dependent on gatekeeper permission
+- **Y:** Access supported by friendship independently of permission
+- **X → Y:** Access to truth dependent on gatekeeper permission → Access supported by friendship independently of permission
+- **Operative Centre:** A positive relationship constitutes access beyond the former veto.
+- **Underlined sentence:** A <u>friendship opens a route</u> to truth <u>no longer dependent on</u> a gatekeeper's <u>permission</u>.
+- **Candidate invariant breath:** friendship opens a route … no longer dependent on … permission
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 17.6 — Architecture
 
 - **Original:** A supported bridge provides access despite a formerly governing blocked route.
 - **TCP:** Opening × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Access governed by a blocked route
+- **Y:** Access supported by a bridge beyond that blockage
+- **X → Y:** Access governed by a blocked route → Access supported by a bridge beyond that blockage
+- **Operative Centre:** A new supporting connection constitutes access independently of the old blocked route.
+- **Underlined sentence:** A <u>supported bridge provides access despite a formerly governing blocked route</u>.
+- **Candidate invariant breath:** supported bridge provides access despite a formerly governing blocked route
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 17.7 — Social
 
 - **Original:** A member's durable entitlement permits access independently of gatekeeper approval.
 - **TCP:** Opening × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Access subject to gatekeeper approval
+- **Y:** Access constituted by durable entitlement
+- **X → Y:** Access subject to gatekeeper approval → Access constituted by durable entitlement
+- **Operative Centre:** An entitlement positively grounds access beyond discretionary approval.
+- **Underlined sentence:** A member's <u>durable entitlement permits access independently of gatekeeper approval</u>.
+- **Candidate invariant breath:** durable entitlement permits access independently of gatekeeper approval
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 17.8 — Perception
 
 - **Original:** A stable contextual cue supports detection despite a formerly governing mask.
 - **TCP:** Opening × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Detection governed by a mask
+- **Y:** Detection supported independently by a contextual cue
+- **X → Y:** Detection governed by a mask → Detection supported independently by a contextual cue
+- **Operative Centre:** A positive cue constitutes perceptual access beyond the mask's former authority.
+- **Underlined sentence:** A <u>stable contextual cue supports detection despite a formerly governing mask</u>.
+- **Candidate invariant breath:** stable contextual cue supports detection despite a formerly governing mask
+- **Review / uncertainty:** Detection also expresses operative performance.
 
 #### 17.9 — Computation
 
 - **Original:** Capability tokens support access independently of an old central approval.
 - **TCP:** Opening × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Access governed by central approval
+- **Y:** Access supported by capability tokens
+- **X → Y:** Access governed by central approval → Access supported by capability tokens
+- **Operative Centre:** The credential bearing constitutes access independently of the former approval regime.
+- **Underlined sentence:** <u>Capability tokens support access independently of an old central approval</u>.
+- **Candidate invariant breath:** Capability tokens support access independently of an old central approval
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### Cell 17 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. becomes perennial after a persistent groundwater connection develops | 2. remains available through an alternate edge after the old bottleneck loses authority | 3. sustained drone allows melodic passage across a former harmony-dependent break | 4. alternate sightline allows … to be encountered despite an old barrier | 5. friendship opens a route … no longer dependent on … permission | 6. supported bridge provides access despite a formerly governing blocked route | 7. durable entitlement permits access independently of gatekeeper approval | 8. stable contextual cue supports detection despite a formerly governing mask | 9. Capability tokens support access independently of an old central approval
+- **Shared structural movement:** … access holds through a positive support independently of the former restriction …
+- **Differences / missing evidence:** Some examples speak actual passage or detection as well as availability. Release does not mean independence from every condition.
+- **Consolidated recognition:** Through without break. The opening is released from an old veto but remains constituted through a positive enabling bearing. Compare 16: an option stands beyond a veto; 17: access holds through its new enabling basis. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -2993,116 +2993,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** A lichen-forming fungus acquires a different compatible photosynthetic partner while retaining a role-defined symbiosis
 - **TCP:** Relating × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Symbiosis embodied in one partner
+- **Y:** Role-defined symbiosis with a different compatible partner
+- **X → Y:** Symbiosis embodied in one partner → Role-defined symbiosis with a different compatible partner
+- **Operative Centre:** The symbiotic bearing persists through a compatible replacement of its carrier.
+- **Underlined sentence:** A lichen-forming fungus <u>acquires a different compatible photosynthetic partner while retaining a role-defined symbiosis</u>
+- **Candidate invariant breath:** acquires a different compatible photosynthetic partner while retaining a role-defined symbiosis
+- **Review / uncertainty:** The former partner's mandatory status is inferred rather than stated.
 
 #### 26.2 — Mathematics
 
 - **Original:** Two extensionally equivalent functions can replace one another in a context that depends only on their outputs.
 - **TCP:** Relating × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A role considered through particular function identity
+- **Y:** Interchangeable functions in an output-dependent context
+- **X → Y:** A role considered through particular function identity → Interchangeable functions in an output-dependent context
+- **Operative Centre:** Correspondence is constituted by the output role rather than particular implementation.
+- **Underlined sentence:** Two <u>extensionally equivalent functions can replace one another in a context that depends only on their outputs</u>.
+- **Candidate invariant breath:** extensionally equivalent functions can replace one another in a context that depends only on their outputs
+- **Review / uncertainty:** Substitution is limited to the specified extensional context.
 
 #### 26.3 — Music
 
 - **Original:** A new instrumental theme replaces an old one as the answering phrase in a fixed formal slot.
 - **TCP:** Relating × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An answering role embodied by an old theme
+- **Y:** An answering role occupied by a new theme
+- **X → Y:** An answering role embodied by an old theme → An answering role occupied by a new theme
+- **Operative Centre:** The formal bearing remains determinate through a different musical carrier.
+- **Underlined sentence:** A new instrumental theme <u>replaces an old one as the answering phrase in a fixed formal slot</u>.
+- **Candidate invariant breath:** replaces an old one as the answering phrase in a fixed formal slot
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 26.4 — Visual art
 
 - **Original:** A neutral replacement shape takes over a missing panel's compositional role.
 - **TCP:** Relating × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A compositional role deprived of its former carrier
+- **Y:** The role occupied by a replacement shape
+- **X → Y:** A compositional role deprived of its former carrier → The role occupied by a replacement shape
+- **Operative Centre:** The compositional bearing persists through a different occupant of the role.
+- **Underlined sentence:** A neutral replacement shape <u>takes over a missing panel's compositional role</u>.
+- **Candidate invariant breath:** takes over a missing panel's compositional role
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 26.5 — Narrative
 
 - **Original:** An understudy becomes the rescuer because they take over that story role.
 - **TCP:** Relating × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Rescuer role associated with a former occupant
+- **Y:** Rescuer role occupied by the understudy
+- **X → Y:** Rescuer role associated with a former occupant → Rescuer role occupied by the understudy
+- **Operative Centre:** The narrative correspondence is constituted through the role rather than its former occupant.
+- **Underlined sentence:** An understudy <u>becomes the rescuer because they take over that story role</u>.
+- **Candidate invariant breath:** becomes the rescuer because they take over that story role
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 26.6 — Architecture
 
 - **Original:** A new structural member takes over the load-bearing role of a failed one.
 - **TCP:** Relating × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Load-bearing role embodied in a failed member
+- **Y:** Load-bearing role occupied by a new member
+- **X → Y:** Load-bearing role embodied in a failed member → Load-bearing role occupied by a new member
+- **Operative Centre:** The structural bearing is realised through a replacement carrier of the same role.
+- **Underlined sentence:** A new structural member <u>takes over the load-bearing role of a failed one</u>.
+- **Candidate invariant breath:** takes over the load-bearing role of a failed one
+- **Review / uncertainty:** Repair and Efficacy are plausible neighbours; the selected achievement is role correspondence.
 
 #### 26.7 — Social
 
 - **Original:** An unfamiliar member takes over a former mediator's role through accepted practice.
 - **TCP:** Relating × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Mediation associated with a former member
+- **Y:** Mediation constituted through a new member's accepted practice
+- **X → Y:** Mediation associated with a former member → Mediation constituted through a new member's accepted practice
+- **Operative Centre:** The social bearing persists through the accepted role rather than its previous occupant.
+- **Underlined sentence:** An unfamiliar member <u>takes over a former mediator's role through accepted practice</u>.
+- **Candidate invariant breath:** takes over a former mediator's role through accepted practice
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 26.8 — Perception
 
 - **Original:** A different tool tip becomes the effective pointer through learned functional role.
 - **TCP:** Relating × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Pointing associated with a previous tool tip
+- **Y:** Pointing bearing constituted through a different tool tip
+- **X → Y:** Pointing associated with a previous tool tip → Pointing bearing constituted through a different tool tip
+- **Operative Centre:** The pointer correspondence is constituted by its learned role beyond a particular embodiment.
+- **Underlined sentence:** A <u>different tool tip becomes the effective pointer through learned functional role</u>.
+- **Candidate invariant breath:** different tool tip becomes the effective pointer through learned functional role
+- **Review / uncertainty:** Actual effectiveness also suggests Efficacy.
 
 #### 26.9 — Computation
 
 - **Original:** A replacement function implements the same role after an old implementation ceases to be mandatory.
 - **TCP:** Relating × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Role governed by a mandatory implementation
+- **Y:** Same role constituted through a replacement implementation
+- **X → Y:** Role governed by a mandatory implementation → Same role constituted through a replacement implementation
+- **Operative Centre:** The functional bearing persists independently of the former implementation's authority.
+- **Underlined sentence:** A replacement function <u>implements the same role after an old implementation ceases to be mandatory</u>.
+- **Candidate invariant breath:** implements the same role after an old implementation ceases to be mandatory
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### Cell 26 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. acquires a different compatible photosynthetic partner while retaining a role-defined symbiosis | 2. extensionally equivalent functions can replace one another in a context that depends only on their outputs | 3. replaces an old one as the answering phrase in a fixed formal slot | 4. takes over a missing panel's compositional role | 5. becomes the rescuer because they take over that story role | 6. takes over the load-bearing role of a failed one | 7. takes over a former mediator's role through accepted practice | 8. different tool tip becomes the effective pointer through learned functional role | 9. implements the same role after an old implementation ceases to be mandatory
+- **Shared structural movement:** … a different carrier takes over the same constitutive role …
+- **Differences / missing evidence:** Replacement alone does not establish equivalence in every respect. Some examples also speak Repair or Efficacy; the role is the governing determination here.
+- **Consolidated recognition:** This plays that role. The correspondence holds through the role rather than through compulsory embodiment. Compare 25: the arrangement stands despite changed presentation; 26: the bearing holds through a role occupied differently. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -4066,116 +4066,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** A plant switches root growth away from rigid vertical pursuit toward a moisture-rich soil path
 - **TCP:** Repair × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Growth governed by vertical pursuit
+- **Y:** Growth aligned with moisture availability
+- **X → Y:** Growth governed by vertical pursuit → Growth aligned with moisture availability
+- **Operative Centre:** The growth course is read as fitted to its actual resource condition beyond the former direction.
+- **Underlined sentence:** A plant <u>switches root growth away from rigid vertical pursuit toward a moisture-rich soil path</u>
+- **Candidate invariant breath:** switches root growth away from rigid vertical pursuit toward a moisture-rich soil path
+- **Review / uncertainty:** Rigid pursuit is metaphorical; prior misfit and its correction are inferred.
 
 #### 35.2 — Mathematics
 
 - **Original:** An approximation method changes criterion from raw error to the actual required weighted error after the former criterion misled.
 - **TCP:** Repair × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Approximation governed by a misleading raw-error criterion
+- **Y:** Approximation governed by the required weighted-error criterion
+- **X → Y:** Approximation governed by a misleading raw-error criterion → Approximation governed by the required weighted-error criterion
+- **Operative Centre:** Adequacy is restored through the actual criterion displacing the misleading one.
+- **Underlined sentence:** An approximation method <u>changes criterion from raw error to the actual required weighted error after the former criterion misled</u>.
+- **Candidate invariant breath:** changes criterion from raw error to the actual required weighted error after the former criterion misled
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 35.3 — Music
 
 - **Original:** A performer abandons a rigid legato rule and adopts articulation fitting a short resonant room.
 - **TCP:** Repair × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Articulation governed by rigid legato
+- **Y:** Articulation fitted to actual acoustic conditions
+- **X → Y:** Articulation governed by rigid legato → Articulation fitted to actual acoustic conditions
+- **Operative Centre:** Musical fit is restored through the room's requirements beyond the old rule.
+- **Underlined sentence:** A performer <u>abandons a rigid legato rule and adopts articulation fitting a short resonant room</u>.
+- **Candidate invariant breath:** abandons a rigid legato rule and adopts articulation fitting a short resonant room
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 35.4 — Visual art
 
 - **Original:** A repaint abandons a uniform colour rule to fit the actual light on a curved surface.
 - **TCP:** Repair × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Colour governed by a uniform rule
+- **Y:** Colour fitted to actual illumination
+- **X → Y:** Colour governed by a uniform rule → Colour fitted to actual illumination
+- **Operative Centre:** Visual adequacy is restored through actual light displacing the misleading uniform rule.
+- **Underlined sentence:** A repaint <u>abandons a uniform colour rule to fit the actual light</u> on a curved surface.
+- **Candidate invariant breath:** abandons a uniform colour rule to fit the actual light
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 35.5 — Narrative
 
 - **Original:** A character's response is reworked to suit the actual danger rather than an old custom.
 - **TCP:** Repair × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Response governed by an old custom
+- **Y:** Response fitted to actual danger
+- **X → Y:** Response governed by an old custom → Response fitted to actual danger
+- **Operative Centre:** The response becomes adequate through the real requirement beyond inherited custom.
+- **Underlined sentence:** A character's response <u>is reworked to suit the actual danger rather than an old custom</u>.
+- **Candidate invariant breath:** is reworked to suit the actual danger rather than an old custom
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 35.6 — Architecture
 
 - **Original:** Accessibility is redesigned for the actual user's needs rather than a misleading nominal standard.
 - **TCP:** Repair × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Design governed by a misleading nominal standard
+- **Y:** Design fitted to actual user needs
+- **X → Y:** Design governed by a misleading nominal standard → Design fitted to actual user needs
+- **Operative Centre:** Accessibility is repaired through the actual needs that displace the misleading criterion.
+- **Underlined sentence:** Accessibility <u>is redesigned for the actual user's needs rather than a misleading nominal standard</u>.
+- **Candidate invariant breath:** is redesigned for the actual user's needs rather than a misleading nominal standard
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 35.7 — Social
 
 - **Original:** Help is adapted to the actual need rather than a paternalistic convention.
 - **TCP:** Repair × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Help governed by paternalistic convention
+- **Y:** Help fitted to actual need
+- **X → Y:** Help governed by paternalistic convention → Help fitted to actual need
+- **Operative Centre:** Adequacy is restored through the recipient's actual need beyond the inherited convention.
+- **Underlined sentence:** Help <u>is adapted to the actual need rather than a paternalistic convention</u>.
+- **Candidate invariant breath:** is adapted to the actual need rather than a paternalistic convention
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 35.8 — Perception
 
 - **Original:** Sensory weighting adjusts to actual reliability beyond a rigid inherited cue.
 - **TCP:** Repair × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Weighting governed by an inherited cue
+- **Y:** Weighting fitted to actual reliability
+- **X → Y:** Weighting governed by an inherited cue → Weighting fitted to actual reliability
+- **Operative Centre:** Perceptual adequacy is restored through reliability rather than the inherited cue.
+- **Underlined sentence:** Sensory weighting <u>adjusts to actual reliability beyond a rigid inherited cue</u>.
+- **Candidate invariant breath:** adjusts to actual reliability beyond a rigid inherited cue
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 35.9 — Computation
 
 - **Original:** The implementation satisfies the real specification once an obsolete convention is abandoned.
 - **TCP:** Repair × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Implementation governed by obsolete convention
+- **Y:** Implementation fitted to the real specification
+- **X → Y:** Implementation governed by obsolete convention → Implementation fitted to the real specification
+- **Operative Centre:** The implementation is repaired through the actual specification displacing the old convention.
+- **Underlined sentence:** The implementation <u>satisfies the real specification once an obsolete convention is abandoned</u>.
+- **Candidate invariant breath:** satisfies the real specification once an obsolete convention is abandoned
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### Cell 35 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. switches root growth away from rigid vertical pursuit toward a moisture-rich soil path | 2. changes criterion from raw error to the actual required weighted error after the former criterion misled | 3. abandons a rigid legato rule and adopts articulation fitting a short resonant room | 4. abandons a uniform colour rule to fit the actual light | 5. is reworked to suit the actual danger rather than an old custom | 6. is redesigned for the actual user's needs rather than a misleading nominal standard | 7. is adapted to the actual need rather than a paternalistic convention | 8. adjusts to actual reliability beyond a rigid inherited cue | 9. satisfies the real specification once an obsolete convention is abandoned
+- **Shared structural movement:** … fit is restored to the actual requirement rather than the misleading rule …
+- **Differences / missing evidence:** Nature is analogical; rule abandonment alone does not suffice without the positive criterion. Some examples state adaptation rather than an explicit initial fault.
+- **Consolidated recognition:** Reverse when this holds. The repaired reality holds through the positive criterion that displaces the former misfit. Compare 34: the erroneous basis is displaced; 35: the achieved fit is constituted through the actual requirement. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -5139,116 +5139,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** Two plant root systems form a natural root graft supporting shared transport
 - **TCP:** Integration × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Separate root systems
+- **Y:** A grafted unity sustained through shared transport
+- **X → Y:** Separate root systems → A grafted unity sustained through shared transport
+- **Operative Centre:** The formerly separate systems acquire unity through a positive sustaining connection.
+- **Underlined sentence:** Two plant root systems <u>form a natural root graft supporting shared transport</u>
+- **Candidate invariant breath:** form a natural root graft supporting shared transport
+- **Review / uncertainty:** Prior governing division is inferred; shared transport is also an operative effect.
 
 #### 44.2 — Mathematics
 
 - **Original:** Locally defined functions glue to a global function when overlaps agree, regardless of chart boundaries.
 - **TCP:** Integration × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Local functions considered within separate chart boundaries
+- **Y:** Global function constituted through agreement on overlaps
+- **X → Y:** Local functions considered within separate chart boundaries → Global function constituted through agreement on overlaps
+- **Operative Centre:** Unity holds through compatible overlaps beyond the authority of local chart divisions.
+- **Underlined sentence:** Locally defined functions <u>glue to a global function when overlaps agree, regardless of chart boundaries</u>.
+- **Candidate invariant breath:** glue to a global function when overlaps agree, regardless of chart boundaries
+- **Review / uncertainty:** This is a logical construction, assuming compatible domains and covering conditions.
 
 #### 44.3 — Music
 
 - **Original:** Musicians from separate ensembles establish a shared form through mutually supporting phrases despite former group boundaries.
 - **TCP:** Integration × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Musicians divided by former ensemble membership
+- **Y:** Shared musical form sustained by mutually supporting phrases
+- **X → Y:** Musicians divided by former ensemble membership → Shared musical form sustained by mutually supporting phrases
+- **Operative Centre:** The musical whole holds through actual sustaining bearings beyond prior group division.
+- **Underlined sentence:** Musicians from separate ensembles <u>establish a shared form through mutually supporting phrases despite former group boundaries</u>.
+- **Candidate invariant breath:** establish a shared form through mutually supporting phrases despite former group boundaries
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 44.4 — Visual art
 
 - **Original:** Previously separated pieces become one fabric through cross-boundary weaving.
 - **TCP:** Integration × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Pieces divided by former boundaries
+- **Y:** One fabric held through cross-boundary weaving
+- **X → Y:** Pieces divided by former boundaries → One fabric held through cross-boundary weaving
+- **Operative Centre:** Unity is constituted through woven bonds beyond the former separation.
+- **Underlined sentence:** <u>Previously separated pieces become one fabric through cross-boundary weaving</u>.
+- **Candidate invariant breath:** Previously separated pieces become one fabric through cross-boundary weaving
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 44.5 — Narrative
 
 - **Original:** Former antagonists constitute one group through real reciprocal protection.
 - **TCP:** Integration × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** People divided by former antagonism
+- **Y:** One group constituted by reciprocal protection
+- **X → Y:** People divided by former antagonism → One group constituted by reciprocal protection
+- **Operative Centre:** Actual reciprocal protection constitutes unity beyond inherited antagonism.
+- **Underlined sentence:** <u>Former antagonists constitute one group through real reciprocal protection</u>.
+- **Candidate invariant breath:** Former antagonists constitute one group through real reciprocal protection
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 44.6 — Architecture
 
 - **Original:** Two structures become one through real bracing that crosses old divisions.
 - **TCP:** Integration × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Structures separated by old divisions
+- **Y:** One structure held through cross-boundary bracing
+- **X → Y:** Structures separated by old divisions → One structure held through cross-boundary bracing
+- **Operative Centre:** The structural whole is constituted through actual support beyond former divisions.
+- **Underlined sentence:** Two structures <u>become one through real bracing that crosses old divisions</u>.
+- **Candidate invariant breath:** become one through real bracing that crosses old divisions
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 44.7 — Social
 
 - **Original:** A former division no longer controls membership because cross-group support holds.
 - **TCP:** Integration × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Membership governed by former division
+- **Y:** Membership constituted through cross-group support
+- **X → Y:** Membership governed by former division → Membership constituted through cross-group support
+- **Operative Centre:** The whole holds through actual sustaining bonds that displace the old membership boundary.
+- **Underlined sentence:** A <u>former division no longer controls membership because cross-group support holds</u>.
+- **Candidate invariant breath:** former division no longer controls membership because cross-group support holds
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 44.8 — Perception
 
 - **Original:** Cross-modal temporal correspondence holds a unified percept beyond modality division.
 - **TCP:** Integration × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Perception divided by sensory modality
+- **Y:** Unified percept sustained through cross-modal timing
+- **X → Y:** Perception divided by sensory modality → Unified percept sustained through cross-modal timing
+- **Operative Centre:** The perceptual whole is constituted through temporal correspondence beyond modality division.
+- **Underlined sentence:** <u>Cross-modal temporal correspondence holds a unified percept beyond modality division</u>.
+- **Candidate invariant breath:** Cross-modal temporal correspondence holds a unified percept beyond modality division
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 44.9 — Computation
 
 - **Original:** Cross-service contracts sustain one application despite old namespace divisions.
 - **TCP:** Integration × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Application components divided by old namespaces
+- **Y:** One application sustained by cross-service contracts
+- **X → Y:** Application components divided by old namespaces → One application sustained by cross-service contracts
+- **Operative Centre:** Actual contractual bearings constitute unity independently of old namespace divisions.
+- **Underlined sentence:** <u>Cross-service contracts sustain one application despite old namespace divisions</u>.
+- **Candidate invariant breath:** Cross-service contracts sustain one application despite old namespace divisions
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### Cell 44 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. form a natural root graft supporting shared transport | 2. glue to a global function when overlaps agree, regardless of chart boundaries | 3. establish a shared form through mutually supporting phrases despite former group boundaries | 4. Previously separated pieces become one fabric through cross-boundary weaving | 5. Former antagonists constitute one group through real reciprocal protection | 6. become one through real bracing that crosses old divisions | 7. former division no longer controls membership because cross-group support holds | 8. Cross-modal temporal correspondence holds a unified percept beyond modality division | 9. Cross-service contracts sustain one application despite old namespace divisions
+- **Shared structural movement:** … one whole holds through actual sustaining bonds beyond former divisions …
+- **Differences / missing evidence:** Nature only implies prior governing separation. The distinction from 43 is positive sustaining bonds, not merely established unity; operative transport can invite Efficacy.
+- **Consolidated recognition:** Tension that holds. Unity is constituted by positive sustaining bearings whose force supersedes inherited divisions. Compare 41: unity through mutual support; 44: such support holds beyond a former governing separation. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -6212,116 +6212,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** A reversible chemical reaction reaches dynamic equilibrium under fixed conditions
 - **TCP:** Settlement × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A reaction not yet at dynamic equilibrium
+- **Y:** Equilibrium sustained under fixed conditions
+- **X → Y:** A reaction not yet at dynamic equilibrium → Equilibrium sustained under fixed conditions
+- **Operative Centre:** The reaction's opposing tendencies are read as settled through a sustaining balance.
+- **Underlined sentence:** A reversible chemical reaction <u>reaches dynamic equilibrium under fixed conditions</u>
+- **Candidate invariant breath:** reaches dynamic equilibrium under fixed conditions
+- **Review / uncertainty:** No retrospective demand or formerly governing claim is explicit; conditional equilibrium alone is a weak Release analogue.
 
 #### 53.2 — Mathematics
 
 - **Original:** A conservation law closes an apparent discrepancy by accounting for all terms in the balance.
 - **TCP:** Settlement × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An apparent discrepancy demanding explanation
+- **Y:** A discrepancy accounted for through the conservation balance
+- **X → Y:** An apparent discrepancy demanding explanation → A discrepancy accounted for through the conservation balance
+- **Operative Centre:** The demand for further accounting loses force through the constitutive balance.
+- **Underlined sentence:** A conservation law <u>closes an apparent discrepancy by accounting for all terms in the balance</u>.
+- **Candidate invariant breath:** closes an apparent discrepancy by accounting for all terms in the balance
+- **Review / uncertainty:** Distributed Bearing 50 is a neighbour; Release depends on the apparent discrepancy no longer demanding explanation.
 
 #### 53.3 — Music
 
 - **Original:** A surprising ending becomes coherent when an earlier motif returns in an altered harmonic role.
 - **TCP:** Settlement × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An ending whose surprise demands intelligibility
+- **Y:** An ending made coherent through the earlier motif's altered role
+- **X → Y:** An ending whose surprise demands intelligibility → An ending made coherent through the earlier motif's altered role
+- **Operative Centre:** The demand for explanation is discharged through a retrospective musical bearing.
+- **Underlined sentence:** A surprising ending <u>becomes coherent when an earlier motif returns in an altered harmonic role</u>.
+- **Candidate invariant breath:** becomes coherent when an earlier motif returns in an altered harmonic role
+- **Review / uncertainty:** The demand for closure is inferred from surprising and coherent.
 
 #### 53.4 — Visual art
 
 - **Original:** Competing restorers settle the account by a shared material-standard test.
 - **TCP:** Settlement × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A disputed restoration account
+- **Y:** An account settled through a shared test
+- **X → Y:** A disputed restoration account → An account settled through a shared test
+- **Operative Centre:** The competing claim loses its outstanding force through a common evidential bearing.
+- **Underlined sentence:** Competing restorers <u>settle the account by a shared material-standard test</u>.
+- **Candidate invariant breath:** settle the account by a shared material-standard test
+- **Review / uncertainty:** The cessation of former governing dispute is implicit; 50 is a neighbour.
 
 #### 53.5 — Narrative
 
 - **Original:** A late revelation explains the earlier events and discharges the demand for an account.
 - **TCP:** Settlement × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Earlier events demanding explanation
+- **Y:** Earlier events intelligible through the revelation
+- **X → Y:** Earlier events demanding explanation → Earlier events intelligible through the revelation
+- **Operative Centre:** The explanatory demand loses force through the retrospective connection that accounts for the events.
+- **Underlined sentence:** A <u>late revelation explains the earlier events and discharges the demand for an account</u>.
+- **Candidate invariant breath:** late revelation explains the earlier events and discharges the demand for an account
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 53.6 — Architecture
 
 - **Original:** Accounts for construction variation are reconciled and no further payment claim remains.
 - **TCP:** Settlement × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Unreconciled variation accounts and outstanding payment claims
+- **Y:** Reconciled accounts discharging further payment claims
+- **X → Y:** Unreconciled variation accounts and outstanding payment claims → Reconciled accounts discharging further payment claims
+- **Operative Centre:** The claim loses its outstanding force through reconciliation of the underlying accounts.
+- **Underlined sentence:** Accounts for construction variation <u>are reconciled and no further payment claim remains</u>.
+- **Candidate invariant breath:** are reconciled and no further payment claim remains
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 53.7 — Social
 
 - **Original:** An acknowledged exchange of obligations settles what remains owed.
 - **TCP:** Settlement × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Outstanding obligations awaiting account
+- **Y:** Obligations settled through acknowledged exchange
+- **X → Y:** Outstanding obligations awaiting account → Obligations settled through acknowledged exchange
+- **Operative Centre:** The remaining claim is discharged through the constitutive bearing of acknowledged obligations.
+- **Underlined sentence:** An <u>acknowledged exchange of obligations settles what remains owed</u>.
+- **Candidate invariant breath:** acknowledged exchange of obligations settles what remains owed
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 53.8 — Perception
 
 - **Original:** A contextual explanation resolves why an earlier percept was misleading.
 - **TCP:** Settlement × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A misleading earlier percept demanding explanation
+- **Y:** An earlier percept made intelligible through context
+- **X → Y:** A misleading earlier percept demanding explanation → An earlier percept made intelligible through context
+- **Operative Centre:** The explanatory demand is discharged through its retrospective contextual bearing.
+- **Underlined sentence:** A <u>contextual explanation resolves why an earlier percept was misleading</u>.
+- **Candidate invariant breath:** contextual explanation resolves why an earlier percept was misleading
+- **Review / uncertainty:** Actual cessation of further questioning is implicit.
 
 #### 53.9 — Computation
 
 - **Original:** An audit trail explains and discharges a previously unresolved mismatch.
 - **TCP:** Settlement × Release × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An unresolved mismatch demanding account
+- **Y:** A mismatch explained and discharged through the audit trail
+- **X → Y:** An unresolved mismatch demanding account → A mismatch explained and discharged through the audit trail
+- **Operative Centre:** The outstanding demand loses force through the evidential connection accounting for it.
+- **Underlined sentence:** An <u>audit trail explains and discharges a previously unresolved mismatch</u>.
+- **Candidate invariant breath:** audit trail explains and discharges a previously unresolved mismatch
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### Cell 53 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. reaches dynamic equilibrium under fixed conditions | 2. closes an apparent discrepancy by accounting for all terms in the balance | 3. becomes coherent when an earlier motif returns in an altered harmonic role | 4. settle the account by a shared material-standard test | 5. late revelation explains the earlier events and discharges the demand for an account | 6. are reconciled and no further payment claim remains | 7. acknowledged exchange of obligations settles what remains owed | 8. contextual explanation resolves why an earlier percept was misleading | 9. audit trail explains and discharges a previously unresolved mismatch
+- **Shared structural movement:** … a remaining demand loses force through the bearing that accounts for it …
+- **Differences / missing evidence:** Nature is weak on retrospective release; several examples border on 50 or Repair. The crucial evidence is discharge through an account, not merely consistency or agreement.
+- **Consolidated recognition:** Now it makes sense. Closure holds through a positive explanatory or accounting connection that discharges the former claim. Compare 52: the remainder no longer obliges reopening; 53: a constitutive reconnection makes the demand no longer outstanding. Provisional examination; canonical assignments unchanged.
 
 ---
 
