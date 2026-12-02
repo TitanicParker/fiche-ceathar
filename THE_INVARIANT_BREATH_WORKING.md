@@ -1,6 +1,6 @@
 # The Invariant Breath — Working Atlas
 
-Status: 270/486 examined; 30/54 comparative studies completed.
+Status: 324/486 examined; 36/54 comparative studies completed.
 
 Source: [Selected Atlas](THE_54_BEST_EXAMPLES_01-54.md), blob 745d576ac7543d9c9398a383e204947ee7709b96. Canonical reference: [The 54](THE_54_CONTROL.md).
 
@@ -609,116 +609,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** Morphogen dose zones induce different developmental gene programmes
 - **TCP:** Differentiation × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Developmental field without its differentiated gene responses
+- **Y:** Dose zones eliciting distinct gene programmes
+- **X → Y:** Developmental field without its differentiated gene responses → Dose zones eliciting distinct gene programmes
+- **Operative Centre:** Differences across the dose field become operative as differentiated developmental responses.
+- **Underlined sentence:** <u>Morphogen dose zones induce different developmental gene programmes</u>
+- **Candidate invariant breath:** Morphogen dose zones induce different developmental gene programmes
+- **Review / uncertainty:** The initial state is implicit; the mechanism is presented schematically.
 
 #### 06.2 — Mathematics
 
 - **Original:** A piecewise function assigns different output rules over its partitioned domain.
 - **TCP:** Differentiation × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Inputs without differentiated operative rules
+- **Y:** Inputs governed by distinct rules across domain partitions
+- **X → Y:** Inputs without differentiated operative rules → Inputs governed by distinct rules across domain partitions
+- **Operative Centre:** Domain distinctions become effective as a corresponding pattern of output rules.
+- **Underlined sentence:** A piecewise function <u>assigns different output rules over its partitioned domain</u>.
+- **Candidate invariant breath:** assigns different output rules over its partitioned domain
+- **Review / uncertainty:** The function defines the rules; actual evaluation need not occur.
 
 #### 06.3 — Music
 
 - **Original:** A live instrument routes low, middle and high note ranges to different timbral layers.
 - **TCP:** Differentiation × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Note ranges without differentiated timbral routing
+- **Y:** Distinct note ranges routed to corresponding timbres
+- **X → Y:** Note ranges without differentiated timbral routing → Distinct note ranges routed to corresponding timbres
+- **Operative Centre:** Differences across pitch ranges determine their respective sounding layers.
+- **Underlined sentence:** A live instrument <u>routes low, middle and high note ranges to different timbral layers</u>.
+- **Candidate invariant breath:** routes low, middle and high note ranges to different timbral layers
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 06.4 — Visual art
 
 - **Original:** A responsive installation routes visitors to different projections by their silhouettes.
 - **TCP:** Differentiation × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Visitors without silhouette-determined routing
+- **Y:** Visitors routed differently according to silhouettes
+- **X → Y:** Visitors without silhouette-determined routing → Visitors routed differently according to silhouettes
+- **Operative Centre:** Silhouette distinctions become operative across the installation's differentiated responses.
+- **Underlined sentence:** A responsive installation <u>routes visitors to different projections by their silhouettes</u>.
+- **Candidate invariant breath:** routes visitors to different projections by their silhouettes
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 06.5 — Narrative
 
 - **Original:** Different clues send an investigator down different lines of inquiry.
 - **TCP:** Differentiation × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Clues without differentiated investigative courses
+- **Y:** Different investigative courses determined by different clues
+- **X → Y:** Clues without differentiated investigative courses → Different investigative courses determined by different clues
+- **Operative Centre:** Distinctions among clues become effective as differentiated inquiry.
+- **Underlined sentence:** <u>Different</u> clues <u>send</u> an investigator <u>down different lines</u> of inquiry.
+- **Candidate invariant breath:** Different … send … down different lines
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 06.6 — Architecture
 
 - **Original:** A range of door widths routes different sizes of equipment to appropriate entrances.
 - **TCP:** Differentiation × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Equipment without size-appropriate routing
+- **Y:** Equipment directed to corresponding entrances
+- **X → Y:** Equipment without size-appropriate routing → Equipment directed to corresponding entrances
+- **Operative Centre:** Size distinctions become operative across the field of appropriate passages.
+- **Underlined sentence:** A range of door widths <u>routes different sizes of equipment to appropriate entrances</u>.
+- **Candidate invariant breath:** routes different sizes of equipment to appropriate entrances
+- **Review / uncertainty:** Opening is a neighbour; the governing achievement is differentiated routing.
 
 #### 06.7 — Social
 
 - **Original:** Several needs receive appropriately different practical support.
 - **TCP:** Differentiation × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Needs without differentiated practical provision
+- **Y:** Distinct needs receiving appropriately differentiated support
+- **X → Y:** Needs without differentiated practical provision → Distinct needs receiving appropriately differentiated support
+- **Operative Centre:** The differences among needs become operative in their respective practical responses.
+- **Underlined sentence:** <u>Several needs receive appropriately different practical support</u>.
+- **Candidate invariant breath:** Several needs receive appropriately different practical support
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 06.8 — Perception
 
 - **Original:** A visual system guides different grasp responses across different object sizes.
 - **TCP:** Differentiation × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Object sizes without differentiated grasp responses
+- **Y:** Object sizes guiding distinct appropriate grasps
+- **X → Y:** Object sizes without differentiated grasp responses → Object sizes guiding distinct appropriate grasps
+- **Operative Centre:** Size distinctions govern a differentiated pattern of grasping.
+- **Underlined sentence:** A visual system <u>guides different grasp responses across different object sizes</u>.
+- **Candidate invariant breath:** guides different grasp responses across different object sizes
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 06.9 — Computation
 
 - **Original:** Dispatch routes many input classes to their required handlers.
 - **TCP:** Differentiation × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Input classes without differentiated handling
+- **Y:** Classes routed to their corresponding handlers
+- **X → Y:** Input classes without differentiated handling → Classes routed to their corresponding handlers
+- **Operative Centre:** Input distinctions become effective as differentiated handling across classes.
+- **Underlined sentence:** Dispatch <u>routes many input classes to their required handlers</u>.
+- **Candidate invariant breath:** routes many input classes to their required handlers
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### Cell 06 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. Morphogen dose zones induce different developmental gene programmes | 2. assigns different output rules over its partitioned domain | 3. routes low, middle and high note ranges to different timbral layers | 4. routes visitors to different projections by their silhouettes | 5. Different … send … down different lines | 6. routes different sizes of equipment to appropriate entrances | 7. Several needs receive appropriately different practical support | 8. guides different grasp responses across different object sizes | 9. routes many input classes to their required handlers
+- **Shared structural movement:** … different cases receive their corresponding different responses …
+- **Differences / missing evidence:** Some expressions establish operative rules or capacities rather than narrated execution. The architecture example also speaks opening, but its distributed discriminatory routing is foregrounded.
+- **Consolidated recognition:** These among these. The field is differentiated in what is done across its cases. Compare 03: one distinction governs continuation; 06: a pattern of distinctions governs differentiated responses throughout. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -1682,116 +1682,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** An established vascular network delivers water across a growing leaf
 - **TCP:** Opening × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A leaf without established water delivery throughout its span
+- **Y:** Water delivered across the leaf
+- **X → Y:** A leaf without established water delivery throughout its span → Water delivered across the leaf
+- **Operative Centre:** The leaf's spatial reach becomes effective through water delivery across its vascular course.
+- **Underlined sentence:** An established vascular network <u>delivers water across a growing leaf</u>
+- **Candidate invariant breath:** delivers water across a growing leaf
+- **Review / uncertainty:** The opening condition is implicit; the sentence speaks ongoing delivery.
 
 #### 15.2 — Mathematics
 
 - **Original:** A connected graph supports a path across every necessary intermediate link.
 - **TCP:** Opening × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A course without established traversability across its links
+- **Y:** A path supported throughout the necessary links
+- **X → Y:** A course without established traversability across its links → A path supported throughout the necessary links
+- **Operative Centre:** Passage becomes practicable through the required intervening connections.
+- **Underlined sentence:** A connected graph <u>supports a path across every necessary intermediate link</u>.
+- **Candidate invariant breath:** supports a path across every necessary intermediate link
+- **Review / uncertainty:** Mathematical traversability is a capacity, not literal physical passage.
 
 #### 15.3 — Music
 
 - **Original:** A formerly fragmented ensemble can now sustain a complete passage through all coordinated entrances and handovers.
 - **TCP:** Opening × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A musical course interrupted by fragmented coordination
+- **Y:** A complete passage sustainable through all handovers
+- **X → Y:** A musical course interrupted by fragmented coordination → A complete passage sustainable through all handovers
+- **Operative Centre:** The musical passage becomes executable throughout its required transitions.
+- **Underlined sentence:** A <u>formerly fragmented</u> ensemble <u>can now sustain a complete passage through all coordinated entrances and handovers</u>.
+- **Candidate invariant breath:** formerly fragmented … can now sustain a complete passage through all coordinated entrances and handovers
+- **Review / uncertainty:** Repair and Integration are plausible neighbours; the reading foregrounds enabled passage.
 
 #### 15.4 — Visual art
 
 - **Original:** A continuous chain of openings permits sight through an entire pavilion.
 - **TCP:** Opening × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A pavilion without an available continuous sightline
+- **Y:** Sight permitted throughout the pavilion
+- **X → Y:** A pavilion without an available continuous sightline → Sight permitted throughout the pavilion
+- **Operative Centre:** Visual passage becomes practicable across its intervening openings.
+- **Underlined sentence:** A <u>continuous chain of openings permits sight through an entire pavilion</u>.
+- **Candidate invariant breath:** continuous chain of openings permits sight through an entire pavilion
+- **Review / uncertainty:** The expression speaks capacity rather than actual viewing.
 
 #### 15.5 — Narrative
 
 - **Original:** A sequence of discoveries makes an entire previously blocked journey possible.
 - **TCP:** Opening × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A journey blocked across its course
+- **Y:** An entire journey made possible
+- **X → Y:** A journey blocked across its course → An entire journey made possible
+- **Operative Centre:** The previously blocked course becomes traversable through the enabling sequence.
+- **Underlined sentence:** A <u>sequence of discoveries makes an entire previously blocked journey possible</u>.
+- **Candidate invariant breath:** sequence of discoveries makes an entire previously blocked journey possible
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 15.6 — Architecture
 
 - **Original:** A step-free route becomes practicable throughout the full building.
 - **TCP:** Opening × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A building without practicable step-free passage throughout
+- **Y:** Step-free passage practicable across the building
+- **X → Y:** A building without practicable step-free passage throughout → Step-free passage practicable across the building
+- **Operative Centre:** Access becomes operative across the full required spatial course.
+- **Underlined sentence:** A <u>step-free route becomes practicable throughout the full building</u>.
+- **Candidate invariant breath:** step-free route becomes practicable throughout the full building
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 15.7 — Social
 
 - **Original:** An entire support chain makes attendance practicable from home to meeting.
 - **TCP:** Opening × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Attendance impeded along its enabling course
+- **Y:** Attendance practicable through the full support chain
+- **X → Y:** Attendance impeded along its enabling course → Attendance practicable through the full support chain
+- **Operative Centre:** The possibility of attendance becomes effective through every required stage of passage.
+- **Underlined sentence:** An <u>entire support chain makes attendance practicable from home to meeting</u>.
+- **Candidate invariant breath:** entire support chain makes attendance practicable from home to meeting
+- **Review / uncertainty:** Actual attendance is not asserted.
 
 #### 15.8 — Perception
 
 - **Original:** Scanning becomes possible across the whole previously masked display.
 - **TCP:** Opening × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A display not fully available to scanning
+- **Y:** Scanning possible throughout the display
+- **X → Y:** A display not fully available to scanning → Scanning possible throughout the display
+- **Operative Centre:** The previously restricted perceptual course becomes practicable across its full range.
+- **Underlined sentence:** <u>Scanning becomes possible across the whole previously masked display</u>.
+- **Candidate invariant breath:** Scanning becomes possible across the whole previously masked display
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 15.9 — Computation
 
 - **Original:** End-to-end connectivity works across the entire requested network path.
 - **TCP:** Opening × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A requested course without established end-to-end connectivity
+- **Y:** Connectivity operating throughout the requested path
+- **X → Y:** A requested course without established end-to-end connectivity → Connectivity operating throughout the requested path
+- **Operative Centre:** Network passage becomes effective across its entire required course.
+- **Underlined sentence:** <u>End-to-end connectivity works across the entire requested network path</u>.
+- **Candidate invariant breath:** End-to-end connectivity works across the entire requested network path
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### Cell 15 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. delivers water across a growing leaf | 2. supports a path across every necessary intermediate link | 3. formerly fragmented … can now sustain a complete passage through all coordinated entrances and handovers | 4. continuous chain of openings permits sight through an entire pavilion | 5. sequence of discoveries makes an entire previously blocked journey possible | 6. step-free route becomes practicable throughout the full building | 7. entire support chain makes attendance practicable from home to meeting | 8. Scanning becomes possible across the whole previously masked display | 9. End-to-end connectivity works across the entire requested network path
+- **Shared structural movement:** … passage becomes practicable throughout every necessary part of the course …
+- **Differences / missing evidence:** Several examples speak acquired capacity rather than actual passage. Nature speaks already-established delivery; the musical example also admits Repair or Integration.
+- **Consolidated recognition:** Available throughout. Opening is accomplished as extended traversability. Compare 12: a decisive bottleneck becomes passable; 15: the course becomes passable throughout. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -2755,116 +2755,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** Ants create and reinforce a pheromone-guided foraging trail
 - **TCP:** Relating × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Foraging movements without an established reinforcing trail
+- **Y:** A trail sustained through repeated pheromone-guided activity
+- **X → Y:** Foraging movements without an established reinforcing trail → A trail sustained through repeated pheromone-guided activity
+- **Operative Centre:** The relation between movement and trail marking becomes an operative reinforcing course.
+- **Underlined sentence:** Ants <u>create and reinforce a pheromone-guided foraging trail</u>
+- **Candidate invariant breath:** create and reinforce a pheromone-guided foraging trail
+- **Review / uncertainty:** The feedback mechanism is supplied by the meaning of reinforcement; not all intermediate steps are explicit.
 
 #### 24.2 — Mathematics
 
 - **Original:** Iterating a coupled map makes cross-dependence govern subsequent states.
 - **TCP:** Relating × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Coupled states without their subsequent course yet determined
+- **Y:** Successive states governed by cross-dependence
+- **X → Y:** Coupled states without their subsequent course yet determined → Successive states governed by cross-dependence
+- **Operative Centre:** The mutual bearings become effective through their propagation across subsequent states.
+- **Underlined sentence:** <u>Iterating a coupled map makes cross-dependence govern subsequent states</u>.
+- **Candidate invariant breath:** Iterating a coupled map makes cross-dependence govern subsequent states
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 24.3 — Music
 
 - **Original:** Two performers' timing adjustments propagate through a rehearsal feedback cycle.
 - **TCP:** Relating × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Adjustments without an established feedback course
+- **Y:** Adjustments propagating through reciprocal rehearsal feedback
+- **X → Y:** Adjustments without an established feedback course → Adjustments propagating through reciprocal rehearsal feedback
+- **Operative Centre:** The performers' timing bearings become effective through a continuing feedback course.
+- **Underlined sentence:** Two performers' timing <u>adjustments propagate through</u> a rehearsal <u>feedback cycle</u>.
+- **Candidate invariant breath:** adjustments propagate through … feedback cycle
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 24.4 — Visual art
 
 - **Original:** Moving one panel changes illumination of subsequent panels through a sensor chain.
 - **TCP:** Relating × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Panel movement without its propagated illumination effect
+- **Y:** Illumination effects propagated across subsequent panels
+- **X → Y:** Panel movement without its propagated illumination effect → Illumination effects propagated across subsequent panels
+- **Operative Centre:** The bearings among panels become effective through the sensor-mediated course.
+- **Underlined sentence:** <u>Moving one</u> panel <u>changes illumination of subsequent</u> panels <u>through a sensor chain</u>.
+- **Candidate invariant breath:** Moving one … changes illumination of subsequent … through a sensor chain
+- **Review / uncertainty:** A return loop is not explicit; propagation suffices in the canonical characterization.
 
 #### 24.5 — Narrative
 
 - **Original:** Rumour, response and retaliation form an operative cycle across characters.
 - **TCP:** Relating × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Character interactions without an articulated operative cycle
+- **Y:** A cycle of rumour, response and retaliation
+- **X → Y:** Character interactions without an articulated operative cycle → A cycle of rumour, response and retaliation
+- **Operative Centre:** The characters' bearings become effective through a course of mutually consequential responses.
+- **Underlined sentence:** <u>Rumour, response and retaliation form an operative cycle across characters</u>.
+- **Candidate invariant breath:** Rumour, response and retaliation form an operative cycle across characters
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 24.6 — Architecture
 
 - **Original:** Ventilation changes travel through an operating feedback system.
 - **TCP:** Relating × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Ventilation changes without an established feedback course
+- **Y:** Changes propagated through operating feedback
+- **X → Y:** Ventilation changes without an established feedback course → Changes propagated through operating feedback
+- **Operative Centre:** The system's bearings become effective through the feedback course governing ventilation.
+- **Underlined sentence:** Ventilation <u>changes travel through an operating feedback system</u>.
+- **Candidate invariant breath:** changes travel through an operating feedback system
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 24.7 — Social
 
 - **Original:** Offers, responses and changed offers create ongoing cooperative feedback.
 - **TCP:** Relating × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Offers without an ongoing responsive course
+- **Y:** Cooperative feedback through offers and revised offers
+- **X → Y:** Offers without an ongoing responsive course → Cooperative feedback through offers and revised offers
+- **Operative Centre:** The participants' bearings become operative through successive responsive adjustments.
+- **Underlined sentence:** <u>Offers, responses and changed offers create ongoing cooperative feedback</u>.
+- **Candidate invariant breath:** Offers, responses and changed offers create ongoing cooperative feedback
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 24.8 — Perception
 
 - **Original:** Visuomotor feedback regulates an extended reaching trajectory.
 - **TCP:** Relating × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A reaching course without established feedback regulation
+- **Y:** A trajectory regulated throughout by feedback
+- **X → Y:** A reaching course without established feedback regulation → A trajectory regulated throughout by feedback
+- **Operative Centre:** Perceptual and motor bearings become effective through ongoing trajectory regulation.
+- **Underlined sentence:** <u>Visuomotor feedback regulates an extended reaching trajectory</u>.
+- **Candidate invariant breath:** Visuomotor feedback regulates an extended reaching trajectory
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 24.9 — Computation
 
 - **Original:** A feedback controller sends effects through sensor, controller and actuator.
 - **TCP:** Relating × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Control relations without their operative course specified
+- **Y:** Effects passing through the connected control stages
+- **X → Y:** Control relations without their operative course specified → Effects passing through the connected control stages
+- **Operative Centre:** The control bearings become effective through propagation across the connected stages.
+- **Underlined sentence:** A feedback controller <u>sends effects through sensor, controller and actuator</u>.
+- **Candidate invariant breath:** sends effects through sensor, controller and actuator
+- **Review / uncertainty:** The return from actuator to sensor is not explicitly stated.
 
 #### Cell 24 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. create and reinforce a pheromone-guided foraging trail | 2. Iterating a coupled map makes cross-dependence govern subsequent states | 3. adjustments propagate through … feedback cycle | 4. Moving one … changes illumination of subsequent … through a sensor chain | 5. Rumour, response and retaliation form an operative cycle across characters | 6. changes travel through an operating feedback system | 7. Offers, responses and changed offers create ongoing cooperative feedback | 8. Visuomotor feedback regulates an extended reaching trajectory | 9. sends effects through sensor, controller and actuator
+- **Shared structural movement:** … effects propagate through connected bearings and govern the continuing course …
+- **Differences / missing evidence:** Literal return is not spoken in every example; the canonical description includes propagation. The ant example implies rather than enumerates the feedback links.
+- **Consolidated recognition:** Back into itself. The relational field becomes an operative course of propagation or feedback. Compare 21: a bearing is consummated in a definite response; 24: responses participate in a continuing connected course. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -3828,116 +3828,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** A stream ecosystem regains fish passage after an obstructing debris jam is naturally breached
 - **TCP:** Repair × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A stream course interrupted by obstruction
+- **Y:** Fish passage restored through the stream course
+- **X → Y:** A stream course interrupted by obstruction → Fish passage restored through the stream course
+- **Operative Centre:** The interrupted course is repaired as recovered passage.
+- **Underlined sentence:** A stream ecosystem <u>regains fish passage after an obstructing debris jam is naturally breached</u>
+- **Candidate invariant breath:** regains fish passage after an obstructing debris jam is naturally breached
+- **Review / uncertainty:** One local obstruction is explicit; the full distributed course is inferred, so 30 or Opening is a possible neighbour.
 
 #### 33.2 — Mathematics
 
 - **Original:** A repaired algorithm produces valid results for every input in its stated class.
 - **TCP:** Repair × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An algorithm failing across its required input class
+- **Y:** Valid operation throughout the stated input class
+- **X → Y:** An algorithm failing across its required input class → Valid operation throughout the stated input class
+- **Operative Centre:** Repair is accomplished as restored valid performance across the required cases.
+- **Underlined sentence:** A <u>repaired</u> algorithm <u>produces valid results for every input in its stated class</u>.
+- **Candidate invariant breath:** repaired … produces valid results for every input in its stated class
+- **Review / uncertainty:** The plurality is cases, not necessarily sequential stages.
 
 #### 33.3 — Music
 
 - **Original:** A faulty ensemble transition is repaired so the piece runs through every required handoff.
 - **TCP:** Repair × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A musical course failing at a transition
+- **Y:** A piece executable through every handoff
+- **X → Y:** A musical course failing at a transition → A piece executable through every handoff
+- **Operative Centre:** Repair restores operation across the entire musical course.
+- **Underlined sentence:** A <u>faulty</u> ensemble transition <u>is repaired so the piece runs through every required handoff</u>.
+- **Candidate invariant breath:** faulty … is repaired so the piece runs through every required handoff
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 33.4 — Visual art
 
 - **Original:** A projection-mapping system is repaired so the image tracks the entire moving surface.
 - **TCP:** Repair × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A system failing to track the full surface
+- **Y:** A system tracking throughout the moving surface
+- **X → Y:** A system failing to track the full surface → A system tracking throughout the moving surface
+- **Operative Centre:** Repair restores effective tracking across the required spatial course.
+- **Underlined sentence:** A projection-mapping system <u>is repaired so the image tracks the entire moving surface</u>.
+- **Candidate invariant breath:** is repaired so the image tracks the entire moving surface
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 33.5 — Narrative
 
 - **Original:** A broken causal chain is repaired so the plot's action becomes possible end-to-end.
 - **TCP:** Repair × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An interrupted narrative course
+- **Y:** An actionable narrative course throughout
+- **X → Y:** An interrupted narrative course → An actionable narrative course throughout
+- **Operative Centre:** The causal misfit is repaired as restored feasibility across the action sequence.
+- **Underlined sentence:** A <u>broken causal chain is repaired so</u> the plot's action <u>becomes possible end-to-end</u>.
+- **Candidate invariant breath:** broken causal chain is repaired so … becomes possible end-to-end
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 33.6 — Architecture
 
 - **Original:** Ventilation is repaired from inlet to outlet rather than at one fan.
 - **TCP:** Repair × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A ventilation course not functioning throughout
+- **Y:** Ventilation repaired across its full course
+- **X → Y:** A ventilation course not functioning throughout → Ventilation repaired across its full course
+- **Operative Centre:** The ventilation fault is resolved as restoration throughout the required pathway.
+- **Underlined sentence:** Ventilation <u>is repaired from inlet to outlet rather than at one fan</u>.
+- **Candidate invariant breath:** is repaired from inlet to outlet rather than at one fan
+- **Review / uncertainty:** Actual successful ventilation is implied rather than explicitly asserted.
 
 #### 33.7 — Social
 
 - **Original:** A care arrangement works reliably through its full sequence after repair.
 - **TCP:** Repair × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A care sequence with failed operation
+- **Y:** A reliable care sequence throughout
+- **X → Y:** A care sequence with failed operation → A reliable care sequence throughout
+- **Operative Centre:** Repair is accomplished as restored performance across the care arrangement.
+- **Underlined sentence:** A care arrangement <u>works reliably through its full sequence after repair</u>.
+- **Candidate invariant breath:** works reliably through its full sequence after repair
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 33.8 — Perception
 
 - **Original:** Adaptive control restores reliable reaching through the full motion.
 - **TCP:** Repair × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A reaching movement without reliable operation throughout
+- **Y:** Reliable reaching across the full motion
+- **X → Y:** A reaching movement without reliable operation throughout → Reliable reaching across the full motion
+- **Operative Centre:** The faulty reaching course is repaired through restored performance across its trajectory.
+- **Underlined sentence:** Adaptive control <u>restores reliable reaching through the full motion</u>.
+- **Candidate invariant breath:** restores reliable reaching through the full motion
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 33.9 — Computation
 
 - **Original:** A repaired pipeline successfully executes from input to persisted output.
 - **TCP:** Repair × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An interrupted or failing processing course
+- **Y:** Successful execution throughout the pipeline
+- **X → Y:** An interrupted or failing processing course → Successful execution throughout the pipeline
+- **Operative Centre:** Repair restores effective operation from the beginning to the required end.
+- **Underlined sentence:** A <u>repaired</u> pipeline <u>successfully executes from input to persisted output</u>.
+- **Candidate invariant breath:** repaired … successfully executes from input to persisted output
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### Cell 33 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. regains fish passage after an obstructing debris jam is naturally breached | 2. repaired … produces valid results for every input in its stated class | 3. faulty … is repaired so the piece runs through every required handoff | 4. is repaired so the image tracks the entire moving surface | 5. broken causal chain is repaired so … becomes possible end-to-end | 6. is repaired from inlet to outlet rather than at one fan | 7. works reliably through its full sequence after repair | 8. restores reliable reaching through the full motion | 9. repaired … successfully executes from input to persisted output
+- **Shared structural movement:** … the faulty course is repaired so that it works throughout …
+- **Differences / missing evidence:** Some cases foreground a single obstruction or leave recovered operation implicit. Distributed sufficiency requires more than the mere fact of a local repair.
+- **Consolidated recognition:** Corrected in course. Repair is achieved as restored operation across the necessary range. Compare 30: a decisive locus works again; 33: the course works again throughout. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -4901,116 +4901,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** A termite colony ventilates a mound through architecture and collective behaviour
 - **TCP:** Integration × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Architectural and behavioural contributions without their joint function articulated
+- **Y:** A colony achieving ventilation through coordinated contributions
+- **X → Y:** Architectural and behavioural contributions without their joint function articulated → A colony achieving ventilation through coordinated contributions
+- **Operative Centre:** Complementary contributions become intelligible as one jointly functioning organisation.
+- **Underlined sentence:** A termite colony <u>ventilates a mound through architecture and collective behaviour</u>
+- **Candidate invariant breath:** ventilates a mound through architecture and collective behaviour
+- **Review / uncertainty:** The initial integration is implicit; collective behaviour and architecture speak complementary operation.
 
 #### 42.2 — Mathematics
 
 - **Original:** A system of coupled equations determines a jointly executable update, not merely a list of parts.
 - **TCP:** Integration × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Coupled components without an established joint update
+- **Y:** A jointly executable update
+- **X → Y:** Coupled components without an established joint update → A jointly executable update
+- **Operative Centre:** The coupled parts acquire integrated capacity in their common executable update.
+- **Underlined sentence:** A system of coupled equations <u>determines a jointly executable update, not merely a list of parts</u>.
+- **Candidate invariant breath:** determines a jointly executable update, not merely a list of parts
+- **Review / uncertainty:** Actual execution is not asserted.
 
 #### 42.3 — Music
 
 - **Original:** A small chamber ensemble executes a passage that no single instrument can realise alone.
 - **TCP:** Integration × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Separate instrumental capacities insufficient alone
+- **Y:** A passage jointly realised by the ensemble
+- **X → Y:** Separate instrumental capacities insufficient alone → A passage jointly realised by the ensemble
+- **Operative Centre:** Complementary instrumental capacities become effective as one joint performance.
+- **Underlined sentence:** A small chamber ensemble <u>executes a passage that no single instrument can realise alone</u>.
+- **Candidate invariant breath:** executes a passage that no single instrument can realise alone
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 42.4 — Visual art
 
 - **Original:** Distributed light modules carry out a choreographed visual sequence together.
 - **TCP:** Integration × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Separate lighting modules without joint execution
+- **Y:** Modules jointly performing a visual sequence
+- **X → Y:** Separate lighting modules without joint execution → Modules jointly performing a visual sequence
+- **Operative Centre:** The distributed modules become one operative whole through coordinated performance.
+- **Underlined sentence:** <u>Distributed</u> light modules <u>carry out a choreographed visual sequence together</u>.
+- **Candidate invariant breath:** Distributed … carry out a choreographed visual sequence together
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 42.5 — Narrative
 
 - **Original:** The ensemble can execute a plan only through complementary contributions.
 - **TCP:** Integration × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Separate contributions insufficient in isolation
+- **Y:** A plan executable through complementary contributions
+- **X → Y:** Separate contributions insufficient in isolation → A plan executable through complementary contributions
+- **Operative Centre:** Complementary contributions constitute the ensemble's joint capacity to act.
+- **Underlined sentence:** The ensemble <u>can execute a plan only through complementary contributions</u>.
+- **Candidate invariant breath:** can execute a plan only through complementary contributions
+- **Review / uncertainty:** The acquired capacity is asserted, not actual execution.
 
 #### 42.6 — Architecture
 
 - **Original:** Different service systems work as one building-wide operational ensemble.
 - **TCP:** Integration × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Separate service systems without integrated operation
+- **Y:** Service systems working as one building-wide ensemble
+- **X → Y:** Separate service systems without integrated operation → Service systems working as one building-wide ensemble
+- **Operative Centre:** Distinct service roles become effective as one coordinated building-wide operation.
+- **Underlined sentence:** <u>Different service systems work as one building-wide operational ensemble</u>.
+- **Candidate invariant breath:** Different service systems work as one building-wide operational ensemble
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 42.7 — Social
 
 - **Original:** A rescue group can accomplish a task through complementary roles.
 - **TCP:** Integration × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Individual capacities without established collective competence
+- **Y:** Collective capacity through complementary roles
+- **X → Y:** Individual capacities without established collective competence → Collective capacity through complementary roles
+- **Operative Centre:** The group becomes jointly capable through the operative complementarity of its roles.
+- **Underlined sentence:** A rescue group <u>can accomplish a task through complementary roles</u>.
+- **Candidate invariant breath:** can accomplish a task through complementary roles
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 42.8 — Perception
 
 - **Original:** Vision and touch jointly guide a practical task.
 - **TCP:** Integration × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Separate sensory contributions without articulated joint guidance
+- **Y:** Vision and touch jointly guiding action
+- **X → Y:** Separate sensory contributions without articulated joint guidance → Vision and touch jointly guiding action
+- **Operative Centre:** Distinct sensory contributions become one effective capacity in practical guidance.
+- **Underlined sentence:** <u>Vision and touch jointly guide a practical task</u>.
+- **Candidate invariant breath:** Vision and touch jointly guide a practical task
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 42.9 — Computation
 
 - **Original:** Distributed workers jointly execute one service through complementary tasks.
 - **TCP:** Integration × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Separate workers and tasks without established joint execution
+- **Y:** One service jointly executed through complementary tasks
+- **X → Y:** Separate workers and tasks without established joint execution → One service jointly executed through complementary tasks
+- **Operative Centre:** Complementary task roles become effective as one distributed operational whole.
+- **Underlined sentence:** <u>Distributed workers jointly execute one service through complementary tasks</u>.
+- **Candidate invariant breath:** Distributed workers jointly execute one service through complementary tasks
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### Cell 42 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. ventilates a mound through architecture and collective behaviour | 2. determines a jointly executable update, not merely a list of parts | 3. executes a passage that no single instrument can realise alone | 4. Distributed … carry out a choreographed visual sequence together | 5. can execute a plan only through complementary contributions | 6. Different service systems work as one building-wide operational ensemble | 7. can accomplish a task through complementary roles | 8. Vision and touch jointly guide a practical task | 9. Distributed workers jointly execute one service through complementary tasks
+- **Shared structural movement:** … complementary contributions jointly accomplish what their separate roles cannot …
+- **Differences / missing evidence:** Some examples state acquired competence instead of enacted performance; Nature and Perception leave prior separation implicit. A common goal does not by itself establish complementary integration.
+- **Consolidated recognition:** In operation. Distributed unity is achieved as coordinated competence across complementary roles. Compare 39: joint capacity through a coordinating centre; 42: joint performance through the distributed role array. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -5974,116 +5974,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** A microbial immune defence repertoire neutralises several phage variants in a defined environment
 - **TCP:** Settlement × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A range of phage challenges not yet neutralised
+- **Y:** Several variants neutralised by the repertoire
+- **X → Y:** A range of phage challenges not yet neutralised → Several variants neutralised by the repertoire
+- **Operative Centre:** The range of challenges is read as discharged through a repertoire of effective responses.
+- **Underlined sentence:** A microbial immune defence repertoire <u>neutralises several phage variants in a defined environment</u>
+- **Candidate invariant breath:** neutralises several phage variants in a defined environment
+- **Review / uncertainty:** A live demand is analogical; differentiated defence responses also suggest 06.
 
 #### 51.2 — Mathematics
 
 - **Original:** A total algorithm's proof provides an executable outcome for every permitted input.
 - **TCP:** Settlement × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Outstanding outcome demands across the permitted input class
+- **Y:** Executable outcomes specified for every permitted input
+- **X → Y:** Outstanding outcome demands across the permitted input class → Executable outcomes specified for every permitted input
+- **Operative Centre:** The range of required cases is settled as an executable account.
+- **Underlined sentence:** A total algorithm's proof <u>provides an executable outcome for every permitted input</u>.
+- **Candidate invariant breath:** provides an executable outcome for every permitted input
+- **Review / uncertainty:** Proof of totality and executability are foregrounded; actual execution is not asserted.
 
 #### 51.3 — Music
 
 - **Original:** A scored ensemble finale resolves all necessary cue choices in an executable sequence, from ritardando through cutoff.
 - **TCP:** Settlement × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Outstanding cue choices across a finale
+- **Y:** All cue choices resolved in an executable course
+- **X → Y:** Outstanding cue choices across a finale → All cue choices resolved in an executable course
+- **Operative Centre:** The musical demands are discharged as a determinate sequence of executable continuation.
+- **Underlined sentence:** A scored ensemble finale <u>resolves all necessary cue choices in an executable sequence, from ritardando through cutoff</u>.
+- **Candidate invariant breath:** resolves all necessary cue choices in an executable sequence, from ritardando through cutoff
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 51.4 — Visual art
 
 - **Original:** A production score specifies executable instructions for each part of a kinetic sculpture.
 - **TCP:** Settlement × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Production choices awaiting specification across parts
+- **Y:** Executable instructions specified across parts
+- **X → Y:** Production choices awaiting specification across parts → Executable instructions specified across parts
+- **Operative Centre:** The production demands are read as settled in an executable course for every part.
+- **Underlined sentence:** A production score <u>specifies executable instructions for each part</u> of a kinetic sculpture.
+- **Candidate invariant breath:** specifies executable instructions for each part
+- **Review / uncertainty:** Prior unresolved choices are implicit; the score may also illustrate integration.
 
 #### 51.5 — Narrative
 
 - **Original:** A step-by-step plan closes every remaining procedural choice in an escape story.
 - **TCP:** Settlement × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Outstanding procedural choices throughout an escape
+- **Y:** Every remaining choice closed by the plan
+- **X → Y:** Outstanding procedural choices throughout an escape → Every remaining choice closed by the plan
+- **Operative Centre:** The procedural demands are discharged as a determinate executable course.
+- **Underlined sentence:** A step-by-step plan <u>closes every remaining procedural choice</u> in an escape story.
+- **Candidate invariant breath:** closes every remaining procedural choice
+- **Review / uncertainty:** Executability is supplied by the step-by-step plan; actual escape is not asserted.
 
 #### 51.6 — Architecture
 
 - **Original:** The project sequence specifies all necessary dependent stages for execution.
 - **TCP:** Settlement × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Necessary stages awaiting determinate specification
+- **Y:** All dependent stages specified for execution
+- **X → Y:** Necessary stages awaiting determinate specification → All dependent stages specified for execution
+- **Operative Centre:** The project demands are settled across the stages as an executable course.
+- **Underlined sentence:** The project sequence <u>specifies all necessary dependent stages for execution</u>.
+- **Candidate invariant breath:** specifies all necessary dependent stages for execution
+- **Review / uncertainty:** Prior unresolved decisions are implicit.
 
 #### 51.7 — Social
 
 - **Original:** A shared action plan removes undecided handoffs across the undertaking.
 - **TCP:** Settlement × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Undecided handoffs throughout an undertaking
+- **Y:** Handoffs determined across the shared plan
+- **X → Y:** Undecided handoffs throughout an undertaking → Handoffs determined across the shared plan
+- **Operative Centre:** The outstanding procedural choices are discharged as a determinate course of action.
+- **Underlined sentence:** A shared action plan <u>removes undecided handoffs across the undertaking</u>.
+- **Candidate invariant breath:** removes undecided handoffs across the undertaking
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 51.8 — Perception
 
 - **Original:** A scanning procedure specifies how remaining targets will be inspected.
 - **TCP:** Settlement × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Outstanding inspection decisions across targets
+- **Y:** A specified course for remaining inspections
+- **X → Y:** Outstanding inspection decisions across targets → A specified course for remaining inspections
+- **Operative Centre:** The remaining inspection demands are discharged as a determinate procedure.
+- **Underlined sentence:** A scanning procedure <u>specifies how remaining targets will be inspected</u>.
+- **Candidate invariant breath:** specifies how remaining targets will be inspected
+- **Review / uncertainty:** The search itself is not finished; it is the procedural demand that is settled.
 
 #### 51.9 — Computation
 
 - **Original:** A workflow engine holds executable instructions across all required stages.
 - **TCP:** Settlement × Distributed × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Required stages without a settled executable course
+- **Y:** Executable instructions across all required stages
+- **X → Y:** Required stages without a settled executable course → Executable instructions across all required stages
+- **Operative Centre:** The workflow demands are read as discharged in a determinate executable course.
+- **Underlined sentence:** A workflow engine <u>holds executable instructions across all required stages</u>.
+- **Candidate invariant breath:** holds executable instructions across all required stages
+- **Review / uncertainty:** Prior unresolved decisions are implicit; actual execution is not asserted.
 
 #### Cell 51 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. neutralises several phage variants in a defined environment | 2. provides an executable outcome for every permitted input | 3. resolves all necessary cue choices in an executable sequence, from ritardando through cutoff | 4. specifies executable instructions for each part | 5. closes every remaining procedural choice | 6. specifies all necessary dependent stages for execution | 7. removes undecided handoffs across the undertaking | 8. specifies how remaining targets will be inspected | 9. holds executable instructions across all required stages
+- **Shared structural movement:** … all required choices are discharged as an executable course …
+- **Differences / missing evidence:** Nature is analogical and can suggest Differentiation. Several examples specify instructions without explicitly speaking prior unresolvedness; distinction from Integration depends on closure of outstanding procedural demands.
+- **Consolidated recognition:** Settled across the cases. The demands throughout an undertaking are settled in what can now be done without further requisite choices. Compare 48: a decisive resolution determines continuation; 51: continuation is determined across the required cases or stages. Provisional examination; canonical assignments unchanged.
 
 ---
 
