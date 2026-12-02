@@ -1,6 +1,6 @@
 # The Invariant Breath — Working Atlas
 
-Status: 162/486 examined; 18/54 comparative studies completed.
+Status: 216/486 examined; 24/54 comparative studies completed.
 
 Source: [Selected Atlas](THE_54_BEST_EXAMPLES_01-54.md), blob 745d576ac7543d9c9398a383e204947ee7709b96. Canonical reference: [The 54](THE_54_CONTROL.md).
 
@@ -371,116 +371,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** An embryo develops a spatially ordered map of different cell fates
 - **TCP:** Differentiation × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Cell fates not yet spatially differentiated
+- **Y:** A spatially articulated field of different cell fates
+- **X → Y:** Cell fates not yet spatially differentiated → A spatially articulated field of different cell fates
+- **Operative Centre:** The field becomes determinate through the differentiation of cell fates across it.
+- **Underlined sentence:** An embryo <u>develops a spatially ordered map of different cell fates</u>
+- **Candidate invariant breath:** develops a spatially ordered map of different cell fates
+- **Review / uncertainty:** The prior undifferentiated condition is implicit.
 
 #### 04.2 — Mathematics
 
 - **Original:** A symmetric matrix's orthogonal eigenspaces differentiate the whole vector space.
 - **TCP:** Differentiation × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A vector space considered without its spectral distinctions
+- **Y:** A vector space articulated into orthogonal eigenspaces
+- **X → Y:** A vector space considered without its spectral distinctions → A vector space articulated into orthogonal eigenspaces
+- **Operative Centre:** The entire space becomes intelligibly differentiated through its eigenspaces.
+- **Underlined sentence:** A symmetric matrix's <u>orthogonal eigenspaces differentiate the whole vector space</u>.
+- **Candidate invariant breath:** orthogonal eigenspaces differentiate the whole vector space
+- **Review / uncertainty:** The usual real symmetric matrix setting is assumed; this is a logical articulation, not a temporal change.
 
 #### 04.3 — Music
 
 - **Original:** A dense orchestral passage becomes audible as three clearly distinguishable instrumental lines after a change in orchestration.
 - **TCP:** Differentiation × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A passage whose lines are not clearly distinguishable
+- **Y:** A passage with three distinctly audible lines
+- **X → Y:** A passage whose lines are not clearly distinguishable → A passage with three distinctly audible lines
+- **Operative Centre:** The audible field becomes articulated across its constituent lines.
+- **Underlined sentence:** A <u>dense</u> orchestral passage <u>becomes audible as three clearly distinguishable instrumental lines</u> after a change in orchestration.
+- **Candidate invariant breath:** dense … becomes audible as three clearly distinguishable instrumental lines
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 04.4 — Visual art
 
 - **Original:** A painter separates overlapping colour regions across a once-flat canvas.
 - **TCP:** Differentiation × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An insufficiently differentiated pictorial field
+- **Y:** A canvas with distinctly articulated colour regions
+- **X → Y:** An insufficiently differentiated pictorial field → A canvas with distinctly articulated colour regions
+- **Operative Centre:** The picture becomes differentiated across its relevant spatial field.
+- **Underlined sentence:** A painter <u>separates overlapping colour regions across a once-flat canvas</u>.
+- **Candidate invariant breath:** separates overlapping colour regions across a once-flat canvas
+- **Review / uncertainty:** The wording leaves the precise relation between overlap and flatness unspecified.
 
 #### 04.5 — Narrative
 
 - **Original:** Distinct timelines are separated across an intercut film.
 - **TCP:** Differentiation × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Intercut timelines not clearly distinguished
+- **Y:** A film with its timelines distinctly articulated
+- **X → Y:** Intercut timelines not clearly distinguished → A film with its timelines distinctly articulated
+- **Operative Centre:** The narrative field becomes intelligible through distinctions among its timelines.
+- **Underlined sentence:** <u>Distinct timelines are separated across an intercut</u> film.
+- **Candidate invariant breath:** Distinct timelines are separated across an intercut
+- **Review / uncertainty:** The timelines are already called distinct; the achievement is making their separation available.
 
 #### 04.6 — Architecture
 
 - **Original:** An undifferentiated complex receives legible distinct room zones.
 - **TCP:** Differentiation × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A complex without legible zoning
+- **Y:** A complex articulated into distinct room zones
+- **X → Y:** A complex without legible zoning → A complex articulated into distinct room zones
+- **Operative Centre:** The complex becomes determinate across its differentiated spatial zones.
+- **Underlined sentence:** An <u>undifferentiated</u> complex <u>receives legible distinct room zones</u>.
+- **Candidate invariant breath:** undifferentiated … receives legible distinct room zones
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 04.7 — Social
 
 - **Original:** A group learns distinctions among members' different needs.
 - **TCP:** Differentiation × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Members' needs treated or understood without sufficient distinction
+- **Y:** A differentiated understanding of needs across members
+- **X → Y:** Members' needs treated or understood without sufficient distinction → A differentiated understanding of needs across members
+- **Operative Centre:** The group's understanding becomes articulated across the different needs of its members.
+- **Underlined sentence:** A group <u>learns distinctions among members' different needs</u>.
+- **Candidate invariant breath:** learns distinctions among members' different needs
+- **Review / uncertainty:** No subsequent practical allocation is asserted.
 
 #### 04.8 — Perception
 
 - **Original:** A once-undifferentiated texture separates into detectable regions.
 - **TCP:** Differentiation × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An undifferentiated texture
+- **Y:** A texture articulated into detectable regions
+- **X → Y:** An undifferentiated texture → A texture articulated into detectable regions
+- **Operative Centre:** The perceptual field becomes determinate as a differentiated range.
+- **Underlined sentence:** A <u>once-undifferentiated</u> texture <u>separates into detectable regions</u>.
+- **Candidate invariant breath:** once-undifferentiated … separates into detectable regions
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 04.9 — Computation
 
 - **Original:** A typechecker distinguishes constructors across an entire datatype.
 - **TCP:** Differentiation × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A datatype considered without its constructor distinctions
+- **Y:** A datatype with its constructors distinctly recognised across its scope
+- **X → Y:** A datatype considered without its constructor distinctions → A datatype with its constructors distinctly recognised across its scope
+- **Operative Centre:** The datatype becomes articulated across the distinctions among its constructors.
+- **Underlined sentence:** A typechecker <u>distinguishes constructors across an entire datatype</u>.
+- **Candidate invariant breath:** distinguishes constructors across an entire datatype
+- **Review / uncertainty:** The wording may also suggest operational discrimination (06); this reading foregrounds the established distinctions.
 
 #### Cell 04 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. develops a spatially ordered map of different cell fates | 2. orthogonal eigenspaces differentiate the whole vector space | 3. dense … becomes audible as three clearly distinguishable instrumental lines | 4. separates overlapping colour regions across a once-flat canvas | 5. Distinct timelines are separated across an intercut | 6. undifferentiated … receives legible distinct room zones | 7. learns distinctions among members' different needs | 8. once-undifferentiated … separates into detectable regions | 9. distinguishes constructors across an entire datatype
+- **Shared structural movement:** … a formerly undifferentiated field becomes articulated into distinct regions or kinds …
+- **Differences / missing evidence:** Across, whole, entire, regions and plural distinctions speak the distributed scope. Several examples imply rather than narrate prior conflation; computation can invite an Efficacy reading.
+- **Consolidated recognition:** Within this. A field stands as an articulated range of differences, not merely one identified member. Compare 01: a particular becomes determinate; 04: the differentiation of the field becomes determinate. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -1444,116 +1444,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** A braided river develops multiple channels around shifting sediment bars
 - **TCP:** Opening × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A river without the newly developed range of channels
+- **Y:** A river with multiple available channels
+- **X → Y:** A river without the newly developed range of channels → A river with multiple available channels
+- **Operative Centre:** The range of passages becomes established through the development of multiple channels.
+- **Underlined sentence:** A braided river <u>develops multiple channels around</u> shifting sediment bars
+- **Candidate invariant breath:** develops multiple channels around
+- **Review / uncertainty:** Prior restriction is implicit; actual flow is not the selected achievement.
 
 #### 13.2 — Mathematics
 
 - **Original:** A graph gains alternative routes between previously disconnected vertices.
 - **TCP:** Opening × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Vertices without connecting routes
+- **Y:** Vertices connected by alternative routes
+- **X → Y:** Vertices without connecting routes → Vertices connected by alternative routes
+- **Operative Centre:** A formerly unavailable repertoire of routes becomes established between the vertices.
+- **Underlined sentence:** A graph <u>gains alternative routes between previously disconnected vertices</u>.
+- **Candidate invariant breath:** gains alternative routes between previously disconnected vertices
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 13.3 — Music
 
 - **Original:** A melodic cell develops two distinct viable continuations at a fork.
 - **TCP:** Opening × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A melodic cell without the two established continuations
+- **Y:** Two viable melodic continuations
+- **X → Y:** A melodic cell without the two established continuations → Two viable melodic continuations
+- **Operative Centre:** The musical possibility field opens into a definite repertoire of alternatives.
+- **Underlined sentence:** A melodic cell <u>develops two distinct viable continuations at a fork</u>.
+- **Candidate invariant breath:** develops two distinct viable continuations at a fork
+- **Review / uncertainty:** The fork is focal as a location, but the plurality of available continuations constitutes completion.
 
 #### 13.4 — Visual art
 
 - **Original:** Several paths through a sculpture garden become visible at once.
 - **TCP:** Opening × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Paths not jointly available to visual recognition
+- **Y:** Several simultaneously visible paths
+- **X → Y:** Paths not jointly available to visual recognition → Several simultaneously visible paths
+- **Operative Centre:** A repertoire of passages becomes available to perception.
+- **Underlined sentence:** <u>Several paths through</u> a sculpture garden <u>become visible at once</u>.
+- **Candidate invariant breath:** Several paths through … become visible at once
+- **Review / uncertainty:** The paths may already physically exist; visual availability is the achievement.
 
 #### 13.5 — Narrative
 
 - **Original:** The plot opens three credible futures for a protagonist.
 - **TCP:** Opening × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A restricted narrative possibility field
+- **Y:** Three credible narrative futures
+- **X → Y:** A restricted narrative possibility field → Three credible narrative futures
+- **Operative Centre:** The narrative opens into a definite range of viable alternatives.
+- **Underlined sentence:** The plot <u>opens three credible futures</u> for a protagonist.
+- **Candidate invariant breath:** opens three credible futures
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 13.6 — Architecture
 
 - **Original:** Several alternate public routes through a site become available.
 - **TCP:** Opening × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Restricted public passage
+- **Y:** Several available public routes
+- **X → Y:** Restricted public passage → Several available public routes
+- **Operative Centre:** A range of alternative passages becomes established across the site.
+- **Underlined sentence:** <u>Several alternate public routes through</u> a site <u>become available</u>.
+- **Candidate invariant breath:** Several alternate public routes through … become available
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 13.7 — Social
 
 - **Original:** A community develops several workable routes for participation.
 - **TCP:** Opening × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A restricted repertoire of participation routes
+- **Y:** Several available workable routes
+- **X → Y:** A restricted repertoire of participation routes → Several available workable routes
+- **Operative Centre:** The community acquires an established repertoire of ways to participate.
+- **Underlined sentence:** A community <u>develops several workable routes for participation</u>.
+- **Candidate invariant breath:** develops several workable routes for participation
+- **Review / uncertainty:** Workable signals viability; the achievement foregrounded is the available range, not actual participation.
 
 #### 13.8 — Perception
 
 - **Original:** Several perceptual interpretations become genuinely available.
 - **TCP:** Opening × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Restricted interpretive possibilities
+- **Y:** Several genuinely available interpretations
+- **X → Y:** Restricted interpretive possibilities → Several genuinely available interpretations
+- **Operative Centre:** The perceptual field opens into a range of available interpretations.
+- **Underlined sentence:** <u>Several perceptual interpretations become genuinely available</u>.
+- **Candidate invariant breath:** Several perceptual interpretations become genuinely available
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 13.9 — Computation
 
 - **Original:** A service exposes multiple independent API routes.
 - **TCP:** Opening × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A restricted range of exposed routes
+- **Y:** Multiple exposed independent routes
+- **X → Y:** A restricted range of exposed routes → Multiple exposed independent routes
+- **Operative Centre:** A repertoire of alternative entry routes becomes established.
+- **Underlined sentence:** A service <u>exposes multiple independent API routes</u>.
+- **Candidate invariant breath:** exposes multiple independent API routes
+- **Review / uncertainty:** Actual invocation is not asserted.
 
 #### Cell 13 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. develops multiple channels around | 2. gains alternative routes between previously disconnected vertices | 3. develops two distinct viable continuations at a fork | 4. Several paths through … become visible at once | 5. opens three credible futures | 6. Several alternate public routes through … become available | 7. develops several workable routes for participation | 8. Several perceptual interpretations become genuinely available | 9. exposes multiple independent API routes
+- **Shared structural movement:** … several alternative ways become available …
+- **Differences / missing evidence:** Multiple, alternative, several, two and three make plurality audible. Some openings concern perceptual availability rather than physical construction; viability is distinct from exercised traversal.
+- **Consolidated recognition:** Another way through. Availability is established across a plurality of possible passages. Compare 10: one entrance stands available; 13: the repertoire of entrances or continuations stands available. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -2517,116 +2517,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** Successive sedimentary strata become a preserved order of deposition
 - **TCP:** Relating × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Depositions without their order yet available as a preserved arrangement
+- **Y:** Strata articulating an established depositional order
+- **X → Y:** Depositions without their order yet available as a preserved arrangement → Strata articulating an established depositional order
+- **Operative Centre:** Successive layers establish a preserved arrangement of temporal bearings.
+- **Underlined sentence:** <u>Successive</u> sedimentary strata <u>become a preserved order of deposition</u>
+- **Candidate invariant breath:** Successive … become a preserved order of deposition
+- **Review / uncertainty:** The opening condition is inferred from formation; the sentence speaks preserved order.
 
 #### 22.2 — Mathematics
 
 - **Original:** A partial order establishes how elements are related, including incomparabilities.
 - **TCP:** Relating × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Elements without a specified order relation
+- **Y:** An articulated partial order with comparable and incomparable elements
+- **X → Y:** Elements without a specified order relation → An articulated partial order with comparable and incomparable elements
+- **Operative Centre:** The plurality acquires a determinate configuration of ordering relations.
+- **Underlined sentence:** A partial order <u>establishes how elements are related, including incomparabilities</u>.
+- **Candidate invariant breath:** establishes how elements are related, including incomparabilities
+- **Review / uncertainty:** This need not be a total or linear sequence.
 
 #### 22.3 — Music
 
 - **Original:** A canon establishes the entry order of three voices and their shared melodic sequence.
 - **TCP:** Relating × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Voices without an established entry arrangement
+- **Y:** Voices with established entries and shared sequence
+- **X → Y:** Voices without an established entry arrangement → Voices with established entries and shared sequence
+- **Operative Centre:** The musical plurality acquires a determinate sequential arrangement.
+- **Underlined sentence:** A canon <u>establishes the entry order of three voices and their shared melodic sequence</u>.
+- **Candidate invariant breath:** establishes the entry order of three voices and their shared melodic sequence
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 22.4 — Visual art
 
 - **Original:** An arrangement of illustrated panels establishes their reading order.
 - **TCP:** Relating × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Panels without a determined reading sequence
+- **Y:** Panels with an established reading sequence
+- **X → Y:** Panels without a determined reading sequence → Panels with an established reading sequence
+- **Operative Centre:** The panels acquire a determinate configuration of sequential bearings.
+- **Underlined sentence:** An arrangement of illustrated panels <u>establishes their reading order</u>.
+- **Candidate invariant breath:** establishes their reading order
+- **Review / uncertainty:** The range of panels is supplied by the surrounding words.
 
 #### 22.5 — Narrative
 
 - **Original:** Intercut scenes establish which event preceded the others.
 - **TCP:** Relating × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Events whose temporal bearings are unclear
+- **Y:** Events with a definite precedence relation
+- **X → Y:** Events whose temporal bearings are unclear → Events with a definite precedence relation
+- **Operative Centre:** The narrative events acquire an established temporal bearing across the relevant sequence.
+- **Underlined sentence:** Intercut scenes <u>establish which event preceded the others</u>.
+- **Candidate invariant breath:** establish which event preceded the others
+- **Review / uncertainty:** Only one precedence relation is explicit; a complete ordering of all events is not necessarily established.
 
 #### 22.6 — Architecture
 
 - **Original:** The circulation plan establishes how corridors and stairs interconnect.
 - **TCP:** Relating × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Circulation elements without specified interconnection
+- **Y:** An articulated arrangement of circulation connections
+- **X → Y:** Circulation elements without specified interconnection → An articulated arrangement of circulation connections
+- **Operative Centre:** The circulation field becomes determinate in its configuration of connections.
+- **Underlined sentence:** The circulation plan <u>establishes how corridors and stairs interconnect</u>.
+- **Candidate invariant breath:** establishes how corridors and stairs interconnect
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 22.7 — Social
 
 - **Original:** An organisation establishes a complete succession of responsibilities.
 - **TCP:** Relating × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Responsibilities without a determined succession
+- **Y:** A complete succession of responsibilities
+- **X → Y:** Responsibilities without a determined succession → A complete succession of responsibilities
+- **Operative Centre:** The responsibilities acquire an established sequential configuration.
+- **Underlined sentence:** An organisation <u>establishes a complete succession of responsibilities</u>.
+- **Candidate invariant breath:** establishes a complete succession of responsibilities
+- **Review / uncertainty:** Integration is a neighbour if role membership rather than succession is foregrounded.
 
 #### 22.8 — Perception
 
 - **Original:** A sequence of flashes becomes ordered in experienced time.
 - **TCP:** Relating × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Flashes without a determined experienced order
+- **Y:** Flashes articulated in experienced temporal order
+- **X → Y:** Flashes without a determined experienced order → Flashes articulated in experienced temporal order
+- **Operative Centre:** The perceptual plurality acquires an established temporal arrangement.
+- **Underlined sentence:** A <u>sequence</u> of flashes <u>becomes ordered in experienced time</u>.
+- **Candidate invariant breath:** sequence … becomes ordered in experienced time
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 22.9 — Computation
 
 - **Original:** A dependency graph establishes a complete required ordering.
 - **TCP:** Relating × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Dependencies without an articulated required ordering
+- **Y:** An established ordering across the dependency field
+- **X → Y:** Dependencies without an articulated required ordering → An established ordering across the dependency field
+- **Operative Centre:** The dependencies become intelligible as a complete configuration of required bearings.
+- **Underlined sentence:** A dependency graph <u>establishes a complete required ordering</u>.
+- **Candidate invariant breath:** establishes a complete required ordering
+- **Review / uncertainty:** A graph may encode partial rather than unique total order.
 
 #### Cell 22 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. Successive … become a preserved order of deposition | 2. establishes how elements are related, including incomparabilities | 3. establishes the entry order of three voices and their shared melodic sequence | 4. establishes their reading order | 5. establish which event preceded the others | 6. establishes how corridors and stairs interconnect | 7. establishes a complete succession of responsibilities | 8. sequence … becomes ordered in experienced time | 9. establishes a complete required ordering
+- **Shared structural movement:** … the bearings among a plurality stand established as an arrangement …
+- **Differences / missing evidence:** Order, succession, sequence and interconnect articulate different forms of distributed relation. The narrative example only explicitly establishes a precedence bearing, not necessarily every bearing in the field.
+- **Consolidated recognition:** Then. What stands is the articulated configuration of connections or order. Compare 19: one connection stands established; 22: the arrangement of bearings across a plurality stands established. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -3590,116 +3590,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** A plant leaf's early distorted vein pattern is reorganised through development
 - **TCP:** Repair × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A distorted vein pattern
+- **Y:** A reorganised vein pattern
+- **X → Y:** A distorted vein pattern → A reorganised vein pattern
+- **Operative Centre:** The disrupted pattern is read as corrected across its organisation.
+- **Underlined sentence:** A plant leaf's <u>early distorted vein pattern is reorganised</u> through development
+- **Candidate invariant breath:** early distorted vein pattern is reorganised
+- **Review / uncertainty:** Correctness of the resulting pattern and its full extent are implicit; reorganisation alone does not establish repair.
 
 #### 31.2 — Mathematics
 
 - **Original:** A system of equations is corrected until all its constraints are jointly satisfied.
 - **TCP:** Repair × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A system failing one or more constraints
+- **Y:** A corrected system satisfying all constraints together
+- **X → Y:** A system failing one or more constraints → A corrected system satisfying all constraints together
+- **Operative Centre:** The misfit is resolved as a sound configuration across all required constraints.
+- **Underlined sentence:** A system of equations <u>is corrected until all its constraints are jointly satisfied</u>.
+- **Candidate invariant breath:** is corrected until all its constraints are jointly satisfied
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 31.3 — Music
 
 - **Original:** A copied four-part score is corrected until all referenced entries and rhythmic totals agree.
 - **TCP:** Repair × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A score with inconsistencies across its entries and totals
+- **Y:** A score with all required entries and totals agreeing
+- **X → Y:** A score with inconsistencies across its entries and totals → A score with all required entries and totals agreeing
+- **Operative Centre:** The score is repaired through consistency across its implicated range.
+- **Underlined sentence:** A copied four-part score <u>is corrected until all referenced entries and rhythmic totals agree</u>.
+- **Candidate invariant breath:** is corrected until all referenced entries and rhythmic totals agree
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 31.4 — Visual art
 
 - **Original:** A warped tiled image is corrected coherently across every tile.
 - **TCP:** Repair × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A distorted tiled image
+- **Y:** A coherently corrected image across all tiles
+- **X → Y:** A distorted tiled image → A coherently corrected image across all tiles
+- **Operative Centre:** The visual misfit is resolved across the complete tiled field.
+- **Underlined sentence:** A <u>warped</u> tiled image <u>is corrected coherently across every tile</u>.
+- **Candidate invariant breath:** warped … is corrected coherently across every tile
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 31.5 — Narrative
 
 - **Original:** All chapters are revised until the chronology is consistent.
 - **TCP:** Repair × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Chapters with inconsistent chronology
+- **Y:** Chapters with consistent chronology throughout
+- **X → Y:** Chapters with inconsistent chronology → Chapters with consistent chronology throughout
+- **Operative Centre:** The narrative is repaired as a chronologically sound whole across its chapters.
+- **Underlined sentence:** <u>All chapters are revised until the chronology is consistent</u>.
+- **Candidate invariant breath:** All chapters are revised until the chronology is consistent
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 31.6 — Architecture
 
 - **Original:** A misaligned façade grid is corrected across all bays.
 - **TCP:** Repair × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A façade grid with misalignment
+- **Y:** A grid correctly aligned across all bays
+- **X → Y:** A façade grid with misalignment → A grid correctly aligned across all bays
+- **Operative Centre:** The architectural misfit is resolved throughout its required spatial range.
+- **Underlined sentence:** A <u>misaligned</u> façade grid <u>is corrected across all bays</u>.
+- **Candidate invariant breath:** misaligned … is corrected across all bays
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 31.7 — Social
 
 - **Original:** Several conflicting commitments are corrected into one consistent schedule.
 - **TCP:** Repair × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Conflicting commitments
+- **Y:** A consistent schedule of commitments
+- **X → Y:** Conflicting commitments → A consistent schedule of commitments
+- **Operative Centre:** The conflicts are repaired as a jointly consistent arrangement.
+- **Underlined sentence:** <u>Several conflicting commitments are corrected into one consistent schedule</u>.
+- **Candidate invariant breath:** Several conflicting commitments are corrected into one consistent schedule
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 31.8 — Perception
 
 - **Original:** A visual account is corrected across multiple inconsistent cues.
 - **TCP:** Repair × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A visual account inconsistent across cues
+- **Y:** A visual account corrected across the relevant cues
+- **X → Y:** A visual account inconsistent across cues → A visual account corrected across the relevant cues
+- **Operative Centre:** The perceptual account becomes sound through correction across the implicated cues.
+- **Underlined sentence:** A visual account <u>is corrected across multiple inconsistent cues</u>.
+- **Candidate invariant breath:** is corrected across multiple inconsistent cues
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 31.9 — Computation
 
 - **Original:** Inconsistencies are removed across all database replicas.
 - **TCP:** Repair × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Database replicas with inconsistencies
+- **Y:** Consistent replicas across the required set
+- **X → Y:** Database replicas with inconsistencies → Consistent replicas across the required set
+- **Operative Centre:** The replicated arrangement is repaired as a consistent configuration throughout.
+- **Underlined sentence:** <u>Inconsistencies are removed across all database replicas</u>.
+- **Candidate invariant breath:** Inconsistencies are removed across all database replicas
+- **Review / uncertainty:** The particular consistency criterion is unstated.
 
 #### Cell 31 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. early distorted vein pattern is reorganised | 2. is corrected until all its constraints are jointly satisfied | 3. is corrected until all referenced entries and rhythmic totals agree | 4. warped … is corrected coherently across every tile | 5. All chapters are revised until the chronology is consistent | 6. misaligned … is corrected across all bays | 7. Several conflicting commitments are corrected into one consistent schedule | 8. is corrected across multiple inconsistent cues | 9. Inconsistencies are removed across all database replicas
+- **Shared structural movement:** … is corrected across the range until the required positions agree …
+- **Differences / missing evidence:** All, every, jointly, across and consistent carry distributed adequacy. Nature is weak on explicit correctness; the original flipping metaphor is not literally expressed in every example.
+- **Consolidated recognition:** Does it still hold across? The corrected configuration stands sound throughout its implicated range. Compare 28: a decisive local fault is corrected; 31: the correction must hold across the relevant plurality. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -4663,116 +4663,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** A mature leaf exhibits epidermis, mesophyll and vascular tissues as one organised organ
 - **TCP:** Integration × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Tissues considered before their organisation as an organ
+- **Y:** One organ with differentiated tissue roles
+- **X → Y:** Tissues considered before their organisation as an organ → One organ with differentiated tissue roles
+- **Operative Centre:** The tissue plurality is intelligible as the differentiated composition of one organ.
+- **Underlined sentence:** A mature leaf <u>exhibits epidermis, mesophyll and vascular tissues as one organised organ</u>
+- **Candidate invariant breath:** exhibits epidermis, mesophyll and vascular tissues as one organised organ
+- **Review / uncertainty:** The mature state is explicit; the prior integration is inferred. Tissue roles are supplied by their biological identities.
 
 #### 40.2 — Mathematics
 
 - **Original:** A direct-sum decomposition gives each subspace a determinate place in the whole vector space.
 - **TCP:** Integration × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Subspaces without their places in a whole yet articulated
+- **Y:** A whole with each subspace in its determinate place
+- **X → Y:** Subspaces without their places in a whole yet articulated → A whole with each subspace in its determinate place
+- **Operative Centre:** The subspaces acquire differentiated membership in the articulated vector-space whole.
+- **Underlined sentence:** A direct-sum decomposition <u>gives each subspace a determinate place in the whole vector space</u>.
+- **Candidate invariant breath:** gives each subspace a determinate place in the whole vector space
+- **Review / uncertainty:** Logical rather than temporal traversal.
 
 #### 40.3 — Music
 
 - **Original:** A string quartet arrangement assigns distinct melodic, bass, rhythmic and inner-voice roles.
 - **TCP:** Integration × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Musical contributions without an articulated role arrangement
+- **Y:** A quartet arrangement with differentiated musical roles
+- **X → Y:** Musical contributions without an articulated role arrangement → A quartet arrangement with differentiated musical roles
+- **Operative Centre:** The musical parts acquire determinate roles in the organised ensemble.
+- **Underlined sentence:** A string quartet arrangement <u>assigns distinct melodic, bass, rhythmic and inner-voice roles</u>.
+- **Candidate invariant breath:** assigns distinct melodic, bass, rhythmic and inner-voice roles
+- **Review / uncertainty:** The quartet supplies the whole; no joint execution is asserted.
 
 #### 40.4 — Visual art
 
 - **Original:** Pieces settle into a complete modular arrangement with differentiated places.
 - **TCP:** Integration × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Pieces without determined membership in an arrangement
+- **Y:** A complete arrangement with differentiated places
+- **X → Y:** Pieces without determined membership in an arrangement → A complete arrangement with differentiated places
+- **Operative Centre:** The pieces acquire determinate membership across the articulated whole.
+- **Underlined sentence:** <u>Pieces settle into a complete modular arrangement with differentiated places</u>.
+- **Candidate invariant breath:** Pieces settle into a complete modular arrangement with differentiated places
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 40.5 — Narrative
 
 - **Original:** Episodes acquire roles within a coherent full narrative arc.
 - **TCP:** Integration × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Episodes without established roles in the arc
+- **Y:** Episodes with determinate roles in the full narrative
+- **X → Y:** Episodes without established roles in the arc → Episodes with determinate roles in the full narrative
+- **Operative Centre:** The episodes acquire membership as differentiated parts of one coherent narrative.
+- **Underlined sentence:** Episodes <u>acquire roles within a coherent full narrative arc</u>.
+- **Candidate invariant breath:** acquire roles within a coherent full narrative arc
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 40.6 — Architecture
 
 - **Original:** A building acquires a definite array of rooms and service cores.
 - **TCP:** Integration × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A building without an articulated spatial composition
+- **Y:** A building with an established differentiated spatial array
+- **X → Y:** A building without an articulated spatial composition → A building with an established differentiated spatial array
+- **Operative Centre:** The building becomes organised through its array of distinct functional spaces.
+- **Underlined sentence:** A building <u>acquires a definite array of rooms and service cores</u>.
+- **Candidate invariant breath:** acquires a definite array of rooms and service cores
+- **Review / uncertainty:** Roles are implicit in the room and service-core distinctions.
 
 #### 40.7 — Social
 
 - **Original:** A community establishes determinate roles across its members.
 - **TCP:** Integration × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Members without established differentiated roles
+- **Y:** A community with determinate member roles
+- **X → Y:** Members without established differentiated roles → A community with determinate member roles
+- **Operative Centre:** The community acquires an articulated organisation through the roles of its members.
+- **Underlined sentence:** A community <u>establishes determinate roles across its members</u>.
+- **Candidate invariant breath:** establishes determinate roles across its members
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 40.8 — Perception
 
 - **Original:** Contour fragments acquire roles in a completed perceptual figure.
 - **TCP:** Integration × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Contour fragments without established membership
+- **Y:** A completed figure with constituent contour roles
+- **X → Y:** Contour fragments without established membership → A completed figure with constituent contour roles
+- **Operative Centre:** The fragments acquire differentiated membership within one perceptual whole.
+- **Underlined sentence:** Contour fragments <u>acquire roles in a completed perceptual figure</u>.
+- **Candidate invariant breath:** acquire roles in a completed perceptual figure
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 40.9 — Computation
 
 - **Original:** Components acquire defined roles across an application architecture.
 - **TCP:** Integration × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Components without established architectural roles
+- **Y:** An application with articulated component roles
+- **X → Y:** Components without established architectural roles → An application with articulated component roles
+- **Operative Centre:** The components acquire determinate membership across the organised application.
+- **Underlined sentence:** Components <u>acquire defined roles across an application architecture</u>.
+- **Candidate invariant breath:** acquire defined roles across an application architecture
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### Cell 40 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. exhibits epidermis, mesophyll and vascular tissues as one organised organ | 2. gives each subspace a determinate place in the whole vector space | 3. assigns distinct melodic, bass, rhythmic and inner-voice roles | 4. Pieces settle into a complete modular arrangement with differentiated places | 5. acquire roles within a coherent full narrative arc | 6. acquires a definite array of rooms and service cores | 7. establishes determinate roles across its members | 8. acquire roles in a completed perceptual figure | 9. acquire defined roles across an application architecture
+- **Shared structural movement:** … each part acquires its place or role within the articulated whole …
+- **Differences / missing evidence:** Roles, places, each, across and complete speak the distributed whole. Nature and Architecture leave some roles implicit; the distinction from 04 is membership in a whole rather than differentiation of a field alone.
+- **Consolidated recognition:** Each in its place. The whole stands as its differentiated composition across the parts. Compare 37: unity is gathered around a constitutive centre; 40: unity is established through the articulated role array. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -5736,116 +5736,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** An annual leaf-fall and regrowth cycle reaches a repeatable seasonal regime
 - **TCP:** Settlement × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A seasonal course without an established recurrent regime
+- **Y:** An established repeatable seasonal regime
+- **X → Y:** A seasonal course without an established recurrent regime → An established repeatable seasonal regime
+- **Operative Centre:** The seasonal course is read as settled across its recurring phases.
+- **Underlined sentence:** An annual leaf-fall and regrowth cycle <u>reaches a repeatable seasonal regime</u>
+- **Candidate invariant breath:** reaches a repeatable seasonal regime
+- **Review / uncertainty:** A live demand is analogical; recurrence and stability alone do not establish Settlement.
 
 #### 49.2 — Mathematics
 
 - **Original:** A finite case split proves a proposition in every required branch.
 - **TCP:** Settlement × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A proposition with outstanding cases to prove
+- **Y:** A proposition proved across every required case
+- **X → Y:** A proposition with outstanding cases to prove → A proposition proved across every required case
+- **Operative Centre:** The proof demand is discharged through completion of all required cases.
+- **Underlined sentence:** A finite case split <u>proves a proposition in every required branch</u>.
+- **Candidate invariant breath:** proves a proposition in every required branch
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 49.3 — Music
 
 - **Original:** A multi-part cyclic song returns to a prepared refrain after each of several verses, completing its designed cycle.
 - **TCP:** Settlement × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A designed musical cycle awaiting its required returns
+- **Y:** A completed cycle across its verses and refrains
+- **X → Y:** A designed musical cycle awaiting its required returns → A completed cycle across its verses and refrains
+- **Operative Centre:** The musical demand is discharged through completion of its recurring course.
+- **Underlined sentence:** A multi-part cyclic song <u>returns to a prepared refrain after each of several verses, completing its designed cycle</u>.
+- **Candidate invariant breath:** returns to a prepared refrain after each of several verses, completing its designed cycle
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 49.4 — Visual art
 
 - **Original:** Every section of a multi-panel work receives its required finishing decision.
 - **TCP:** Settlement × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A work with outstanding finishing decisions across sections
+- **Y:** A work with every required section decision made
+- **X → Y:** A work with outstanding finishing decisions across sections → A work with every required section decision made
+- **Operative Centre:** The finishing demands are discharged across the whole range of sections.
+- **Underlined sentence:** <u>Every section</u> of a multi-panel work <u>receives its required finishing decision</u>.
+- **Candidate invariant breath:** Every section … receives its required finishing decision
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 49.5 — Narrative
 
 - **Original:** All outstanding strands in an ensemble mystery receive adequate answers.
 - **TCP:** Settlement × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Multiple unresolved narrative inquiries
+- **Y:** Adequate answers across all outstanding strands
+- **X → Y:** Multiple unresolved narrative inquiries → Adequate answers across all outstanding strands
+- **Operative Centre:** The mystery is settled through a complete answering account across its strands.
+- **Underlined sentence:** <u>All outstanding strands</u> in an ensemble mystery <u>receive adequate answers</u>.
+- **Candidate invariant breath:** All outstanding strands … receive adequate answers
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 49.6 — Architecture
 
 - **Original:** All necessary zoning cases are resolved in one coherent site plan.
 - **TCP:** Settlement × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Outstanding zoning cases
+- **Y:** A coherent plan resolving all necessary cases
+- **X → Y:** Outstanding zoning cases → A coherent plan resolving all necessary cases
+- **Operative Centre:** The zoning demands are discharged across the complete required range.
+- **Underlined sentence:** <u>All necessary zoning cases are resolved in one coherent site plan</u>.
+- **Candidate invariant breath:** All necessary zoning cases are resolved in one coherent site plan
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 49.7 — Social
 
 - **Original:** Outstanding commitments across a group are accounted for.
 - **TCP:** Settlement × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Multiple commitments awaiting account
+- **Y:** Commitments accounted for across the group
+- **X → Y:** Multiple commitments awaiting account → Commitments accounted for across the group
+- **Operative Centre:** The outstanding demands are discharged as a complete account across the group.
+- **Underlined sentence:** <u>Outstanding commitments across</u> a group <u>are accounted for</u>.
+- **Candidate invariant breath:** Outstanding commitments across … are accounted for
+- **Review / uncertainty:** Being accounted for need not mean every commitment has been fulfilled; the achievement is the accounting.
 
 #### 49.8 — Perception
 
 - **Original:** All target locations in a visual search are accounted for.
 - **TCP:** Settlement × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A search with outstanding target locations
+- **Y:** All target locations accounted for
+- **X → Y:** A search with outstanding target locations → All target locations accounted for
+- **Operative Centre:** The search demand is discharged across its full required target set.
+- **Underlined sentence:** <u>All target locations</u> in a visual search <u>are accounted for</u>.
+- **Candidate invariant breath:** All target locations … are accounted for
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 49.9 — Computation
 
 - **Original:** All required subgoals are discharged in a proof tree.
 - **TCP:** Settlement × Distributed × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A proof with outstanding required subgoals
+- **Y:** A proof with all required subgoals discharged
+- **X → Y:** A proof with outstanding required subgoals → A proof with all required subgoals discharged
+- **Operative Centre:** The proof demand is settled across every necessary subgoal.
+- **Underlined sentence:** <u>All required subgoals are discharged</u> in a proof tree.
+- **Candidate invariant breath:** All required subgoals are discharged
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### Cell 49 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. reaches a repeatable seasonal regime | 2. proves a proposition in every required branch | 3. returns to a prepared refrain after each of several verses, completing its designed cycle | 4. Every section … receives its required finishing decision | 5. All outstanding strands … receive adequate answers | 6. All necessary zoning cases are resolved in one coherent site plan | 7. Outstanding commitments across … are accounted for | 8. All target locations … are accounted for | 9. All required subgoals are discharged
+- **Shared structural movement:** … every outstanding part of the demand receives its required completion …
+- **Differences / missing evidence:** All, every, each and required speak the scope of closure. Recurrence is one possible form, not a requirement that every example literally repeats. Nature is analogical and the Social example concerns accounting rather than necessarily fulfilling commitments.
+- **Consolidated recognition:** It returns. A plurality of outstanding demands stands discharged as a complete account or course. Compare 46: a decisive answer settles one matter; 49: the relevant range is settled throughout. Provisional examination; canonical assignments unchanged.
 
 ---
 
