@@ -1,6 +1,6 @@
 # The Invariant Breath — Working Atlas
 
-Status: 216/486 examined; 24/54 comparative studies completed.
+Status: 270/486 examined; 30/54 comparative studies completed.
 
 Source: [Selected Atlas](THE_54_BEST_EXAMPLES_01-54.md), blob 745d576ac7543d9c9398a383e204947ee7709b96. Canonical reference: [The 54](THE_54_CONTROL.md).
 
@@ -490,116 +490,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** A single tall tree alternately stands out among seedlings and mature canopy trees
 - **TCP:** Differentiation × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A tree considered without contextual standing
+- **Y:** A tree with context-dependent prominence
+- **X → Y:** A tree considered without contextual standing → A tree with context-dependent prominence
+- **Operative Centre:** The tree's distinct standing varies through its bearing on different surrounding populations.
+- **Underlined sentence:** A single tall tree <u>alternately stands out among seedlings and mature canopy trees</u>
+- **Candidate invariant breath:** alternately stands out among seedlings and mature canopy trees
+- **Review / uncertainty:** The wording suggests it stands out in both settings; the nature or direction of the contrast in mature canopy is unspecified.
 
 #### 05.2 — Mathematics
 
 - **Original:** Percentile standing changes when the underlying reference distribution changes.
 - **TCP:** Differentiation × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A value with standing in one reference distribution
+- **Y:** A value with differently constituted standing in another distribution
+- **X → Y:** A value with standing in one reference distribution → A value with differently constituted standing in another distribution
+- **Operative Centre:** The value's distinction is constituted by its position across changing reference distributions.
+- **Underlined sentence:** <u>Percentile standing changes when the underlying reference distribution changes</u>.
+- **Candidate invariant breath:** Percentile standing changes when the underlying reference distribution changes
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 05.3 — Music
 
 - **Original:** The same middle C becomes a high point among bass tones and a low point among piccolos.
 - **TCP:** Differentiation × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A pitch without its contextual high or low standing specified
+- **Y:** A pitch distinctly high or low according to its musical company
+- **X → Y:** A pitch without its contextual high or low standing specified → A pitch distinctly high or low according to its musical company
+- **Operative Centre:** The same pitch acquires contrasting standings through the fields in which it occurs.
+- **Underlined sentence:** The same middle C <u>becomes a high point among bass tones and a low point among piccolos</u>.
+- **Candidate invariant breath:** becomes a high point among bass tones and a low point among piccolos
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 05.4 — Visual art
 
 - **Original:** Different shapes become salient depending on surrounding colours and scale.
 - **TCP:** Differentiation × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Shapes without articulated contextual salience
+- **Y:** Shapes differentiated in salience according to surrounding colour and scale
+- **X → Y:** Shapes without articulated contextual salience → Shapes differentiated in salience according to surrounding colour and scale
+- **Operative Centre:** The field's distinctions are constituted through the contextual standings of its shapes.
+- **Underlined sentence:** <u>Different shapes become salient depending on surrounding colours and scale</u>.
+- **Candidate invariant breath:** Different shapes become salient depending on surrounding colours and scale
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 05.5 — Narrative
 
 - **Original:** The same gesture has different significance in two social settings.
 - **TCP:** Differentiation × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A gesture considered without differentiated contextual significance
+- **Y:** A gesture with distinct significance across two settings
+- **X → Y:** A gesture considered without differentiated contextual significance → A gesture with distinct significance across two settings
+- **Operative Centre:** The gesture's differing significance is constituted by its social contexts.
+- **Underlined sentence:** The same gesture <u>has different significance in two social settings</u>.
+- **Candidate invariant breath:** has different significance in two social settings
+- **Review / uncertainty:** Relating 23 is a neighbour if significance rather than differentiation is foregrounded.
 
 #### 05.6 — Architecture
 
 - **Original:** A courtyard changes perceived scale relative to its surrounding buildings.
 - **TCP:** Differentiation × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A courtyard with unspecified relative scale
+- **Y:** A courtyard whose apparent scale varies with its surroundings
+- **X → Y:** A courtyard with unspecified relative scale → A courtyard whose apparent scale varies with its surroundings
+- **Operative Centre:** The courtyard's perceived scale is constituted through its architectural context.
+- **Underlined sentence:** A courtyard <u>changes perceived scale relative to its surrounding buildings</u>.
+- **Candidate invariant breath:** changes perceived scale relative to its surrounding buildings
+- **Review / uncertainty:** Multiple contextual configurations are implied rather than enumerated.
 
 #### 05.7 — Social
 
 - **Original:** A person's confidence appears different depending on the social group.
 - **TCP:** Differentiation × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Confidence without contextual distinctions
+- **Y:** Confidence differently apprehended across groups
+- **X → Y:** Confidence without contextual distinctions → Confidence differently apprehended across groups
+- **Operative Centre:** The person's apparent confidence is differentiated through its social setting.
+- **Underlined sentence:** A person's confidence <u>appears different depending on the social group</u>.
+- **Candidate invariant breath:** appears different depending on the social group
+- **Review / uncertainty:** Actual confidence need not change; the sentence speaks appearance.
 
 #### 05.8 — Perception
 
 - **Original:** A patch changes perceived brightness across surrounding contexts.
 - **TCP:** Differentiation × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A patch considered without contextual brightness differences
+- **Y:** A patch perceived differently across surrounds
+- **X → Y:** A patch considered without contextual brightness differences → A patch perceived differently across surrounds
+- **Operative Centre:** Brightness distinctions are constituted through the changing perceptual contexts.
+- **Underlined sentence:** A patch <u>changes perceived brightness across surrounding contexts</u>.
+- **Candidate invariant breath:** changes perceived brightness across surrounding contexts
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 05.9 — Computation
 
 - **Original:** The same datum receives a different rank in different reference datasets.
 - **TCP:** Differentiation × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A datum without its varying rank specified
+- **Y:** A datum with distinct rankings across reference datasets
+- **X → Y:** A datum without its varying rank specified → A datum with distinct rankings across reference datasets
+- **Operative Centre:** The datum's differentiated standing is constituted by each reference dataset.
+- **Underlined sentence:** The same datum <u>receives a different rank in different reference datasets</u>.
+- **Candidate invariant breath:** receives a different rank in different reference datasets
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### Cell 05 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. alternately stands out among seedlings and mature canopy trees | 2. Percentile standing changes when the underlying reference distribution changes | 3. becomes a high point among bass tones and a low point among piccolos | 4. Different shapes become salient depending on surrounding colours and scale | 5. has different significance in two social settings | 6. changes perceived scale relative to its surrounding buildings | 7. appears different depending on the social group | 8. changes perceived brightness across surrounding contexts | 9. receives a different rank in different reference datasets
+- **Shared structural movement:** … the same or different particulars acquire distinct standings across their contexts …
+- **Differences / missing evidence:** Changes in actual properties must not be inferred from changes in appearance or rank. Nature is less precise about contrasting standings; some examples border on Relating.
+- **Consolidated recognition:** This here. Distinction holds through contextual standings across a field. Compare 02: a focal contrast constitutes distinctness; 05: distinctions vary with the constitutive contextual field. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -1563,116 +1563,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** A fungal hypha spans nutrient-poor soil to reach a distant patch
 - **TCP:** Opening × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A distant nutrient patch without established connection
+- **Y:** A distant patch reachable through the intervening hyphal span
+- **X → Y:** A distant nutrient patch without established connection → A distant patch reachable through the intervening hyphal span
+- **Operative Centre:** Reach becomes available through an enabling span across intervening soil.
+- **Underlined sentence:** A fungal hypha <u>spans nutrient-poor soil to reach a distant patch</u>
+- **Candidate invariant breath:** spans nutrient-poor soil to reach a distant patch
+- **Review / uncertainty:** Actual reach is more explicit than differentiated enabling conditions; 15 is a close neighbour.
 
 #### 14.2 — Mathematics
 
 - **Original:** A feasible region is described by inequalities whose conditions determine membership.
 - **TCP:** Opening × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A field with feasibility not yet articulated
+- **Y:** A field of possibilities determined by its inequality conditions
+- **X → Y:** A field with feasibility not yet articulated → A field of possibilities determined by its inequality conditions
+- **Operative Centre:** The available region is constituted through the pattern of qualifying conditions.
+- **Underlined sentence:** A feasible region <u>is described by inequalities whose conditions determine membership</u>.
+- **Candidate invariant breath:** is described by inequalities whose conditions determine membership
+- **Review / uncertainty:** This is logical availability rather than a temporal opening.
 
 #### 14.3 — Music
 
 - **Original:** A modulation passage affords several melodic continuations, each under different accompanying chords.
 - **TCP:** Opening × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Restricted or unspecified melodic possibilities
+- **Y:** Several continuations available under their respective chords
+- **X → Y:** Restricted or unspecified melodic possibilities → Several continuations available under their respective chords
+- **Operative Centre:** The repertoire of melodic access is constituted by differentiated harmonic supports.
+- **Underlined sentence:** A modulation passage <u>affords several melodic continuations, each under different accompanying chords</u>.
+- **Candidate invariant breath:** affords several melodic continuations, each under different accompanying chords
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 14.4 — Visual art
 
 - **Original:** Mirrors open sightlines across rooms under particular angles.
 - **TCP:** Opening × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Sightlines not yet available across rooms
+- **Y:** Sightlines available under their qualifying angles
+- **X → Y:** Sightlines not yet available across rooms → Sightlines available under their qualifying angles
+- **Operative Centre:** Visual access across the field is constituted through the corresponding angular conditions.
+- **Underlined sentence:** Mirrors <u>open sightlines across rooms under particular angles</u>.
+- **Candidate invariant breath:** open sightlines across rooms under particular angles
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 14.5 — Narrative
 
 - **Original:** Different characters gain access to separate truths through distinct confidants.
 - **TCP:** Opening × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Characters without access to their respective truths
+- **Y:** Differentiated access through distinct confidants
+- **X → Y:** Characters without access to their respective truths → Differentiated access through distinct confidants
+- **Operative Centre:** A field of access is constituted through its differentiated enabling relationships.
+- **Underlined sentence:** <u>Different</u> characters <u>gain access to separate truths through distinct confidants</u>.
+- **Candidate invariant breath:** Different … gain access to separate truths through distinct confidants
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 14.6 — Architecture
 
 - **Original:** Access across floors depends on a functioning lift-and-ramp network.
 - **TCP:** Opening × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Inter-floor access not established
+- **Y:** Access across floors supported by the functioning network
+- **X → Y:** Inter-floor access not established → Access across floors supported by the functioning network
+- **Operative Centre:** The available spatial reach is constituted through its enabling network.
+- **Underlined sentence:** Access <u>across floors depends on a functioning lift-and-ramp network</u>.
+- **Candidate invariant breath:** across floors depends on a functioning lift-and-ramp network
+- **Review / uncertainty:** The opening condition is implicit; network operation may also invite Efficacy.
 
 #### 14.7 — Social
 
 - **Original:** Different members participate through their own enabling supports.
 - **TCP:** Opening × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Members without established supported participation
+- **Y:** Participation available through respective supports
+- **X → Y:** Members without established supported participation → Participation available through respective supports
+- **Operative Centre:** The field of participation is constituted through the differentiated supports of its members.
+- **Underlined sentence:** <u>Different</u> members <u>participate through their own enabling supports</u>.
+- **Candidate invariant breath:** Different … participate through their own enabling supports
+- **Review / uncertainty:** Actual participation is explicit; the selected reading foregrounds supported availability.
 
 #### 14.8 — Perception
 
 - **Original:** Attention can access different targets through distinct cue conditions.
 - **TCP:** Opening × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Targets without differentiated access conditions
+- **Y:** Different targets accessible through respective cues
+- **X → Y:** Targets without differentiated access conditions → Different targets accessible through respective cues
+- **Operative Centre:** Attentional reach is constituted through a pattern of enabling cue conditions.
+- **Underlined sentence:** Attention <u>can access different targets through distinct cue conditions</u>.
+- **Candidate invariant breath:** can access different targets through distinct cue conditions
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 14.9 — Computation
 
 - **Original:** Different routes are available under their respective authorization scopes.
 - **TCP:** Opening × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Routes without established authorised access
+- **Y:** Routes available under differentiated authorisations
+- **X → Y:** Routes without established authorised access → Routes available under differentiated authorisations
+- **Operative Centre:** The repertoire of access is constituted through its corresponding authorisation conditions.
+- **Underlined sentence:** <u>Different routes are available under their respective authorization scopes</u>.
+- **Candidate invariant breath:** Different routes are available under their respective authorization scopes
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### Cell 14 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. spans nutrient-poor soil to reach a distant patch | 2. is described by inequalities whose conditions determine membership | 3. affords several melodic continuations, each under different accompanying chords | 4. open sightlines across rooms under particular angles | 5. Different … gain access to separate truths through distinct confidants | 6. across floors depends on a functioning lift-and-ramp network | 7. Different … participate through their own enabling supports | 8. can access different targets through distinct cue conditions | 9. Different routes are available under their respective authorization scopes
+- **Shared structural movement:** … different ways become available through their respective enabling conditions …
+- **Differences / missing evidence:** Nature foregrounds spanning and reaching; it is weaker on differentiated conditions. Actual participation or network function may invite Efficacy readings.
+- **Consolidated recognition:** Reachable across. The available field is constituted through a pattern of enabling bearings. Compare 11: access through one indispensable link; 14: differentiated reach through a plurality of supports. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -2636,116 +2636,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** The Earth and Moon orbit their common barycentre: neither is simply an immobile centre for the other
 - **TCP:** Relating × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Bodies considered through a unilateral fixed-centre description
+- **Y:** Bodies understood through their reciprocal orbital configuration
+- **X → Y:** Bodies considered through a unilateral fixed-centre description → Bodies understood through their reciprocal orbital configuration
+- **Operative Centre:** The bodies' orbital bearings are constituted through their mutual mass-dependent relation.
+- **Underlined sentence:** The Earth and Moon <u>orbit their common barycentre: neither is simply an immobile centre for the other</u>
+- **Candidate invariant breath:** orbit their common barycentre: neither is simply an immobile centre for the other
+- **Review / uncertainty:** The traversal is conceptual; the sentence corrects a description rather than asserting a new orbital event.
 
 #### 23.2 — Mathematics
 
 - **Original:** Barycentric coordinates specify a point through all three vertices of its triangle.
 - **TCP:** Relating × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A point without its barycentric determination specified
+- **Y:** A point determined through its relations to the three vertices
+- **X → Y:** A point without its barycentric determination specified → A point determined through its relations to the three vertices
+- **Operative Centre:** The point's determination is constituted through a field of vertex bearings.
+- **Underlined sentence:** Barycentric coordinates <u>specify a point through all three vertices of its triangle</u>.
+- **Candidate invariant breath:** specify a point through all three vertices of its triangle
+- **Review / uncertainty:** The vertices need not themselves change; this is distributed reference, not literal reciprocal motion.
 
 #### 23.3 — Music
 
 - **Original:** Three notes acquire chord functions through their pitch relations within a voiced triad.
 - **TCP:** Relating × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Notes without articulated chord functions
+- **Y:** Notes with functions constituted by their pitch relations
+- **X → Y:** Notes without articulated chord functions → Notes with functions constituted by their pitch relations
+- **Operative Centre:** The notes acquire determinate musical significance through their mutual pitch relations.
+- **Underlined sentence:** Three notes <u>acquire chord functions through their pitch relations within a voiced triad</u>.
+- **Candidate invariant breath:** acquire chord functions through their pitch relations within a voiced triad
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 23.4 — Visual art
 
 - **Original:** A set of shapes acquires ratios defined by their shared grid.
 - **TCP:** Relating × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Shapes without specified proportional bearings
+- **Y:** Shapes with ratios determined through a common grid
+- **X → Y:** Shapes without specified proportional bearings → Shapes with ratios determined through a common grid
+- **Operative Centre:** The proportional bearings become determinate through the shared relational field.
+- **Underlined sentence:** A set of shapes <u>acquires ratios defined by their shared grid</u>.
+- **Candidate invariant breath:** acquires ratios defined by their shared grid
+- **Review / uncertainty:** A common grid could suggest a focal reference if it alone governs completion.
 
 #### 23.5 — Narrative
 
 - **Original:** The standing of each witness is determined by their relationships to the contested event.
 - **TCP:** Relating × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Witnesses without specified standing relative to the event
+- **Y:** Witness standings constituted by their respective event relationships
+- **X → Y:** Witnesses without specified standing relative to the event → Witness standings constituted by their respective event relationships
+- **Operative Centre:** The witnesses' significance is constituted through the field of their bearings on the event.
+- **Underlined sentence:** The standing of each witness <u>is determined by their relationships to the contested event</u>.
+- **Candidate invariant breath:** is determined by their relationships to the contested event
+- **Review / uncertainty:** The event is a common referent; the distributed reading depends on the plurality of relationships.
 
 #### 23.6 — Architecture
 
 - **Original:** Mutually loaded members acquire determinate positions through their force relations.
 - **TCP:** Relating × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Members without determined loaded positions
+- **Y:** Positions constituted through mutual force relations
+- **X → Y:** Members without determined loaded positions → Positions constituted through mutual force relations
+- **Operative Centre:** The members' positions become determinate through their reciprocal mechanical bearings.
+- **Underlined sentence:** <u>Mutually loaded</u> members <u>acquire determinate positions through their force relations</u>.
+- **Candidate invariant breath:** Mutually loaded … acquire determinate positions through their force relations
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 23.7 — Social
 
 - **Original:** Each participant's standing depends on the group's actual obligations.
 - **TCP:** Relating × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Participant standings not yet determined through obligations
+- **Y:** Standings constituted by the group's obligations
+- **X → Y:** Participant standings not yet determined through obligations → Standings constituted by the group's obligations
+- **Operative Centre:** Each participant's significance is constituted within the field of actual obligations.
+- **Underlined sentence:** <u>Each</u> participant's standing <u>depends on the group's actual obligations</u>.
+- **Candidate invariant breath:** Each … depends on the group's actual obligations
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 23.8 — Perception
 
 - **Original:** Relative motion is perceived through the joint trajectories of several dots.
 - **TCP:** Relating × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Motions without articulated relative determination
+- **Y:** Relative motion apprehended through joint trajectories
+- **X → Y:** Motions without articulated relative determination → Relative motion apprehended through joint trajectories
+- **Operative Centre:** Perceived motion is determined through the plurality of trajectories and their bearings.
+- **Underlined sentence:** Relative motion <u>is perceived through the joint trajectories of several dots</u>.
+- **Candidate invariant breath:** is perceived through the joint trajectories of several dots
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 23.9 — Computation
 
 - **Original:** A distributed snapshot's meanings depend on vector-clock relations.
 - **TCP:** Relating × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Distributed states without their relative causal significance articulated
+- **Y:** States whose causal significance is constituted by vector-clock relations
+- **X → Y:** Distributed states without their relative causal significance articulated → States whose causal significance is constituted by vector-clock relations
+- **Operative Centre:** The snapshot's meaning is determined through the distributed field of causal bearings.
+- **Underlined sentence:** A distributed snapshot's meanings <u>depend on vector-clock relations</u>.
+- **Candidate invariant breath:** depend on vector-clock relations
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### Cell 23 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. orbit their common barycentre: neither is simply an immobile centre for the other | 2. specify a point through all three vertices of its triangle | 3. acquire chord functions through their pitch relations within a voiced triad | 4. acquires ratios defined by their shared grid | 5. is determined by their relationships to the contested event | 6. Mutually loaded … acquire determinate positions through their force relations | 7. Each … depends on the group's actual obligations | 8. is perceived through the joint trajectories of several dots | 9. depend on vector-clock relations
+- **Shared structural movement:** … terms acquire their determination through their bearings within a relational field …
+- **Differences / missing evidence:** Reciprocity is structural, not necessarily literal mutual change. Several examples use a common referent, so distributed sufficiency must be distinguished from focal reference.
+- **Consolidated recognition:** Each changes the other. The achieved determinations belong to a constitutive field of bearings. Compare 20: determination through a privileged reference; 23: determination through the relevant plurality of relations. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -3709,116 +3709,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** An intestinal epithelial sheet re-establishes coordinated tight junction sealing after injury
 - **TCP:** Repair × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An injured sheet with disrupted junctional sealing
+- **Y:** A sheet with coordinated sealing restored across junctions
+- **X → Y:** An injured sheet with disrupted junctional sealing → A sheet with coordinated sealing restored across junctions
+- **Operative Centre:** Repair is constituted by restored fit across the sheet's intercellular junctions.
+- **Underlined sentence:** An intestinal epithelial sheet <u>re-establishes coordinated tight junction sealing after injury</u>
+- **Candidate invariant breath:** re-establishes coordinated tight junction sealing after injury
+- **Review / uncertainty:** The word sealing also speaks recovered function, inviting Efficacy.
 
 #### 32.2 — Mathematics
 
 - **Original:** A mesh is adjusted until neighbouring element boundaries fit consistently.
 - **TCP:** Repair × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A mesh with misfitting neighbouring boundaries
+- **Y:** A mesh with consistently fitting interfaces
+- **X → Y:** A mesh with misfitting neighbouring boundaries → A mesh with consistently fitting interfaces
+- **Operative Centre:** The mesh is repaired as a pattern of mutual fit across neighbouring boundaries.
+- **Underlined sentence:** A mesh <u>is adjusted until neighbouring element boundaries fit consistently</u>.
+- **Candidate invariant breath:** is adjusted until neighbouring element boundaries fit consistently
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 32.3 — Music
 
 - **Original:** A choir adjusts vowel placement and intonation until adjacent harmonies fit across voices.
 - **TCP:** Repair × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Voices with mutually misfitting harmonies
+- **Y:** Voices adjusted into mutually fitting harmonies
+- **X → Y:** Voices with mutually misfitting harmonies → Voices adjusted into mutually fitting harmonies
+- **Operative Centre:** Musical repair is constituted by achieved fit across the voices.
+- **Underlined sentence:** A choir <u>adjusts vowel placement and intonation until adjacent harmonies fit across voices</u>.
+- **Candidate invariant breath:** adjusts vowel placement and intonation until adjacent harmonies fit across voices
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 32.4 — Visual art
 
 - **Original:** Mosaic tiles are repositioned until their shared seams fit.
 - **TCP:** Repair × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Tiles with misfitting seams
+- **Y:** Tiles with shared seams correctly fitted
+- **X → Y:** Tiles with misfitting seams → Tiles with shared seams correctly fitted
+- **Operative Centre:** The mosaic's correction is constituted through mutual fit at its interfaces.
+- **Underlined sentence:** Mosaic tiles <u>are repositioned until their shared seams fit</u>.
+- **Candidate invariant breath:** are repositioned until their shared seams fit
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 32.5 — Narrative
 
 - **Original:** Conflicting witness accounts are reconciled at their interfaces.
 - **TCP:** Repair × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Accounts conflicting where they intersect
+- **Y:** Accounts reconciled at their interfaces
+- **X → Y:** Accounts conflicting where they intersect → Accounts reconciled at their interfaces
+- **Operative Centre:** The accounts' repair is constituted by agreement across their points of intersection.
+- **Underlined sentence:** <u>Conflicting witness accounts are reconciled at their interfaces</u>.
+- **Candidate invariant breath:** Conflicting witness accounts are reconciled at their interfaces
+- **Review / uncertainty:** Reconciliation does not independently establish factual truth.
 
 #### 32.6 — Architecture
 
 - **Original:** Interlocking floor panels are adjusted until their joints fit.
 - **TCP:** Repair × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Panels with misfitting joints
+- **Y:** Panels with correctly fitted joints
+- **X → Y:** Panels with misfitting joints → Panels with correctly fitted joints
+- **Operative Centre:** The floor's correction holds through mutual fit at its constituent joints.
+- **Underlined sentence:** Interlocking floor panels <u>are adjusted until their joints fit</u>.
+- **Candidate invariant breath:** are adjusted until their joints fit
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 32.7 — Social
 
 - **Original:** A household fixes handovers so each person's timing matches the next.
 - **TCP:** Repair × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Handovers with mismatched timing
+- **Y:** Handovers with mutually fitting timings
+- **X → Y:** Handovers with mismatched timing → Handovers with mutually fitting timings
+- **Operative Centre:** The household's coordination is repaired through successive mutual timing matches.
+- **Underlined sentence:** A household <u>fixes handovers so each person's timing matches the next</u>.
+- **Candidate invariant breath:** fixes handovers so each person's timing matches the next
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 32.8 — Perception
 
 - **Original:** Binocular disparities are brought into stable mutual registration.
 - **TCP:** Repair × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Binocular cues without adequate mutual registration
+- **Y:** Binocular cues in stable mutual registration
+- **X → Y:** Binocular cues without adequate mutual registration → Binocular cues in stable mutual registration
+- **Operative Centre:** The perceptual misfit is resolved through achieved alignment between the two fields.
+- **Underlined sentence:** Binocular disparities <u>are brought into stable mutual registration</u>.
+- **Candidate invariant breath:** are brought into stable mutual registration
+- **Review / uncertainty:** Disparity itself is not necessarily a fault; adequacy of registration is the selected reading.
 
 #### 32.9 — Computation
 
 - **Original:** Message formats are corrected across every inter-service interface.
 - **TCP:** Repair × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Messages with inter-service format mismatches
+- **Y:** Formats corrected at every required interface
+- **X → Y:** Messages with inter-service format mismatches → Formats corrected at every required interface
+- **Operative Centre:** The message arrangement is repaired through adequacy across its inter-service interfaces.
+- **Underlined sentence:** Message formats <u>are corrected across every inter-service interface</u>.
+- **Candidate invariant breath:** are corrected across every inter-service interface
+- **Review / uncertainty:** Mutual compatibility is implied rather than explicitly stated.
 
 #### Cell 32 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. re-establishes coordinated tight junction sealing after injury | 2. is adjusted until neighbouring element boundaries fit consistently | 3. adjusts vowel placement and intonation until adjacent harmonies fit across voices | 4. are repositioned until their shared seams fit | 5. Conflicting witness accounts are reconciled at their interfaces | 6. are adjusted until their joints fit | 7. fixes handovers so each person's timing matches the next | 8. are brought into stable mutual registration | 9. are corrected across every inter-service interface
+- **Shared structural movement:** … misfitting parts are corrected until their shared interfaces fit …
+- **Differences / missing evidence:** Joint, seam, neighbouring, adjacent, each and mutual mark the interface field. Nature also speaks functional recovery; reconciliation and consistency do not by themselves guarantee truth.
+- **Consolidated recognition:** Right between both. Correction holds as a pattern of mutual fit across the arrangement. Compare 29: adequacy through one counterpart; 32: adequacy through the implicated interfaces throughout. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -4782,116 +4782,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** A coral reef framework resists waves through interlocking carbonate structures and cementation
 - **TCP:** Integration × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A framework considered without its sustaining structural interdependence
+- **Y:** An interlocking coherent framework sustained through its structure
+- **X → Y:** A framework considered without its sustaining structural interdependence → An interlocking coherent framework sustained through its structure
+- **Operative Centre:** The framework holds as one through the interlocking and bonding of its constituents.
+- **Underlined sentence:** A coral reef framework <u>resists waves through interlocking carbonate structures and cementation</u>
+- **Candidate invariant breath:** resists waves through interlocking carbonate structures and cementation
+- **Review / uncertainty:** Resistance is explicitly an effect; initial integration and reciprocal support are inferred, making 42 a possible neighbour.
 
 #### 41.2 — Mathematics
 
 - **Original:** Compatible overlapping constraints define one global structure held by their consistency conditions.
 - **TCP:** Integration × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Local constraints without established global coherence
+- **Y:** One global structure held through overlapping consistency
+- **X → Y:** Local constraints without established global coherence → One global structure held through overlapping consistency
+- **Operative Centre:** The local constraints constitute one coherent whole through their mutual compatibility.
+- **Underlined sentence:** <u>Compatible overlapping constraints define one global structure held by their consistency conditions</u>.
+- **Candidate invariant breath:** Compatible overlapping constraints define one global structure held by their consistency conditions
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 41.3 — Music
 
 - **Original:** A polyphonic texture becomes coherent through mutual voice-leading constraints across every voice.
 - **TCP:** Integration × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Voices without established polyphonic coherence
+- **Y:** One texture held through mutual voice-leading constraints
+- **X → Y:** Voices without established polyphonic coherence → One texture held through mutual voice-leading constraints
+- **Operative Centre:** The musical whole is constituted through the sustaining bearings among its voices.
+- **Underlined sentence:** A polyphonic texture <u>becomes coherent through mutual voice-leading constraints across every voice</u>.
+- **Candidate invariant breath:** becomes coherent through mutual voice-leading constraints across every voice
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 41.4 — Visual art
 
 - **Original:** Interlaced strips become a coherent woven image through mutual tension.
 - **TCP:** Integration × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Strips without achieved woven coherence
+- **Y:** One woven image held through mutual tension
+- **X → Y:** Strips without achieved woven coherence → One woven image held through mutual tension
+- **Operative Centre:** The strips acquire unity through their reciprocal structural support.
+- **Underlined sentence:** <u>Interlaced</u> strips <u>become a coherent woven image through mutual tension</u>.
+- **Candidate invariant breath:** Interlaced … become a coherent woven image through mutual tension
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 41.5 — Narrative
 
 - **Original:** Characters' mutual obligations constitute the story's social whole.
 - **TCP:** Integration × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Characters without articulated collective membership
+- **Y:** A social whole constituted by mutual obligations
+- **X → Y:** Characters without articulated collective membership → A social whole constituted by mutual obligations
+- **Operative Centre:** The narrative social whole is constituted through the sustaining obligations among its members.
+- **Underlined sentence:** Characters' <u>mutual obligations constitute the story's social whole</u>.
+- **Candidate invariant breath:** mutual obligations constitute the story's social whole
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 41.6 — Architecture
 
 - **Original:** A reciprocal timber frame holds through mutual member support.
 - **TCP:** Integration × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Members considered without their established mutual support
+- **Y:** A coherent frame held through reciprocal member support
+- **X → Y:** Members considered without their established mutual support → A coherent frame held through reciprocal member support
+- **Operative Centre:** The structural whole holds through the interdependent support of its members.
+- **Underlined sentence:** A <u>reciprocal</u> timber frame <u>holds through mutual</u> member <u>support</u>.
+- **Candidate invariant breath:** reciprocal … holds through mutual … support
+- **Review / uncertainty:** The sentence speaks achieved maintenance more explicitly than initial formation.
 
 #### 41.7 — Social
 
 - **Original:** A household remains viable through reciprocal care and support.
 - **TCP:** Integration × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Household unity or viability at issue
+- **Y:** A household sustained by reciprocal care
+- **X → Y:** Household unity or viability at issue → A household sustained by reciprocal care
+- **Operative Centre:** The household holds as a viable whole through the sustaining bearings among its members.
+- **Underlined sentence:** A household <u>remains viable through reciprocal care and support</u>.
+- **Candidate invariant breath:** remains viable through reciprocal care and support
+- **Review / uncertainty:** Maintenance is explicit; initial integration is implicit, and viability also suggests capacity.
 
 #### 41.8 — Perception
 
 - **Original:** Interdependent visual features support a coherent object perception.
 - **TCP:** Integration × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Features without established coherent object perception
+- **Y:** One coherent object perception supported by interdependent features
+- **X → Y:** Features without established coherent object perception → One coherent object perception supported by interdependent features
+- **Operative Centre:** The perceived whole is constituted through the mutual bearing of its features.
+- **Underlined sentence:** <u>Interdependent</u> visual features <u>support a coherent object perception</u>.
+- **Candidate invariant breath:** Interdependent … support a coherent object perception
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 41.9 — Computation
 
 - **Original:** A replicated system's coherence depends on mutual consistency constraints.
 - **TCP:** Integration × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Replicas without established collective coherence
+- **Y:** One coherent system held through mutual consistency constraints
+- **X → Y:** Replicas without established collective coherence → One coherent system held through mutual consistency constraints
+- **Operative Centre:** The system's unity is constituted through consistency across its interdependent parts.
+- **Underlined sentence:** A replicated system's <u>coherence depends on mutual consistency constraints</u>.
+- **Candidate invariant breath:** coherence depends on mutual consistency constraints
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### Cell 41 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. resists waves through interlocking carbonate structures and cementation | 2. Compatible overlapping constraints define one global structure held by their consistency conditions | 3. becomes coherent through mutual voice-leading constraints across every voice | 4. Interlaced … become a coherent woven image through mutual tension | 5. mutual obligations constitute the story's social whole | 6. reciprocal … holds through mutual … support | 7. remains viable through reciprocal care and support | 8. Interdependent … support a coherent object perception | 9. coherence depends on mutual consistency constraints
+- **Shared structural movement:** … parts hold as one through their sustaining bearings upon one another …
+- **Differences / missing evidence:** Several examples speak maintenance rather than formation; Nature and Social also express efficacy or viability. External support is distinguished from reciprocal constitution.
+- **Consolidated recognition:** Held through each other. Unity is constituted by the interdependence of its parts. Compare 38: the whole holds through a focal anchor; 41: the whole holds through its members' sustaining bearings. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -5855,116 +5855,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** A snowpack stabilises on a slope only below a stress-to-strength failure condition
 - **TCP:** Settlement × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A snowpack whose stability is not established
+- **Y:** A snowpack stable under its failure condition
+- **X → Y:** A snowpack whose stability is not established → A snowpack stable under its failure condition
+- **Operative Centre:** The physical field is read as settled under the condition constituting stability.
+- **Underlined sentence:** A snowpack <u>stabilises on a slope only below a stress-to-strength failure condition</u>
+- **Candidate invariant breath:** stabilises on a slope only below a stress-to-strength failure condition
+- **Review / uncertainty:** A live demand is analogical; plurality of local conditions is not explicit. A focal conditional reading is also possible.
 
 #### 50.2 — Mathematics
 
 - **Original:** A system of constraints is jointly satisfiable under a common model.
 - **TCP:** Settlement × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Constraints whose joint satisfiability is undetermined
+- **Y:** Constraints jointly satisfiable under one model
+- **X → Y:** Constraints whose joint satisfiability is undetermined → Constraints jointly satisfiable under one model
+- **Operative Centre:** The field of constraint demands is settled through their joint satisfaction condition.
+- **Underlined sentence:** A system of constraints <u>is jointly satisfiable under a common model</u>.
+- **Candidate invariant breath:** is jointly satisfiable under a common model
+- **Review / uncertainty:** Satisfiability asserts existence of a model, not necessarily its construction; the demand is logical.
 
 #### 50.3 — Music
 
 - **Original:** A piece's closure is established only if a specific concluding harmonic and rhythmic condition is met across voices.
 - **TCP:** Settlement × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Musical closure awaiting its required conditions
+- **Y:** Closure constituted by fulfilled conditions across voices
+- **X → Y:** Musical closure awaiting its required conditions → Closure constituted by fulfilled conditions across voices
+- **Operative Centre:** The musical demand is settled through the pattern of qualifying conditions across the voices.
+- **Underlined sentence:** A piece's <u>closure is established only if a specific concluding harmonic and rhythmic condition is met across voices</u>.
+- **Candidate invariant breath:** closure is established only if a specific concluding harmonic and rhythmic condition is met across voices
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 50.4 — Visual art
 
 - **Original:** A joint restoration closes when cross-panel colour tolerances all agree.
 - **TCP:** Settlement × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Restoration awaiting cross-panel agreement
+- **Y:** Restoration settled under jointly satisfied tolerances
+- **X → Y:** Restoration awaiting cross-panel agreement → Restoration settled under jointly satisfied tolerances
+- **Operative Centre:** Closure is constituted through agreement across all required panel conditions.
+- **Underlined sentence:** A joint restoration <u>closes when cross-panel colour tolerances all agree</u>.
+- **Candidate invariant breath:** closes when cross-panel colour tolerances all agree
+- **Review / uncertainty:** Repair 32 is a neighbour if mutual fit rather than closure is foregrounded.
 
 #### 50.5 — Narrative
 
 - **Original:** The rivals' settlement depends on their mutual recognition of what is owed.
 - **TCP:** Settlement × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Outstanding competing claims
+- **Y:** A settlement constituted by mutual recognition of obligations
+- **X → Y:** Outstanding competing claims → A settlement constituted by mutual recognition of obligations
+- **Operative Centre:** The claims are settled through the recognitions that make closure sufficient for both sides.
+- **Underlined sentence:** The rivals' <u>settlement depends on their mutual recognition of what is owed</u>.
+- **Candidate invariant breath:** settlement depends on their mutual recognition of what is owed
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 50.6 — Architecture
 
 - **Original:** A negotiated land-use settlement holds through the owners' mutual agreement.
 - **TCP:** Settlement × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Outstanding land-use claims
+- **Y:** A settlement sustained through owners' agreement
+- **X → Y:** Outstanding land-use claims → A settlement sustained through owners' agreement
+- **Operative Centre:** The field of claims is settled through the mutual agreement constituting its closure.
+- **Underlined sentence:** A negotiated land-use <u>settlement holds through the owners' mutual agreement</u>.
+- **Candidate invariant breath:** settlement holds through the owners' mutual agreement
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 50.7 — Social
 
 - **Original:** The group closes a disagreement through mutual recognition of obligations.
 - **TCP:** Settlement × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A disagreement with outstanding obligations
+- **Y:** A disagreement settled through mutual recognition
+- **X → Y:** A disagreement with outstanding obligations → A disagreement settled through mutual recognition
+- **Operative Centre:** Closure is constituted through the group's shared recognition of its obligations.
+- **Underlined sentence:** The group <u>closes a disagreement through mutual recognition of obligations</u>.
+- **Candidate invariant breath:** closes a disagreement through mutual recognition of obligations
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 50.8 — Perception
 
 - **Original:** Two observers agree on a percept under a shared operational criterion.
 - **TCP:** Settlement × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Observers without established agreement
+- **Y:** Agreement constituted under a shared criterion
+- **X → Y:** Observers without established agreement → Agreement constituted under a shared criterion
+- **Operative Centre:** The perceptual disagreement is settled through a common criterion across observers.
+- **Underlined sentence:** <u>Two observers agree</u> on a percept <u>under a shared operational criterion</u>.
+- **Candidate invariant breath:** Two observers agree … under a shared operational criterion
+- **Review / uncertainty:** Prior disagreement is inferred; a shared criterion alone could be focal, while the achieved agreement spans observers.
 
 #### 50.9 — Computation
 
 - **Original:** Consensus agents accept a common committed value under the protocol's quorum condition.
 - **TCP:** Settlement × Distributed × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Agents without a settled common value
+- **Y:** A common committed value under the quorum condition
+- **X → Y:** Agents without a settled common value → A common committed value under the quorum condition
+- **Operative Centre:** The distributed demand for agreement is discharged through the qualifying pattern of agent acceptance.
+- **Underlined sentence:** Consensus agents <u>accept a common committed value under the protocol's quorum condition</u>.
+- **Candidate invariant breath:** accept a common committed value under the protocol's quorum condition
+- **Review / uncertainty:** Commitment may also suggest Efficacy; the quorum condition constitutes the selected settlement.
 
 #### Cell 50 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. stabilises on a slope only below a stress-to-strength failure condition | 2. is jointly satisfiable under a common model | 3. closure is established only if a specific concluding harmonic and rhythmic condition is met across voices | 4. closes when cross-panel colour tolerances all agree | 5. settlement depends on their mutual recognition of what is owed | 6. settlement holds through the owners' mutual agreement | 7. closes a disagreement through mutual recognition of obligations | 8. Two observers agree … under a shared operational criterion | 9. accept a common committed value under the protocol's quorum condition
+- **Shared structural movement:** … the claims are settled through conditions that hold across the parties or positions …
+- **Differences / missing evidence:** Nature is analogical and weak on distributed scope; mathematical satisfiability is a logical status. Some examples border on Repair or Efficacy.
+- **Consolidated recognition:** Settled if. Closure holds as a supported pattern across the relevant plurality. Compare 47: one matter settled under its condition; 50: the field of claims settled through conditions and mutual recognition. Provisional examination; canonical assignments unchanged.
 
 ---
 
