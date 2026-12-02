@@ -1,6 +1,6 @@
 # The Invariant Breath — Working Atlas
 
-Status: 45/486 examined; 5/54 comparative studies completed.
+Status: 54/486 examined; 6/54 comparative studies completed.
 
 Source: [Selected Atlas](THE_54_BEST_EXAMPLES_01-54.md), blob 745d576ac7543d9c9398a383e204947ee7709b96. Canonical reference: [The 54](THE_54_CONTROL.md).
 
@@ -5379,116 +5379,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** A bistable chemical reaction locally switches to one stable colour state
 - **TCP:** Settlement × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A local chemical situation with two possible stable states.
+- **Y:** One locally established stable state.
+- **X → Y:** Available alternatives → Settled determination.
+- **Operative Centre:** A situation admitting alternative stable outcomes arrives at one locally established outcome.
+- **Underlined sentence:** A <u>bistable</u> chemical reaction <u>locally switches to one stable</u> colour state
+- **Candidate invariant breath:** bistable … locally switches to one stable
+- **Review / uncertainty:** The chemical transition illustrates settlement structurally; it does not imply conscious choice. A live demand is analogous rather than explicit.
 
 #### 46.2 — Mathematics
 
 - **Original:** A proof establishes one definite theorem, discharging the target proposition's proof obligation.
 - **TCP:** Settlement × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A proposition awaiting demonstration.
+- **Y:** An established theorem whose proof obligation has been discharged.
+- **X → Y:** Outstanding obligation → Settled determination.
+- **Operative Centre:** A live demand for demonstration is discharged through one established determination.
+- **Underlined sentence:** A proof <u>establishes one definite</u> theorem, <u>discharging</u> the target proposition's <u>proof obligation</u>.
+- **Candidate invariant breath:** establishes one definite … discharging … proof obligation
+- **Review / uncertainty:** The discharged obligation is explicit.
 
 #### 46.3 — Music
 
 - **Original:** A tonal phrase arrives at a locally definitive closing tonic in a stipulated idiom.
 - **TCP:** Settlement × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A musical phrase awaiting tonal closure.
+- **Y:** A phrase whose local tonal demand has been discharged.
+- **X → Y:** Unresolved musical movement → Definitive closure.
+- **Operative Centre:** The demand for musical resolution is discharged through arrival at a definitive closing point.
+- **Underlined sentence:** A tonal phrase <u>arrives at a locally definitive closing tonic</u> in a stipulated idiom.
+- **Candidate invariant breath:** arrives at a locally definitive closing tonic
+- **Review / uncertainty:** The closing significance depends upon the stipulated musical idiom; the achievement under examination is the arrival itself.
 
 #### 46.4 — Visual art
 
 - **Original:** A disputed focal colour is finally fixed by a selected pigment swatch.
 - **TCP:** Settlement × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A disputed choice of colour.
+- **Y:** One definitively selected colour.
+- **X → Y:** Unresolved choice → Settled choice.
+- **Operative Centre:** An outstanding dispute is discharged through the establishment of one definite selection.
+- **Underlined sentence:** A <u>disputed focal</u> colour <u>is finally fixed by a selected</u> pigment swatch.
+- **Candidate invariant breath:** disputed focal … is finally fixed by a selected
+- **Review / uncertainty:** Finality of the choice is explicit.
 
 #### 46.5 — Narrative
 
 - **Original:** A mystery's decisive identity is established.
 - **TCP:** Settlement × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A mystery awaiting its decisive answer.
+- **Y:** A mystery whose decisive answer stands established.
+- **X → Y:** Outstanding inquiry → Settled answer.
+- **Operative Centre:** The demand for resolution of a mystery is discharged through establishment of its decisive identity.
+- **Underlined sentence:** A <u>mystery's decisive identity is established</u>.
+- **Candidate invariant breath:** mystery's decisive identity is established
+- **Review / uncertainty:** The neighbouring Differentiation reading remains relevant. What makes this Settlement is the discharge of the mystery, rather than identification considered alone.
 
 #### 46.6 — Architecture
 
 - **Original:** One site choice finally discharges the unresolved location decision.
 - **TCP:** Settlement × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An unresolved decision concerning location.
+- **Y:** One definitive site choice settling that decision.
+- **X → Y:** Outstanding decision → Settled decision.
+- **Operative Centre:** The demand for a location decision is discharged through one established choice.
+- **Underlined sentence:** <u>One site choice finally discharges the unresolved location decision</u>.
+- **Candidate invariant breath:** One site choice finally discharges the unresolved location decision
+- **Review / uncertainty:** The outstanding demand and its discharge are explicit.
 
 #### 46.7 — Social
 
 - **Original:** One unresolved invitation receives a definitive answer.
 - **TCP:** Settlement × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An invitation awaiting an answer.
+- **Y:** An invitation definitively answered.
+- **X → Y:** Outstanding response → Settled response.
+- **Operative Centre:** The demand for an answer is discharged through one definitive response.
+- **Underlined sentence:** <u>One unresolved</u> invitation <u>receives a definitive answer</u>.
+- **Candidate invariant breath:** One unresolved … receives a definitive answer
+- **Review / uncertainty:** The content of the answer need not be specified.
 
 #### 46.8 — Perception
 
 - **Original:** An ambiguous percept settles on one interpretation for the present task.
 - **TCP:** Settlement × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A percept admitting unresolved interpretations.
+- **Y:** One interpretation sufficiently established for the task.
+- **X → Y:** Unresolved alternatives → Settled interpretation.
+- **Operative Centre:** The demand for perceptual resolution is discharged through one interpretation sufficient for the present task.
+- **Underlined sentence:** An <u>ambiguous</u> percept <u>settles on one interpretation for the present task</u>.
+- **Candidate invariant breath:** ambiguous … settles on one interpretation for the present task
+- **Review / uncertainty:** Settlement need not be permanent or absolute; it is sufficient relative to the live demand.
 
 #### 46.9 — Computation
 
 - **Original:** A theorem prover closes one exact goal with a proof term.
 - **TCP:** Settlement × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An outstanding computational proof goal.
+- **Y:** One exact goal discharged through a proof term.
+- **X → Y:** Outstanding goal → Closed goal.
+- **Operative Centre:** A specific demand for proof is discharged through its definitive resolution.
+- **Underlined sentence:** A theorem prover <u>closes one exact goal with a proof term</u>.
+- **Candidate invariant breath:** closes one exact goal with a proof term
+- **Review / uncertainty:** The closed goal is foregrounded.
 
 #### Cell 46 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. bistable … locally switches to one stable | 2. establishes one definite … discharging … proof obligation | 3. arrives at a locally definitive closing tonic | 4. disputed focal … is finally fixed by a selected | 5. mystery's decisive identity is established | 6. One site choice finally discharges the unresolved location decision | 7. One unresolved … receives a definitive answer | 8. ambiguous … settles on one interpretation for the present task | 9. closes one exact goal with a proof term
+- **Shared structural movement:** … what awaits resolution receives its definite answer …
+- **Differences / missing evidence:** Finally, definitive, discharging, closing and settles speak the satisfaction of a live demand. Nature provides an analogy rather than an explicitly stated demand. Narrative borders on Differentiation; the governing inquiry must be discharged.
+- **Consolidated recognition:** Chosen. An outstanding demand stands discharged through a definite answer. The first Focal × Standing passage comprises identity (01), access (10), connection (19), correction (28), unity (37), and resolution (46). These are working consolidations, not replacement definitions. Provisional examination; canonical assignments unchanged.
 
 ---
 
