@@ -1,6 +1,6 @@
 # The Invariant Breath — Working Atlas
 
-Status: 432/486 examined; 48/54 comparative studies completed.
+Status: 486/486 examined; 54/54 comparative studies completed.
 
 Source: [Selected Atlas](THE_54_BEST_EXAMPLES_01-54.md), blob 745d576ac7543d9c9398a383e204947ee7709b96. Canonical reference: [The 54](THE_54_CONTROL.md).
 
@@ -966,116 +966,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** Floodwaters breach a levee and select new channels by topography
 - **TCP:** Differentiation × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Flow directed by the levee
+- **Y:** Flow selecting channels according to terrain
+- **X → Y:** Flow directed by the levee → Flow selecting channels according to terrain
+- **Operative Centre:** The former barrier loses control of routing and actual terrain differences determine flow.
+- **Underlined sentence:** Floodwaters <u>breach a levee and select new channels by topography</u>
+- **Candidate invariant breath:** breach a levee and select new channels by topography
+- **Review / uncertainty:** Opening 18 is a close neighbour; selection is not intentional.
 
 #### 09.2 — Mathematics
 
 - **Original:** A classifier excludes a case based on an operative property rather than an obsolete category.
 - **TCP:** Differentiation × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Admission governed by obsolete category
+- **Y:** Exclusion determined by an operative property
+- **X → Y:** Admission governed by obsolete category → Exclusion determined by an operative property
+- **Operative Centre:** Relevant difference determines exclusion independently of the obsolete classification.
+- **Underlined sentence:** A classifier <u>excludes a case based on an operative property rather than an obsolete category</u>.
+- **Candidate invariant breath:** excludes a case based on an operative property rather than an obsolete category
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 09.3 — Music
 
 - **Original:** An adaptive accompaniment rejects notes that clash with the performed chord after its old fixed key filter stops deciding acceptability.
 - **TCP:** Differentiation × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Acceptance governed by fixed key filter
+- **Y:** Acceptance determined by performed harmony
+- **X → Y:** Acceptance governed by fixed key filter → Acceptance determined by performed harmony
+- **Operative Centre:** Actual harmonic differences govern rejection beyond the old filter.
+- **Underlined sentence:** An adaptive accompaniment <u>rejects notes that clash with the performed chord after its old fixed key filter stops deciding acceptability</u>.
+- **Candidate invariant breath:** rejects notes that clash with the performed chord after its old fixed key filter stops deciding acceptability
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 09.4 — Visual art
 
 - **Original:** An installation stops sorting marks by artist label and instead projects them by measured hue.
 - **TCP:** Differentiation × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Projection governed by artist labels
+- **Y:** Projection differentiated by measured hue
+- **X → Y:** Projection governed by artist labels → Projection differentiated by measured hue
+- **Operative Centre:** Hue distinctions become operative once artist labels lose routing authority.
+- **Underlined sentence:** An installation <u>stops sorting marks by artist label and instead projects them by measured hue</u>.
+- **Candidate invariant breath:** stops sorting marks by artist label and instead projects them by measured hue
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 09.5 — Narrative
 
 - **Original:** A protagonist abandons inherited status labels and chooses allies from their actual actions.
 - **TCP:** Differentiation × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Selection governed by inherited status
+- **Y:** Selection determined by actual actions
+- **X → Y:** Selection governed by inherited status → Selection determined by actual actions
+- **Operative Centre:** Differences in conduct govern choice independently of inherited classification.
+- **Underlined sentence:** A protagonist <u>abandons inherited status labels and chooses allies from their actual actions</u>.
+- **Candidate invariant breath:** abandons inherited status labels and chooses allies from their actual actions
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 09.6 — Architecture
 
 - **Original:** A new safety scheme routes occupants by measured risk rather than legacy room labels.
 - **TCP:** Differentiation × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Routing governed by legacy labels
+- **Y:** Routing determined by measured risk
+- **X → Y:** Routing governed by legacy labels → Routing determined by measured risk
+- **Operative Centre:** Relevant risk differences govern routing beyond obsolete labels.
+- **Underlined sentence:** A new safety scheme <u>routes occupants by measured risk rather than legacy room labels</u>.
+- **Candidate invariant breath:** routes occupants by measured risk rather than legacy room labels
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 09.7 — Social
 
 - **Original:** Decisions cease following status labels and respond to demonstrated needs.
 - **TCP:** Differentiation × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Decisions governed by status
+- **Y:** Responses differentiated by demonstrated needs
+- **X → Y:** Decisions governed by status → Responses differentiated by demonstrated needs
+- **Operative Centre:** Actual differences in need determine responses beyond status classification.
+- **Underlined sentence:** <u>Decisions cease following status labels and respond to demonstrated needs</u>.
+- **Candidate invariant breath:** Decisions cease following status labels and respond to demonstrated needs
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 09.8 — Perception
 
 - **Original:** A learned category ceases governing action and actual shapes determine grasp choice.
 - **TCP:** Differentiation × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Grasp governed by learned category
+- **Y:** Grasp determined by actual shape
+- **X → Y:** Grasp governed by learned category → Grasp determined by actual shape
+- **Operative Centre:** Shape differences determine action independently of the former category.
+- **Underlined sentence:** A <u>learned category ceases governing action and actual shapes determine grasp choice</u>.
+- **Candidate invariant breath:** learned category ceases governing action and actual shapes determine grasp choice
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 09.9 — Computation
 
 - **Original:** A rules engine replaces inherited labels with actual properties for admission decisions.
 - **TCP:** Differentiation × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Admission governed by inherited labels
+- **Y:** Admission governed by actual properties
+- **X → Y:** Admission governed by inherited labels → Admission governed by actual properties
+- **Operative Centre:** Relevant property differences determine admission beyond inherited classification.
+- **Underlined sentence:** A rules engine <u>replaces inherited labels with actual properties for admission decisions</u>.
+- **Candidate invariant breath:** replaces inherited labels with actual properties for admission decisions
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### Cell 09 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. breach a levee and select new channels by topography | 2. excludes a case based on an operative property rather than an obsolete category | 3. rejects notes that clash with the performed chord after its old fixed key filter stops deciding acceptability | 4. stops sorting marks by artist label and instead projects them by measured hue | 5. abandons inherited status labels and chooses allies from their actual actions | 6. routes occupants by measured risk rather than legacy room labels | 7. Decisions cease following status labels and respond to demonstrated needs | 8. learned category ceases governing action and actual shapes determine grasp choice | 9. replaces inherited labels with actual properties for admission decisions
+- **Shared structural movement:** … actual differences determine response rather than the inherited classification …
+- **Differences / missing evidence:** Nature also speaks Opening; several examples imply the actual decision rather than reporting its execution.
+- **Consolidated recognition:** Not admitted. Discrimination becomes operative beyond the classification that formerly governed it. Compare 07 (distinction stands), 08 (comparison holds without privilege), 09 (distinction determines action). Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -2039,116 +2039,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** A river avulsion establishes flow into a previously inaccessible floodplain course
 - **TCP:** Opening × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Flow excluded from a floodplain course
+- **Y:** Flow established into that course
+- **X → Y:** Flow excluded from a floodplain course → Flow established into that course
+- **Operative Centre:** Flow becomes operative beyond its formerly limiting course.
+- **Underlined sentence:** A river avulsion <u>establishes flow into a previously inaccessible floodplain course</u>
+- **Candidate invariant breath:** establishes flow into a previously inaccessible floodplain course
+- **Review / uncertainty:** The prior constraint is implicit.
 
 #### 18.2 — Mathematics
 
 - **Original:** A solution trajectory crosses a former constraint and continues within the newly admissible region.
 - **TCP:** Opening × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Trajectory restricted by a constraint
+- **Y:** Trajectory continuing in the newly admissible region
+- **X → Y:** Trajectory restricted by a constraint → Trajectory continuing in the newly admissible region
+- **Operative Centre:** Continuation becomes possible in practice beyond the former admissibility boundary.
+- **Underlined sentence:** A solution trajectory <u>crosses a former constraint and continues within the newly admissible region</u>.
+- **Candidate invariant breath:** crosses a former constraint and continues within the newly admissible region
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 18.3 — Music
 
 - **Original:** An improviser can sustain a phrase beyond a cue that formerly required it to stop.
 - **TCP:** Opening × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Phrase governed by a compulsory stopping cue
+- **Y:** Phrase sustainable beyond that cue
+- **X → Y:** Phrase governed by a compulsory stopping cue → Phrase sustainable beyond that cue
+- **Operative Centre:** Musical continuation becomes executable independently of the former stopping rule.
+- **Underlined sentence:** An improviser <u>can sustain a phrase beyond a cue that formerly required it to stop</u>.
+- **Candidate invariant breath:** can sustain a phrase beyond a cue that formerly required it to stop
+- **Review / uncertainty:** Capacity rather than actual performance is asserted.
 
 #### 18.4 — Visual art
 
 - **Original:** Projection escapes a former masking edge and covers a newly accessible surface.
 - **TCP:** Opening × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Projection confined by a mask
+- **Y:** Projection reaching beyond the former edge
+- **X → Y:** Projection confined by a mask → Projection reaching beyond the former edge
+- **Operative Centre:** Visual continuation becomes operative beyond its former boundary.
+- **Underlined sentence:** Projection <u>escapes a former masking edge and covers a newly accessible surface</u>.
+- **Candidate invariant breath:** escapes a former masking edge and covers a newly accessible surface
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 18.5 — Narrative
 
 - **Original:** A formerly suppressed character can act beyond the institution's veto.
 - **TCP:** Opening × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Action governed by institutional veto
+- **Y:** Action possible beyond the veto
+- **X → Y:** Action governed by institutional veto → Action possible beyond the veto
+- **Operative Centre:** The character acquires operative freedom beyond the former restriction.
+- **Underlined sentence:** A formerly suppressed character <u>can act beyond the institution's veto</u>.
+- **Candidate invariant breath:** can act beyond the institution's veto
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 18.6 — Architecture
 
 - **Original:** A continuous path now passes beyond the earlier terminal barrier.
 - **TCP:** Opening × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Path terminating at a barrier
+- **Y:** Path continuing beyond that barrier
+- **X → Y:** Path terminating at a barrier → Path continuing beyond that barrier
+- **Operative Centre:** Passage becomes practicable beyond its former stopping point.
+- **Underlined sentence:** A continuous path <u>now passes beyond the earlier terminal barrier</u>.
+- **Candidate invariant breath:** now passes beyond the earlier terminal barrier
+- **Review / uncertainty:** Actual traversal is not asserted.
 
 #### 18.7 — Social
 
 - **Original:** A participant can now act despite the former veto over initiative.
 - **TCP:** Opening × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Initiative governed by veto
+- **Y:** Initiative executable despite veto
+- **X → Y:** Initiative governed by veto → Initiative executable despite veto
+- **Operative Centre:** Action becomes possible independently of the former veto.
+- **Underlined sentence:** A participant <u>can now act despite the former veto over initiative</u>.
+- **Candidate invariant breath:** can now act despite the former veto over initiative
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 18.8 — Perception
 
 - **Original:** Eye movements now continue beyond a formerly limiting fixation pattern.
 - **TCP:** Opening × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Eye movements constrained by fixation pattern
+- **Y:** Eye movements continuing beyond that pattern
+- **X → Y:** Eye movements constrained by fixation pattern → Eye movements continuing beyond that pattern
+- **Operative Centre:** Perceptual exploration becomes operative beyond its former limit.
+- **Underlined sentence:** Eye movements <u>now continue beyond a formerly limiting fixation pattern</u>.
+- **Candidate invariant breath:** now continue beyond a formerly limiting fixation pattern
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 18.9 — Computation
 
 - **Original:** A process now executes beyond a former sandbox restriction under an authorized policy.
 - **TCP:** Opening × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Execution limited by former sandbox restriction
+- **Y:** Authorized execution beyond that restriction
+- **X → Y:** Execution limited by former sandbox restriction → Authorized execution beyond that restriction
+- **Operative Centre:** The process gains operative continuation beyond the old boundary.
+- **Underlined sentence:** A process <u>now executes beyond a former sandbox restriction under an authorized policy</u>.
+- **Candidate invariant breath:** now executes beyond a former sandbox restriction under an authorized policy
+- **Review / uncertainty:** Release is relative to the old restriction, not all authorization.
 
 #### Cell 18 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. establishes flow into a previously inaccessible floodplain course | 2. crosses a former constraint and continues within the newly admissible region | 3. can sustain a phrase beyond a cue that formerly required it to stop | 4. escapes a former masking edge and covers a newly accessible surface | 5. can act beyond the institution's veto | 6. now passes beyond the earlier terminal barrier | 7. can now act despite the former veto over initiative | 8. now continue beyond a formerly limiting fixation pattern | 9. now executes beyond a former sandbox restriction under an authorized policy
+- **Shared structural movement:** … continuation becomes executable beyond its former stopping point …
+- **Differences / missing evidence:** Several examples assert practical capacity rather than actual exercise; the nature example implies the prior constraint.
+- **Consolidated recognition:** Beyond. The former limit no longer determines what can happen. Compare 16 (option stands), 17 (access holds through support), 18 (continuation becomes executable beyond the limit). Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -3112,116 +3112,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** A flock of starlings develops collective alignment and coordinated turns from local interactions
 - **TCP:** Relating × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Individual movements without articulated collective coordination
+- **Y:** Collectively coordinated turns through local interactions
+- **X → Y:** Individual movements without articulated collective coordination → Collectively coordinated turns through local interactions
+- **Operative Centre:** Local relational influences become operative as coordinated movement.
+- **Underlined sentence:** A flock of starlings <u>develops collective alignment and coordinated turns from local interactions</u>
+- **Candidate invariant breath:** develops collective alignment and coordinated turns from local interactions
+- **Review / uncertainty:** Former governing independence is inferred; Integration 42 is a neighbour.
 
 #### 27.2 — Mathematics
 
 - **Original:** Coupled phase equations exhibit an attracting relative-phase fixed point where uncoupled motion drifts.
 - **TCP:** Relating × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Uncoupled drifting motion
+- **Y:** Coupled motion tending toward a relative-phase fixed point
+- **X → Y:** Uncoupled drifting motion → Coupled motion tending toward a relative-phase fixed point
+- **Operative Centre:** Coupling produces an operative coordination unavailable to isolated continuations.
+- **Underlined sentence:** Coupled phase equations <u>exhibit an attracting relative-phase fixed point where uncoupled motion drifts</u>.
+- **Candidate invariant breath:** exhibit an attracting relative-phase fixed point where uncoupled motion drifts
+- **Review / uncertainty:** Attraction describes a dynamical tendency, not necessarily arrival at the fixed point.
 
 #### 27.3 — Music
 
 - **Original:** Two improvisers abandon isolated pulse grids and settle into an attracting shared groove.
 - **TCP:** Relating × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Isolated pulse grids
+- **Y:** Shared groove coordinating timing
+- **X → Y:** Isolated pulse grids → Shared groove coordinating timing
+- **Operative Centre:** Musical bearings become effective as a shared course beyond isolated timing.
+- **Underlined sentence:** Two improvisers <u>abandon isolated pulse grids and settle into an attracting shared groove</u>.
+- **Candidate invariant breath:** abandon isolated pulse grids and settle into an attracting shared groove
+- **Review / uncertainty:** Settlement and Integration are neighbours.
 
 #### 27.4 — Visual art
 
 - **Original:** Two projected patterns gradually phase-align by responding to each other's motion.
 - **TCP:** Relating × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Patterns without aligned motion
+- **Y:** Patterns coordinated through responsive phase alignment
+- **X → Y:** Patterns without aligned motion → Patterns coordinated through responsive phase alignment
+- **Operative Centre:** Reciprocal motion influences produce a coordinated course beyond isolated trajectories.
+- **Underlined sentence:** Two projected patterns <u>gradually phase-align by responding to each other's motion</u>.
+- **Candidate invariant breath:** gradually phase-align by responding to each other's motion
+- **Review / uncertainty:** Prior governing separation is implicit.
 
 #### 27.5 — Narrative
 
 - **Original:** Formerly separate plots begin changing one another's course through direct interaction.
 - **TCP:** Relating × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Separate plot continuations
+- **Y:** Plots mutually determining continuation
+- **X → Y:** Separate plot continuations → Plots mutually determining continuation
+- **Operative Centre:** Direct interaction becomes operative beyond the plots' former independence.
+- **Underlined sentence:** <u>Formerly separate</u> plots <u>begin changing one another's course through direct interaction</u>.
+- **Candidate invariant breath:** Formerly separate … begin changing one another's course through direct interaction
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 27.6 — Architecture
 
 - **Original:** Distributed climate zones learn a coordinated operating pattern beyond isolated thermostats.
 - **TCP:** Relating × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Operation governed by isolated thermostats
+- **Y:** Coordinated operating pattern
+- **X → Y:** Operation governed by isolated thermostats → Coordinated operating pattern
+- **Operative Centre:** Inter-zone bearings govern operation beyond isolated control.
+- **Underlined sentence:** Distributed climate zones <u>learn a coordinated operating pattern beyond isolated thermostats</u>.
+- **Candidate invariant breath:** learn a coordinated operating pattern beyond isolated thermostats
+- **Review / uncertainty:** Integration 45 is a possible neighbour.
 
 #### 27.7 — Social
 
 - **Original:** Formerly independent partners develop responsive coordination that changes both schedules.
 - **TCP:** Relating × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Independent scheduling
+- **Y:** Mutually adjusted schedules
+- **X → Y:** Independent scheduling → Mutually adjusted schedules
+- **Operative Centre:** Responsive bearings produce a coordinated course beyond independent scheduling.
+- **Underlined sentence:** <u>Formerly independent</u> partners <u>develop responsive coordination that changes both schedules</u>.
+- **Candidate invariant breath:** Formerly independent … develop responsive coordination that changes both schedules
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 27.8 — Perception
 
 - **Original:** Two observers establish joint attention that governs their subsequent looking.
 - **TCP:** Relating × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Looking without established joint attention
+- **Y:** Subsequent looking governed by joint attention
+- **X → Y:** Looking without established joint attention → Subsequent looking governed by joint attention
+- **Operative Centre:** A shared attentional bearing becomes operative in both observers' continuation.
+- **Underlined sentence:** Two observers <u>establish joint attention that governs their subsequent looking</u>.
+- **Candidate invariant breath:** establish joint attention that governs their subsequent looking
+- **Review / uncertainty:** Former compulsory independence is implicit.
 
 #### 27.9 — Computation
 
 - **Original:** Independent workers achieve dynamic workload coordination through live feedback.
 - **TCP:** Relating × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Independent workloads
+- **Y:** Workloads coordinated through live feedback
+- **X → Y:** Independent workloads → Workloads coordinated through live feedback
+- **Operative Centre:** Feedback becomes operative as coordination beyond independent work courses.
+- **Underlined sentence:** <u>Independent</u> workers <u>achieve dynamic workload coordination through live feedback</u>.
+- **Candidate invariant breath:** Independent … achieve dynamic workload coordination through live feedback
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### Cell 27 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. develops collective alignment and coordinated turns from local interactions | 2. exhibit an attracting relative-phase fixed point where uncoupled motion drifts | 3. abandon isolated pulse grids and settle into an attracting shared groove | 4. gradually phase-align by responding to each other's motion | 5. Formerly separate … begin changing one another's course through direct interaction | 6. learn a coordinated operating pattern beyond isolated thermostats | 7. Formerly independent … develop responsive coordination that changes both schedules | 8. establish joint attention that governs their subsequent looking | 9. Independent … achieve dynamic workload coordination through live feedback
+- **Shared structural movement:** … reciprocal influences become operative beyond isolated continuations …
+- **Differences / missing evidence:** Nature, perception and visual art imply the prior governing separation. Integration is a neighbour where the whole's capacity rather than relational influence is foregrounded.
+- **Consolidated recognition:** Something appears between them. The relational bearing produces a coordinated course not supplied by isolated terms. Compare 24: propagation through an operative field; 27: operative coordination beyond former independence. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -4185,116 +4185,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** A wild animal recovers normal gait after a healed minor limb injury
 - **TCP:** Repair × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Gait impaired by injury
+- **Y:** Normal gait after healing
+- **X → Y:** Gait impaired by injury → Normal gait after healing
+- **Operative Centre:** Proper movement resumes beyond the injury's governing effect.
+- **Underlined sentence:** A wild animal <u>recovers normal gait after a healed minor limb injury</u>
+- **Candidate invariant breath:** recovers normal gait after a healed minor limb injury
+- **Review / uncertainty:** Compensations are not explicit; Repair 30 is a neighbour.
 
 #### 36.2 — Mathematics
 
 - **Original:** A solver no longer requires a special exception for the previous bug and works on the full domain.
 - **TCP:** Repair × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Operation dependent on a bug exception
+- **Y:** Full-domain operation independent of exception
+- **X → Y:** Operation dependent on a bug exception → Full-domain operation independent of exception
+- **Operative Centre:** Repair restores operation without the compensation forced by the defect.
+- **Underlined sentence:** A solver <u>no longer requires a special exception for the previous bug and works on the full domain</u>.
+- **Candidate invariant breath:** no longer requires a special exception for the previous bug and works on the full domain
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 36.3 — Music
 
 - **Original:** A player corrects faulty fingering so no compensating pauses are required.
 - **TCP:** Repair × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Playing dependent on compensating pauses
+- **Y:** Correct fingering without required pauses
+- **X → Y:** Playing dependent on compensating pauses → Correct fingering without required pauses
+- **Operative Centre:** Musical operation is freed from compensations demanded by the fault.
+- **Underlined sentence:** A player <u>corrects faulty fingering so no compensating pauses are required</u>.
+- **Candidate invariant breath:** corrects faulty fingering so no compensating pauses are required
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 36.4 — Visual art
 
 - **Original:** An installation functions without the compensating alignment filter after its lens is fixed.
 - **TCP:** Repair × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Operation dependent on compensating filter
+- **Y:** Corrected operation without the filter
+- **X → Y:** Operation dependent on compensating filter → Corrected operation without the filter
+- **Operative Centre:** The repaired optical function becomes independent of the former compensation.
+- **Underlined sentence:** An installation <u>functions without the compensating alignment filter after its lens is fixed</u>.
+- **Candidate invariant breath:** functions without the compensating alignment filter after its lens is fixed
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 36.5 — Narrative
 
 - **Original:** A recurring misunderstanding is resolved so future exchanges need no workaround.
 - **TCP:** Repair × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Exchanges governed by misunderstanding and workaround
+- **Y:** Exchanges possible without workaround
+- **X → Y:** Exchanges governed by misunderstanding and workaround → Exchanges possible without workaround
+- **Operative Centre:** Repair restores communication beyond the compensation forced by misunderstanding.
+- **Underlined sentence:** A recurring misunderstanding <u>is resolved so future exchanges need no workaround</u>.
+- **Candidate invariant breath:** is resolved so future exchanges need no workaround
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 36.6 — Architecture
 
 - **Original:** The lift resumes operation without the manual reset formerly needed every cycle.
 - **TCP:** Repair × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Operation dependent on repeated reset
+- **Y:** Operation without compulsory manual reset
+- **X → Y:** Operation dependent on repeated reset → Operation without compulsory manual reset
+- **Operative Centre:** Restored lift operation no longer depends on the fault's compensating intervention.
+- **Underlined sentence:** The lift <u>resumes operation without the manual reset formerly needed every cycle</u>.
+- **Candidate invariant breath:** resumes operation without the manual reset formerly needed every cycle
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 36.7 — Social
 
 - **Original:** A recurring conflict is resolved so daily activity no longer needs constant compensation.
 - **TCP:** Repair × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Daily activity governed by conflict compensation
+- **Y:** Daily activity independent of constant compensation
+- **X → Y:** Daily activity governed by conflict compensation → Daily activity independent of constant compensation
+- **Operative Centre:** Repair restores ordinary activity beyond the fault's compensating demands.
+- **Underlined sentence:** A recurring conflict <u>is resolved so daily activity no longer needs constant compensation</u>.
+- **Candidate invariant breath:** is resolved so daily activity no longer needs constant compensation
+- **Review / uncertainty:** Settlement 54 is a neighbour if discharge rather than restoration governs.
 
 #### 36.8 — Perception
 
 - **Original:** Movement proceeds without repeated conscious correction after recalibration.
 - **TCP:** Repair × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Movement dependent on repeated correction
+- **Y:** Recalibrated movement without repeated correction
+- **X → Y:** Movement dependent on repeated correction → Recalibrated movement without repeated correction
+- **Operative Centre:** Restored movement becomes independent of compulsory compensation.
+- **Underlined sentence:** Movement <u>proceeds without repeated conscious correction after recalibration</u>.
+- **Candidate invariant breath:** proceeds without repeated conscious correction after recalibration
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 36.9 — Computation
 
 - **Original:** A defect is fixed so the program runs without an exception-retry workaround.
 - **TCP:** Repair × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Execution dependent on exception-retry workaround
+- **Y:** Execution independent of workaround
+- **X → Y:** Execution dependent on exception-retry workaround → Execution independent of workaround
+- **Operative Centre:** The repaired program operates beyond the former defect's compulsory compensation.
+- **Underlined sentence:** A <u>defect is fixed so the program runs without an exception-retry workaround</u>.
+- **Candidate invariant breath:** defect is fixed so the program runs without an exception-retry workaround
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### Cell 36 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. recovers normal gait after a healed minor limb injury | 2. no longer requires a special exception for the previous bug and works on the full domain | 3. corrects faulty fingering so no compensating pauses are required | 4. functions without the compensating alignment filter after its lens is fixed | 5. is resolved so future exchanges need no workaround | 6. resumes operation without the manual reset formerly needed every cycle | 7. is resolved so daily activity no longer needs constant compensation | 8. proceeds without repeated conscious correction after recalibration | 9. defect is fixed so the program runs without an exception-retry workaround
+- **Shared structural movement:** … proper operation resumes without the compensation formerly required …
+- **Differences / missing evidence:** Nature leaves compensation implicit; social resolution also invites Settlement. Absence of a workaround alone does not establish restored function.
+- **Consolidated recognition:** Free of the fault. The repair is accomplished as operation independent of the former disorder and its compensations. Compare 34: corrected basis stands; 35: fit to actual requirement holds; 36: operation is freed from the fault. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -5258,116 +5258,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** Two merging wildfire fronts become one propagating fire perimeter
 - **TCP:** Integration × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Separate propagating fronts
+- **Y:** One propagating perimeter
+- **X → Y:** Separate propagating fronts → One propagating perimeter
+- **Operative Centre:** Previously separate contributions become one operative propagation.
+- **Underlined sentence:** Two <u>merging wildfire fronts become one propagating fire perimeter</u>
+- **Candidate invariant breath:** merging wildfire fronts become one propagating fire perimeter
+- **Review / uncertainty:** Former claims to control are not explicit; physical merging is an analogy.
 
 #### 45.2 — Mathematics
 
 - **Original:** Local contributions sum into one global integral independent of the arbitrary subdivision chosen.
 - **TCP:** Integration × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Contributions expressed through a particular subdivision
+- **Y:** One integral independent of subdivision
+- **X → Y:** Contributions expressed through a particular subdivision → One integral independent of subdivision
+- **Operative Centre:** The joint result is constituted through summation beyond compulsory partitioning.
+- **Underlined sentence:** Local contributions <u>sum into one global integral independent of the arbitrary subdivision chosen</u>.
+- **Candidate invariant breath:** sum into one global integral independent of the arbitrary subdivision chosen
+- **Review / uncertainty:** Mathematical result rather than enacted joint action; 43 or 25 may be neighbours.
 
 #### 45.3 — Music
 
 - **Original:** Two formerly competing sections become able to deliver a single unbroken performance after control of entrances becomes shared.
 - **TCP:** Integration × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Performance fragmented by competing control
+- **Y:** One executable performance through shared control
+- **X → Y:** Performance fragmented by competing control → One executable performance through shared control
+- **Operative Centre:** Joint musical capacity emerges beyond separate claims to govern entrances.
+- **Underlined sentence:** Two <u>formerly competing</u> sections <u>become able to deliver a single unbroken performance after control of entrances becomes shared</u>.
+- **Candidate invariant breath:** formerly competing … become able to deliver a single unbroken performance after control of entrances becomes shared
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 45.4 — Visual art
 
 - **Original:** Independent brushes jointly execute one mural without exclusive territorial sections.
 - **TCP:** Integration × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Execution divided into exclusive territories
+- **Y:** One jointly executed mural beyond those territories
+- **X → Y:** Execution divided into exclusive territories → One jointly executed mural beyond those territories
+- **Operative Centre:** Joint production becomes operative independently of exclusive territorial control.
+- **Underlined sentence:** Independent brushes <u>jointly execute one mural without exclusive territorial sections</u>.
+- **Candidate invariant breath:** jointly execute one mural without exclusive territorial sections
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 45.5 — Narrative
 
 - **Original:** Rival teams act jointly after their territorial command claims cease to govern.
 - **TCP:** Integration × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Action fragmented by territorial command
+- **Y:** Joint action beyond command claims
+- **X → Y:** Action fragmented by territorial command → Joint action beyond command claims
+- **Operative Centre:** One operative undertaking emerges when separate claims no longer dictate action.
+- **Underlined sentence:** Rival teams <u>act jointly after their territorial command claims cease to govern</u>.
+- **Candidate invariant breath:** act jointly after their territorial command claims cease to govern
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 45.6 — Architecture
 
 - **Original:** Formerly rival building services run as an integrated energy system without exclusive controls.
 - **TCP:** Integration × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Separate service operations governed by exclusive controls
+- **Y:** Integrated energy operation beyond exclusive controls
+- **X → Y:** Separate service operations governed by exclusive controls → Integrated energy operation beyond exclusive controls
+- **Operative Centre:** Complementary services become one operative system beyond fragmented control.
+- **Underlined sentence:** Formerly rival building services <u>run as an integrated energy system without exclusive controls</u>.
+- **Candidate invariant breath:** run as an integrated energy system without exclusive controls
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 45.7 — Social
 
 - **Original:** Formerly divided volunteers jointly execute a response without separate command claims.
 - **TCP:** Integration × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Response divided by separate command claims
+- **Y:** Jointly executed response beyond those claims
+- **X → Y:** Response divided by separate command claims → Jointly executed response beyond those claims
+- **Operative Centre:** Contributions become one undertaking independent of former divisions of command.
+- **Underlined sentence:** <u>Formerly divided</u> volunteers <u>jointly execute a response without separate command claims</u>.
+- **Candidate invariant breath:** Formerly divided … jointly execute a response without separate command claims
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 45.8 — Perception
 
 - **Original:** Joint sensorimotor control operates without isolated modality vetoes.
 - **TCP:** Integration × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Control governed by isolated modality vetoes
+- **Y:** Joint control independent of those vetoes
+- **X → Y:** Control governed by isolated modality vetoes → Joint control independent of those vetoes
+- **Operative Centre:** Integrated sensorimotor action becomes effective beyond isolated vetoes.
+- **Underlined sentence:** Joint sensorimotor control <u>operates without isolated modality vetoes</u>.
+- **Candidate invariant breath:** operates without isolated modality vetoes
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 45.9 — Computation
 
 - **Original:** The application executes a workflow without departmental service ownership deciding every step.
 - **TCP:** Integration × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Workflow governed by departmental ownership
+- **Y:** Joint workflow operating independently of ownership decisions
+- **X → Y:** Workflow governed by departmental ownership → Joint workflow operating independently of ownership decisions
+- **Operative Centre:** The application operates as one undertaking beyond separate ownership claims.
+- **Underlined sentence:** The application <u>executes a workflow without departmental service ownership deciding every step</u>.
+- **Candidate invariant breath:** executes a workflow without departmental service ownership deciding every step
+- **Review / uncertainty:** The complementary contributions are implicit.
 
 #### Cell 45 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. merging wildfire fronts become one propagating fire perimeter | 2. sum into one global integral independent of the arbitrary subdivision chosen | 3. formerly competing … become able to deliver a single unbroken performance after control of entrances becomes shared | 4. jointly execute one mural without exclusive territorial sections | 5. act jointly after their territorial command claims cease to govern | 6. run as an integrated energy system without exclusive controls | 7. Formerly divided … jointly execute a response without separate command claims | 8. operates without isolated modality vetoes | 9. executes a workflow without departmental service ownership deciding every step
+- **Shared structural movement:** … formerly divided contributions execute one undertaking beyond separate claims to control …
+- **Differences / missing evidence:** Nature is analogical; mathematical integration speaks an invariant result more explicitly than operative action. Computation leaves the contributing roles implicit.
+- **Consolidated recognition:** Many become one act. Integration is accomplished as joint action no longer fragmented by former governing divisions. Compare 43: unity stands beyond division; 44: unity holds through cross-boundary bonds; 45: unity acts beyond divided control. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -6331,116 +6331,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** A river that has fully bypassed a landslide dam continues without requiring renewed overtopping or breach
 - **TCP:** Settlement × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Flow previously requiring passage over or through the dam
+- **Y:** Flow continuing without renewed breach
+- **X → Y:** Flow previously requiring passage over or through the dam → Flow continuing without renewed breach
+- **Operative Centre:** Continuation no longer requires renewed overcoming of the former obstruction.
+- **Underlined sentence:** A river that has fully bypassed a landslide dam <u>continues without requiring renewed overtopping or breach</u>
+- **Candidate invariant breath:** continues without requiring renewed overtopping or breach
+- **Review / uncertainty:** The outstanding demand is physical analogy; Opening 18 is a strong neighbour.
 
 #### 54.2 — Mathematics
 
 - **Original:** A verified terminating procedure can proceed without revisiting a discharged proof obligation.
 - **TCP:** Settlement × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Procedure requiring resolution of a proof obligation
+- **Y:** Procedure free to proceed without revisiting it
+- **X → Y:** Procedure requiring resolution of a proof obligation → Procedure free to proceed without revisiting it
+- **Operative Centre:** The discharged obligation no longer governs the procedure's continuation.
+- **Underlined sentence:** A verified terminating procedure <u>can proceed without revisiting a discharged proof obligation</u>.
+- **Candidate invariant breath:** can proceed without revisiting a discharged proof obligation
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 54.3 — Music
 
 - **Original:** A free-improvisation group reaches a collective final silence and does not need a further cue to reopen the piece.
 - **TCP:** Settlement × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Performance awaiting closure
+- **Y:** Collective closure without a demand for further cue
+- **X → Y:** Performance awaiting closure → Collective closure without a demand for further cue
+- **Operative Centre:** Musical closure is accomplished as freedom from a compulsory reopening.
+- **Underlined sentence:** A free-improvisation group <u>reaches a collective final silence and does not need a further cue to reopen the piece</u>.
+- **Candidate invariant breath:** reaches a collective final silence and does not need a further cue to reopen the piece
+- **Review / uncertainty:** Continuation beyond the piece is implicit; final silence itself can suggest 52.
 
 #### 54.4 — Visual art
 
 - **Original:** The exhibition can open without reopening already discharged installation decisions.
 - **TCP:** Settlement × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Opening dependent on resolving installation decisions
+- **Y:** Opening executable without revisiting those decisions
+- **X → Y:** Opening dependent on resolving installation decisions → Opening executable without revisiting those decisions
+- **Operative Centre:** Installation demands are discharged so the exhibition can proceed independently of them.
+- **Underlined sentence:** The exhibition <u>can open without reopening already discharged installation decisions</u>.
+- **Candidate invariant breath:** can open without reopening already discharged installation decisions
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 54.5 — Narrative
 
 - **Original:** The characters can proceed without renewed inquiry into an already resolved secret.
 - **TCP:** Settlement × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Continuation governed by outstanding inquiry
+- **Y:** Continuation free of renewed inquiry
+- **X → Y:** Continuation governed by outstanding inquiry → Continuation free of renewed inquiry
+- **Operative Centre:** The resolved secret no longer demands return before the characters can proceed.
+- **Underlined sentence:** The characters <u>can proceed without renewed inquiry into an already resolved secret</u>.
+- **Candidate invariant breath:** can proceed without renewed inquiry into an already resolved secret
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 54.6 — Architecture
 
 - **Original:** Occupancy can proceed without reopening the concluded inspection issue.
 - **TCP:** Settlement × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Occupancy subject to outstanding inspection issue
+- **Y:** Occupancy executable without reopening it
+- **X → Y:** Occupancy subject to outstanding inspection issue → Occupancy executable without reopening it
+- **Operative Centre:** Inspection settlement frees occupancy from compulsory renewed adjudication.
+- **Underlined sentence:** Occupancy <u>can proceed without reopening the concluded inspection issue</u>.
+- **Candidate invariant breath:** can proceed without reopening the concluded inspection issue
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 54.7 — Social
 
 - **Original:** Participants can continue together without compulsory reopening of the resolved issue.
 - **TCP:** Settlement × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Collective continuation subject to unresolved issue
+- **Y:** Collective continuation without compulsory reopening
+- **X → Y:** Collective continuation subject to unresolved issue → Collective continuation without compulsory reopening
+- **Operative Centre:** The discharged issue ceases to govern the participants' next move.
+- **Underlined sentence:** Participants <u>can continue</u> together <u>without compulsory reopening</u> of the <u>resolved</u> issue.
+- **Candidate invariant breath:** can continue … without compulsory reopening … resolved
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 54.8 — Perception
 
 - **Original:** Action proceeds without reopening an already adequate perceptual choice.
 - **TCP:** Settlement × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Action subject to unresolved perceptual choice
+- **Y:** Action continuing without renewed perceptual choice
+- **X → Y:** Action subject to unresolved perceptual choice → Action continuing without renewed perceptual choice
+- **Operative Centre:** Adequate perceptual settlement frees continuation from compulsory reconsideration.
+- **Underlined sentence:** Action <u>proceeds without reopening an already adequate perceptual choice</u>.
+- **Candidate invariant breath:** proceeds without reopening an already adequate perceptual choice
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 54.9 — Computation
 
 - **Original:** A process advances without reopening a previously completed transaction.
 - **TCP:** Settlement × Release × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Continuation subject to transaction completion
+- **Y:** Continuation without renewed transaction
+- **X → Y:** Continuation subject to transaction completion → Continuation without renewed transaction
+- **Operative Centre:** The completed transaction no longer demands reopening for the process to advance.
+- **Underlined sentence:** A process <u>advances without reopening a previously completed transaction</u>.
+- **Candidate invariant breath:** advances without reopening a previously completed transaction
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### Cell 54 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. continues without requiring renewed overtopping or breach | 2. can proceed without revisiting a discharged proof obligation | 3. reaches a collective final silence and does not need a further cue to reopen the piece | 4. can open without reopening already discharged installation decisions | 5. can proceed without renewed inquiry into an already resolved secret | 6. can proceed without reopening the concluded inspection issue | 7. can continue … without compulsory reopening … resolved | 8. proceeds without reopening an already adequate perceptual choice | 9. advances without reopening a previously completed transaction
+- **Shared structural movement:** … continuation proceeds without compulsory return to the discharged demand …
+- **Differences / missing evidence:** Nature is analogical and may instead speak Opening. Music explicitly speaks final silence rather than subsequent action. No claim is made that a settled matter can never legitimately be reopened.
+- **Consolidated recognition:** Nothing further is owed. Settlement is accomplished as operative freedom from a previously outstanding demand. Compare 52: closure stands despite remainder; 53: closure holds through accounting; 54: continuation is free of compulsory reopening. Provisional examination; canonical assignments unchanged.
 
 ---
 
