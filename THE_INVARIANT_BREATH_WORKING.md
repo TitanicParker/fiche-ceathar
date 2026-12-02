@@ -1,6 +1,6 @@
 # The Invariant Breath — Working Atlas
 
-Status: 36/486 examined; 4/54 comparative studies completed.
+Status: 45/486 examined; 5/54 comparative studies completed.
 
 Source: [Selected Atlas](THE_54_BEST_EXAMPLES_01-54.md), blob 745d576ac7543d9c9398a383e204947ee7709b96. Canonical reference: [The 54](THE_54_CONTROL.md).
 
@@ -4306,116 +4306,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** A radiolarian builds a symmetrical mineral skeleton around a central capsule
 - **TCP:** Integration × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Mineral constituents not yet organised into a centred skeleton.
+- **Y:** A symmetrical skeleton organised around a central capsule.
+- **X → Y:** Unintegrated constituents → Centred whole.
+- **Operative Centre:** Separate material constituents acquire unity through their organisation around a constitutive centre.
+- **Underlined sentence:** A radiolarian <u>builds a symmetrical mineral skeleton around a central capsule</u>
+- **Candidate invariant breath:** builds a symmetrical mineral skeleton around a central capsule
+- **Review / uncertainty:** The initial separation of the constituents is implicit in the construction of the whole.
 
 #### 37.2 — Mathematics
 
 - **Original:** Points and rays acquire membership in a single geometric configuration centred at a common origin.
 - **TCP:** Integration × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Individually available geometric elements.
+- **Y:** Elements constituting one centred geometric configuration.
+- **X → Y:** Separate elements → Centred geometric unity.
+- **Operative Centre:** Distinct elements acquire membership in one configuration through their organisation around a common origin.
+- **Underlined sentence:** Points and rays <u>acquire membership in a single</u> geometric <u>configuration centred at a common origin</u>.
+- **Candidate invariant breath:** acquire membership in a single … configuration centred at a common origin
+- **Review / uncertainty:** Membership and the common origin are explicit.
 
 #### 37.3 — Music
 
 - **Original:** Instrumental fragments become a definite movement organized around a recurring central theme.
 - **TCP:** Integration × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Separate musical fragments.
+- **Y:** One definite musical movement organised around a central theme.
+- **X → Y:** Musical fragmentation → Centred musical whole.
+- **Operative Centre:** Separate musical contributions acquire unity through their organisation around a governing theme.
+- **Underlined sentence:** Instrumental <u>fragments become a definite movement organized around a recurring central theme</u>.
+- **Candidate invariant breath:** fragments become a definite movement organized around a recurring central theme
+- **Review / uncertainty:** The recurring theme constitutes the unity of the movement.
 
 #### 37.4 — Visual art
 
 - **Original:** Disconnected lines form one radial composition around a definite centre.
 - **TCP:** Integration × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Disconnected visual elements.
+- **Y:** One centred radial composition.
+- **X → Y:** Disconnection → Centred unity.
+- **Operative Centre:** Disconnected elements become one composition through their organisation around a definite centre.
+- **Underlined sentence:** <u>Disconnected</u> lines <u>form one radial composition around a definite centre</u>.
+- **Candidate invariant breath:** Disconnected … form one radial composition around a definite centre
+- **Review / uncertainty:** The passage from disconnected lines to a centred composition is explicit.
 
 #### 37.5 — Narrative
 
 - **Original:** Scattered vignettes become one biography around a central life.
 - **TCP:** Integration × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Scattered narrative episodes.
+- **Y:** One biography organised around a particular life.
+- **X → Y:** Narrative fragmentation → Centred narrative whole.
+- **Operative Centre:** Separate episodes acquire unity and membership within the story of one life.
+- **Underlined sentence:** <u>Scattered</u> vignettes <u>become one biography around a central life</u>.
+- **Candidate invariant breath:** Scattered … become one biography around a central life
+- **Review / uncertainty:** The central life is the organising centre, not a spatial midpoint.
 
 #### 37.6 — Architecture
 
 - **Original:** Rooms acquire a coherent plan around one atrium.
 - **TCP:** Integration × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Rooms without a governing collective arrangement.
+- **Y:** Rooms organised into one coherent centred plan.
+- **X → Y:** Separate spatial elements → Centred spatial unity.
+- **Operative Centre:** Distinct rooms acquire membership in a coherent architectural whole organised around one atrium.
+- **Underlined sentence:** Rooms <u>acquire a coherent plan around one atrium</u>.
+- **Candidate invariant breath:** acquire a coherent plan around one atrium
+- **Review / uncertainty:** The prior lack of collective arrangement is implicit.
 
 #### 37.7 — Social
 
 - **Original:** Several people establish a definite association around one purpose.
 - **TCP:** Integration × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Individuals without an established common organisation.
+- **Y:** One definite association organised around a shared purpose.
+- **X → Y:** Separate individuals → Centred association.
+- **Operative Centre:** Separate individuals become members of one association through a constitutive common purpose.
+- **Underlined sentence:** <u>Several</u> people <u>establish a definite association around one purpose</u>.
+- **Candidate invariant breath:** Several … establish a definite association around one purpose
+- **Review / uncertainty:** The achievement is the established association rather than its subsequent capacity for collective action.
 
 #### 37.8 — Perception
 
 - **Original:** Scattered points are perceived as a centred figure.
 - **TCP:** Integration × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Individually perceived points without achieved unity.
+- **Y:** Points apprehended as one centred figure.
+- **X → Y:** Perceptual fragmentation → Centred perceptual unity.
+- **Operative Centre:** Separate perceptual elements become intelligible as one centred figure.
+- **Underlined sentence:** <u>Scattered</u> points <u>are perceived as a centred figure</u>.
+- **Candidate invariant breath:** Scattered … are perceived as a centred figure
+- **Review / uncertainty:** The integration is perceptual rather than physical.
 
 #### 37.9 — Computation
 
 - **Original:** Separate operations form one syntax tree under a root node.
 - **TCP:** Integration × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Separate computational operations.
+- **Y:** Operations organised into one rooted syntactic structure.
+- **X → Y:** Separate operations → Centred structural whole.
+- **Operative Centre:** Distinct operations acquire membership in one organisation governed by a common root.
+- **Underlined sentence:** <u>Separate</u> operations <u>form one syntax tree under a root node</u>.
+- **Candidate invariant breath:** Separate … form one syntax tree under a root node
+- **Review / uncertainty:** The established rooted structure is foregrounded, not its execution.
 
 #### Cell 37 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. builds a symmetrical mineral skeleton around a central capsule | 2. acquire membership in a single … configuration centred at a common origin | 3. fragments become a definite movement organized around a recurring central theme | 4. Disconnected … form one radial composition around a definite centre | 5. Scattered … become one biography around a central life | 6. acquire a coherent plan around one atrium | 7. Several … establish a definite association around one purpose | 8. Scattered … are perceived as a centred figure | 9. Separate … form one syntax tree under a root node
+- **Shared structural movement:** … separate elements become one whole around …
+- **Differences / missing evidence:** Separate, scattered, disconnected and fragments speak X; one, single, coherent and membership speak Y. Around recurs across physical, musical, narrative and intentional centres; centred at and under a root node speak related organisation. The centre must constitute unity, not simply be a prominent member. Some opening conditions are implicit.
+- **Consolidated recognition:** One whole. Separate contributions acquire membership in one organisation around a constitutive centre. Compare Cell 19, where a connection stands established, with Cell 37, where the whole stands established. The five Focal × Standing transformations examined so far articulate identity, access, connection, correction and unity. Provisional examination; canonical assignments unchanged.
 
 ---
 
