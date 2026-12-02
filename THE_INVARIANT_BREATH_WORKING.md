@@ -1,6 +1,6 @@
 # The Invariant Breath — Working Atlas
 
-Status: 324/486 examined; 36/54 comparative studies completed.
+Status: 378/486 examined; 42/54 comparative studies completed.
 
 Source: [Selected Atlas](THE_54_BEST_EXAMPLES_01-54.md), blob 745d576ac7543d9c9398a383e204947ee7709b96. Canonical reference: [The 54](THE_54_CONTROL.md).
 
@@ -728,116 +728,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** Cryptic species are resolved into distinct breeding lineages despite identical appearance
 - **TCP:** Differentiation × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Species conflated by appearance
+- **Y:** Distinct breeding lineages recognised despite appearance
+- **X → Y:** Species conflated by appearance → Distinct breeding lineages recognised despite appearance
+- **Operative Centre:** The apparent sameness ceases to govern the distinction between lineages.
+- **Underlined sentence:** Cryptic species <u>are resolved into distinct breeding lineages despite identical appearance</u>
+- **Candidate invariant breath:** are resolved into distinct breeding lineages despite identical appearance
+- **Review / uncertainty:** The release concerns recognition, not a biological change in the lineages.
 
 #### 07.2 — Mathematics
 
 - **Original:** A quotient identifies genuinely distinct equivalence classes once arbitrary labels cease to decide identity.
 - **TCP:** Differentiation × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Identity determined through arbitrary labels
+- **Y:** Distinct equivalence classes determined independently of labels
+- **X → Y:** Identity determined through arbitrary labels → Distinct equivalence classes determined independently of labels
+- **Operative Centre:** The distinctions between classes stand independently of formerly governing labels.
+- **Underlined sentence:** A quotient <u>identifies genuinely distinct equivalence classes once arbitrary labels cease to decide identity</u>.
+- **Candidate invariant breath:** identifies genuinely distinct equivalence classes once arbitrary labels cease to decide identity
+- **Review / uncertainty:** A quotient also identifies equivalent elements; the selected achievement is the distinctions between classes.
 
 #### 07.3 — Music
 
 - **Original:** A supposedly single repeated note is revealed to contain two perceptually distinct alternating timbres when the masking layer fades.
 - **TCP:** Differentiation × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A seemingly single timbral occurrence
+- **Y:** Two distinct alternating timbres revealed
+- **X → Y:** A seemingly single timbral occurrence → Two distinct alternating timbres revealed
+- **Operative Centre:** The masking condition loses its governing hold and the timbral distinction stands available.
+- **Underlined sentence:** A <u>supposedly single</u> repeated note <u>is revealed to contain two perceptually distinct alternating timbres when the masking layer fades</u>.
+- **Candidate invariant breath:** supposedly single … is revealed to contain two perceptually distinct alternating timbres when the masking layer fades
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 07.4 — Visual art
 
 - **Original:** Removing a monochrome overlay reveals distinct underlying pigments.
 - **TCP:** Differentiation × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Pigments visually conflated by an overlay
+- **Y:** Distinct pigments visible independently of the overlay
+- **X → Y:** Pigments visually conflated by an overlay → Distinct pigments visible independently of the overlay
+- **Operative Centre:** The imposed visual sameness ceases to govern the appearance of the underlying differences.
+- **Underlined sentence:** <u>Removing a monochrome overlay reveals distinct underlying pigments</u>.
+- **Candidate invariant breath:** Removing a monochrome overlay reveals distinct underlying pigments
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 07.5 — Narrative
 
 - **Original:** Two people earlier called identical are disclosed as pursuing opposite motives.
 - **TCP:** Differentiation × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** People understood through imposed sameness
+- **Y:** People distinguished through their opposite motives
+- **X → Y:** People understood through imposed sameness → People distinguished through their opposite motives
+- **Operative Centre:** The prior conflation loses authority and their actual difference stands disclosed.
+- **Underlined sentence:** Two people <u>earlier called identical are disclosed as pursuing opposite motives</u>.
+- **Candidate invariant breath:** earlier called identical are disclosed as pursuing opposite motives
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 07.6 — Architecture
 
 - **Original:** Removing an opaque cladding system reveals distinct structural bays.
 - **TCP:** Differentiation × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Structural bays obscured by cladding
+- **Y:** Distinct structural bays revealed
+- **X → Y:** Structural bays obscured by cladding → Distinct structural bays revealed
+- **Operative Centre:** The concealing surface ceases to govern what distinctions are available.
+- **Underlined sentence:** <u>Removing an opaque cladding system reveals distinct structural bays</u>.
+- **Candidate invariant breath:** Removing an opaque cladding system reveals distinct structural bays
+- **Review / uncertainty:** Physical concealment is explicit; a formerly governing classification is analogical.
 
 #### 07.7 — Social
 
 - **Original:** A stereotype stops flattening two people's actual differences.
 - **TCP:** Differentiation × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Differences suppressed by a stereotype
+- **Y:** Actual differences no longer suppressed
+- **X → Y:** Differences suppressed by a stereotype → Actual differences no longer suppressed
+- **Operative Centre:** The stereotype ceases to govern recognition and the differences stand in their own right.
+- **Underlined sentence:** A <u>stereotype stops flattening two people's actual differences</u>.
+- **Candidate invariant breath:** stereotype stops flattening two people's actual differences
+- **Review / uncertainty:** The positive determination is implicit in the cessation of flattening.
 
 #### 07.8 — Perception
 
 - **Original:** An ambiguous image ceases to impose one grouping and distinct forms are seen.
 - **TCP:** Differentiation × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Forms conflated under one imposed grouping
+- **Y:** Distinct forms available beyond that grouping
+- **X → Y:** Forms conflated under one imposed grouping → Distinct forms available beyond that grouping
+- **Operative Centre:** The imposed grouping loses its determining authority and distinct forms stand visible.
+- **Underlined sentence:** An ambiguous image <u>ceases to impose one grouping and distinct forms are seen</u>.
+- **Candidate invariant breath:** ceases to impose one grouping and distinct forms are seen
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 07.9 — Computation
 
 - **Original:** An obsolete schema label loses authority and distinct record types become explicit.
 - **TCP:** Differentiation × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Record types conflated under an obsolete label
+- **Y:** Distinct record types explicitly available
+- **X → Y:** Record types conflated under an obsolete label → Distinct record types explicitly available
+- **Operative Centre:** The old label ceases to govern classification and the actual distinctions stand established.
+- **Underlined sentence:** An <u>obsolete schema label loses authority and distinct record types become explicit</u>.
+- **Candidate invariant breath:** obsolete schema label loses authority and distinct record types become explicit
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### Cell 07 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. are resolved into distinct breeding lineages despite identical appearance | 2. identifies genuinely distinct equivalence classes once arbitrary labels cease to decide identity | 3. supposedly single … is revealed to contain two perceptually distinct alternating timbres when the masking layer fades | 4. Removing a monochrome overlay reveals distinct underlying pigments | 5. earlier called identical are disclosed as pursuing opposite motives | 6. Removing an opaque cladding system reveals distinct structural bays | 7. stereotype stops flattening two people's actual differences | 8. ceases to impose one grouping and distinct forms are seen | 9. obsolete schema label loses authority and distinct record types become explicit
+- **Shared structural movement:** … the imposed sameness ceases to govern and distinct forms stand revealed …
+- **Differences / missing evidence:** Nature and mathematics speak recognition rather than temporal alteration of the objects. Physical masks illustrate release analogically; the social example leaves the positive articulation implicit.
+- **Consolidated recognition:** Opposed. The distinction stands beyond the formerly governing conflation. Compare 01: a particular becomes determinate; 07: a difference stands independently of what had suppressed it. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -1801,116 +1801,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** A landslide dam erodes open and exposes the river's former downstream channel
 - **TCP:** Opening × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A downstream channel closed by a landslide dam
+- **Y:** The former channel exposed as an available passage
+- **X → Y:** A downstream channel closed by a landslide dam → The former channel exposed as an available passage
+- **Operative Centre:** The obstruction loses its governing hold and the downstream option stands open.
+- **Underlined sentence:** A <u>landslide dam erodes open and exposes</u> the river's former downstream channel
+- **Candidate invariant breath:** landslide dam erodes open and exposes
+- **Review / uncertainty:** Actual downstream flow is not asserted.
 
 #### 16.2 — Mathematics
 
 - **Original:** Relaxing a bound enlarges the feasible set without selecting an optimum.
 - **TCP:** Opening × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A feasible set restricted by a bound
+- **Y:** An enlarged feasible set without a selected optimum
+- **X → Y:** A feasible set restricted by a bound → An enlarged feasible set without a selected optimum
+- **Operative Centre:** A former restriction ceases to exclude possibilities, which now stand available.
+- **Underlined sentence:** <u>Relaxing a bound enlarges the feasible set without selecting an optimum</u>.
+- **Candidate invariant breath:** Relaxing a bound enlarges the feasible set without selecting an optimum
+- **Review / uncertainty:** The restriction is relaxed, not necessarily removed entirely; distributed Opening is a neighbour.
 
 #### 16.3 — Music
 
 - **Original:** A player discovers an unconstrained alternative after a previously obligatory repeated ending is waived.
 - **TCP:** Opening × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A musical continuation governed by an obligatory ending
+- **Y:** An alternative available beyond that obligation
+- **X → Y:** A musical continuation governed by an obligatory ending → An alternative available beyond that obligation
+- **Operative Centre:** The former obligation ceases to govern continuation and an alternative stands available.
+- **Underlined sentence:** A player <u>discovers an unconstrained alternative after a previously obligatory repeated ending is waived</u>.
+- **Candidate invariant breath:** discovers an unconstrained alternative after a previously obligatory repeated ending is waived
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 16.4 — Visual art
 
 - **Original:** A removed frame makes a previously excluded edge visible as compositional space.
 - **TCP:** Opening × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An edge excluded from compositional space by a frame
+- **Y:** An edge available as compositional space
+- **X → Y:** An edge excluded from compositional space by a frame → An edge available as compositional space
+- **Operative Centre:** The framing restriction loses its authority and the edge becomes an available option.
+- **Underlined sentence:** A <u>removed frame makes a previously excluded edge visible as compositional space</u>.
+- **Candidate invariant breath:** removed frame makes a previously excluded edge visible as compositional space
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 16.5 — Narrative
 
 - **Original:** A censored ending becomes a genuine alternative once its veto is withdrawn.
 - **TCP:** Opening × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An ending excluded by censorship
+- **Y:** An ending standing as a genuine alternative
+- **X → Y:** An ending excluded by censorship → An ending standing as a genuine alternative
+- **Operative Centre:** Withdrawal of the veto establishes the formerly excluded possibility.
+- **Underlined sentence:** A <u>censored ending becomes a genuine alternative once its veto is withdrawn</u>.
+- **Candidate invariant breath:** censored ending becomes a genuine alternative once its veto is withdrawn
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 16.6 — Architecture
 
 - **Original:** Removal of a former gate makes a courtyard genuinely accessible.
 - **TCP:** Opening × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A courtyard closed by a former gate
+- **Y:** A courtyard standing accessible
+- **X → Y:** A courtyard closed by a former gate → A courtyard standing accessible
+- **Operative Centre:** The gate ceases to govern access and the courtyard becomes an available option.
+- **Underlined sentence:** <u>Removal of a former gate makes</u> a courtyard <u>genuinely accessible</u>.
+- **Candidate invariant breath:** Removal of a former gate makes … genuinely accessible
+- **Review / uncertainty:** Actual traversal is not asserted.
 
 #### 16.7 — Social
 
 - **Original:** An old prohibition ceases to govern membership and an option stands.
 - **TCP:** Opening × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Membership governed by an old prohibition
+- **Y:** A membership option standing beyond the prohibition
+- **X → Y:** Membership governed by an old prohibition → A membership option standing beyond the prohibition
+- **Operative Centre:** The prohibition loses its authority and the previously excluded option stands available.
+- **Underlined sentence:** An <u>old prohibition ceases to govern membership and an option stands</u>.
+- **Candidate invariant breath:** old prohibition ceases to govern membership and an option stands
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 16.8 — Perception
 
 - **Original:** A rigid perceptual prohibition relaxes and a second interpretation is available.
 - **TCP:** Opening × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Interpretation governed by a restrictive perceptual constraint
+- **Y:** A second interpretation standing available
+- **X → Y:** Interpretation governed by a restrictive perceptual constraint → A second interpretation standing available
+- **Operative Centre:** The prior interpretive restriction loses its exclusive hold and another possibility becomes available.
+- **Underlined sentence:** A <u>rigid perceptual prohibition relaxes and a second interpretation is available</u>.
+- **Candidate invariant breath:** rigid perceptual prohibition relaxes and a second interpretation is available
+- **Review / uncertainty:** Prohibition is metaphorical in this perceptual example.
 
 #### 16.9 — Computation
 
 - **Original:** A deprecated permission veto is removed and an option is truly enabled.
 - **TCP:** Opening × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An option blocked by an obsolete veto
+- **Y:** An option standing enabled
+- **X → Y:** An option blocked by an obsolete veto → An option standing enabled
+- **Operative Centre:** The former veto ceases to determine availability and the option stands open.
+- **Underlined sentence:** A <u>deprecated permission veto is removed and an option is truly enabled</u>.
+- **Candidate invariant breath:** deprecated permission veto is removed and an option is truly enabled
+- **Review / uncertainty:** Execution is not asserted.
 
 #### Cell 16 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. landslide dam erodes open and exposes | 2. Relaxing a bound enlarges the feasible set without selecting an optimum | 3. discovers an unconstrained alternative after a previously obligatory repeated ending is waived | 4. removed frame makes a previously excluded edge visible as compositional space | 5. censored ending becomes a genuine alternative once its veto is withdrawn | 6. Removal of a former gate makes … genuinely accessible | 7. old prohibition ceases to govern membership and an option stands | 8. rigid perceptual prohibition relaxes and a second interpretation is available | 9. deprecated permission veto is removed and an option is truly enabled
+- **Shared structural movement:** … the former restriction ceases to govern and an option stands available …
+- **Differences / missing evidence:** Relaxing a bound can enlarge a whole field, but the selected completion is independence from that bound's former exclusion. Actual exercise of the option is not required.
+- **Consolidated recognition:** Free to choose. Availability stands beyond the old veto. Compare 10: an entrance is established; 13: a repertoire is established; 16: the formerly excluded option is established independently of its veto. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -2874,116 +2874,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** River capture produces an established drainage arrangement across a former watershed divide
 - **TCP:** Relating × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Drainage governed by a former watershed divide
+- **Y:** An established drainage arrangement beyond the former divide
+- **X → Y:** Drainage governed by a former watershed divide → An established drainage arrangement beyond the former divide
+- **Operative Centre:** The former divide ceases to govern the drainage bearings and an arrangement stands across it.
+- **Underlined sentence:** River capture <u>produces an established drainage arrangement across a former watershed divide</u>
+- **Candidate invariant breath:** produces an established drainage arrangement across a former watershed divide
+- **Review / uncertainty:** The arrangement is new, not necessarily invariant under a change of presentation; Opening or Relating 22 may be neighbours.
 
 #### 25.2 — Mathematics
 
 - **Original:** Two differently labelled graphs are shown isomorphic by an adjacency-preserving bijection.
 - **TCP:** Relating × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Graphs whose sameness is obscured by different labels
+- **Y:** Graphs recognised as structurally isomorphic
+- **X → Y:** Graphs whose sameness is obscured by different labels → Graphs recognised as structurally isomorphic
+- **Operative Centre:** The relational arrangement stands as the same independently of its labels.
+- **Underlined sentence:** Two <u>differently labelled graphs are shown isomorphic by an adjacency-preserving bijection</u>.
+- **Candidate invariant breath:** differently labelled graphs are shown isomorphic by an adjacency-preserving bijection
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 25.3 — Music
 
 - **Original:** A tune survives transposition as the same interval-and-rhythm pattern despite changed absolute notes.
 - **TCP:** Relating × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A tune considered through its absolute notes
+- **Y:** The same interval-and-rhythm pattern across transposition
+- **X → Y:** A tune considered through its absolute notes → The same interval-and-rhythm pattern across transposition
+- **Operative Centre:** The musical arrangement stands invariant beyond the altered absolute pitches.
+- **Underlined sentence:** A tune <u>survives transposition as the same interval-and-rhythm pattern despite changed absolute notes</u>.
+- **Candidate invariant breath:** survives transposition as the same interval-and-rhythm pattern despite changed absolute notes
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 25.4 — Visual art
 
 - **Original:** An image retains its adjacency pattern when resized or rotated.
 - **TCP:** Relating × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An arrangement presented at one size or orientation
+- **Y:** The same adjacency arrangement under a changed presentation
+- **X → Y:** An arrangement presented at one size or orientation → The same adjacency arrangement under a changed presentation
+- **Operative Centre:** The relational pattern stands independently of changes in presentation.
+- **Underlined sentence:** An image <u>retains its adjacency pattern when resized or rotated</u>.
+- **Candidate invariant breath:** retains its adjacency pattern when resized or rotated
+- **Review / uncertainty:** The sentence speaks retention, not explicitly a prior mistaken criterion.
 
 #### 25.5 — Narrative
 
 - **Original:** A narrative preserves the same causal structure after its setting changes.
 - **TCP:** Relating × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A causal structure in one setting
+- **Y:** The same causal structure in a changed setting
+- **X → Y:** A causal structure in one setting → The same causal structure in a changed setting
+- **Operative Centre:** The causal bearings stand independently of their changed narrative setting.
+- **Underlined sentence:** A narrative <u>preserves the same causal structure after its setting changes</u>.
+- **Candidate invariant breath:** preserves the same causal structure after its setting changes
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 25.6 — Architecture
 
 - **Original:** A building's circulation graph remains invariant under a scale change of its drawing.
 - **TCP:** Relating × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A circulation arrangement represented at one scale
+- **Y:** The same circulation arrangement at a changed scale
+- **X → Y:** A circulation arrangement represented at one scale → The same circulation arrangement at a changed scale
+- **Operative Centre:** The connectivity pattern stands independently of its representational scale.
+- **Underlined sentence:** A building's <u>circulation graph remains invariant under a scale change of its drawing</u>.
+- **Candidate invariant breath:** circulation graph remains invariant under a scale change of its drawing
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 25.7 — Social
 
 - **Original:** A friendship remains the same relational structure after an exchange of locations.
 - **TCP:** Relating × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A friendship situated in one spatial configuration
+- **Y:** The same relational structure after a location change
+- **X → Y:** A friendship situated in one spatial configuration → The same relational structure after a location change
+- **Operative Centre:** The friendship's relational arrangement stands independently of its spatial carriers.
+- **Underlined sentence:** A friendship <u>remains the same relational structure after an exchange of locations</u>.
+- **Candidate invariant breath:** remains the same relational structure after an exchange of locations
+- **Review / uncertainty:** The continued sameness is asserted, not independently established by the exchange.
 
 #### 25.8 — Perception
 
 - **Original:** A rotated silhouette is recognised as the same contour arrangement.
 - **TCP:** Relating × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A silhouette presented at a changed orientation
+- **Y:** The same contour arrangement recognised across rotation
+- **X → Y:** A silhouette presented at a changed orientation → The same contour arrangement recognised across rotation
+- **Operative Centre:** The contour bearings stand recognisable independently of orientation.
+- **Underlined sentence:** A <u>rotated silhouette is recognised as the same contour arrangement</u>.
+- **Candidate invariant breath:** rotated silhouette is recognised as the same contour arrangement
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 25.9 — Computation
 
 - **Original:** A graph remains isomorphic after arbitrary consistent vertex renaming.
 - **TCP:** Relating × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A graph expressed through one set of vertex names
+- **Y:** An isomorphic graph after consistent renaming
+- **X → Y:** A graph expressed through one set of vertex names → An isomorphic graph after consistent renaming
+- **Operative Centre:** The adjacency arrangement stands independently of arbitrary vertex names.
+- **Underlined sentence:** A graph <u>remains isomorphic after arbitrary consistent vertex renaming</u>.
+- **Candidate invariant breath:** remains isomorphic after arbitrary consistent vertex renaming
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### Cell 25 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. produces an established drainage arrangement across a former watershed divide | 2. differently labelled graphs are shown isomorphic by an adjacency-preserving bijection | 3. survives transposition as the same interval-and-rhythm pattern despite changed absolute notes | 4. retains its adjacency pattern when resized or rotated | 5. preserves the same causal structure after its setting changes | 6. circulation graph remains invariant under a scale change of its drawing | 7. remains the same relational structure after an exchange of locations | 8. rotated silhouette is recognised as the same contour arrangement | 9. remains isomorphic after arbitrary consistent vertex renaming
+- **Shared structural movement:** … the same arrangement stands despite changes in its presentation or carriers …
+- **Differences / missing evidence:** Most examples speak invariance clearly but leave prior governing authority implicit. Nature is a weaker fit because it speaks a changed drainage arrangement rather than the same pattern preserved.
+- **Consolidated recognition:** The same arrangement. Relational invariance stands beyond a formerly governing variation. Compare 19: a connection stands; 22: a configuration of connections stands; 25: the configuration stands independently of representational variation. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -3947,116 +3947,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** A coastal dune recovers a stable vegetation line after trampling pressure stops
 - **TCP:** Repair × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A vegetation line disrupted by trampling
+- **Y:** A stable vegetation line recovered after pressure ceases
+- **X → Y:** A vegetation line disrupted by trampling → A stable vegetation line recovered after pressure ceases
+- **Operative Centre:** The disruptive pressure ceases to govern and a sound vegetation determination stands restored.
+- **Underlined sentence:** A coastal dune <u>recovers a stable vegetation line after trampling pressure stops</u>
+- **Candidate invariant breath:** recovers a stable vegetation line after trampling pressure stops
+- **Review / uncertainty:** The pressure is a physical cause, not literally an erroneous premise.
 
 #### 34.2 — Mathematics
 
 - **Original:** A wrong reference constant is replaced, eliminating systematic distortion in all derived values.
 - **TCP:** Repair × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Derived values governed by a wrong reference constant
+- **Y:** Sound derived values under a corrected reference
+- **X → Y:** Derived values governed by a wrong reference constant → Sound derived values under a corrected reference
+- **Operative Centre:** The governing error is replaced so the derived determinations stand sound.
+- **Underlined sentence:** A <u>wrong reference constant is replaced, eliminating systematic distortion in all derived values</u>.
+- **Candidate invariant breath:** wrong reference constant is replaced, eliminating systematic distortion in all derived values
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 34.3 — Music
 
 - **Original:** A mistaken tempo assumption is discarded and a corrected tempo marking replaces the basis of rehearsals.
 - **TCP:** Repair × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Rehearsals governed by a mistaken tempo assumption
+- **Y:** Rehearsals grounded in a corrected tempo marking
+- **X → Y:** Rehearsals governed by a mistaken tempo assumption → Rehearsals grounded in a corrected tempo marking
+- **Operative Centre:** The erroneous governing basis loses authority and a sound basis stands in its place.
+- **Underlined sentence:** A <u>mistaken tempo assumption is discarded and a corrected tempo marking replaces the basis</u> of rehearsals.
+- **Candidate invariant breath:** mistaken tempo assumption is discarded and a corrected tempo marking replaces the basis
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 34.4 — Visual art
 
 - **Original:** A misleading perspective guide is rejected and a sound construction stands.
 - **TCP:** Repair × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A visual construction governed by a misleading guide
+- **Y:** A sound construction beyond that guide
+- **X → Y:** A visual construction governed by a misleading guide → A sound construction beyond that guide
+- **Operative Centre:** The misleading basis is rejected and the corrected construction stands.
+- **Underlined sentence:** A <u>misleading perspective guide is rejected and a sound construction stands</u>.
+- **Candidate invariant breath:** misleading perspective guide is rejected and a sound construction stands
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 34.5 — Narrative
 
 - **Original:** A false founding premise stops governing the final account.
 - **TCP:** Repair × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An account organised by a false premise
+- **Y:** An account no longer governed by that premise
+- **X → Y:** An account organised by a false premise → An account no longer governed by that premise
+- **Operative Centre:** The erroneous founding determination loses authority over the account.
+- **Underlined sentence:** A <u>false founding premise stops governing the final account</u>.
+- **Candidate invariant breath:** false founding premise stops governing the final account
+- **Review / uncertainty:** Positive soundness of the final account is implicit, not guaranteed by removing one premise.
 
 #### 34.6 — Architecture
 
 - **Original:** An erroneous building datum is replaced so all floor levels are sound.
 - **TCP:** Repair × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Floor levels governed by an erroneous datum
+- **Y:** Sound floor levels under a corrected datum
+- **X → Y:** Floor levels governed by an erroneous datum → Sound floor levels under a corrected datum
+- **Operative Centre:** The faulty governing reference is replaced and the resulting levels stand sound.
+- **Underlined sentence:** An <u>erroneous building datum is replaced so all floor levels are sound</u>.
+- **Candidate invariant breath:** erroneous building datum is replaced so all floor levels are sound
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 34.7 — Social
 
 - **Original:** A wrong assumption stops governing how the relationship is organised.
 - **TCP:** Repair × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A relationship organised under a wrong assumption
+- **Y:** A relationship no longer governed by that assumption
+- **X → Y:** A relationship organised under a wrong assumption → A relationship no longer governed by that assumption
+- **Operative Centre:** The erroneous organising basis loses its authority over the relationship.
+- **Underlined sentence:** A <u>wrong assumption stops governing how the relationship is organised</u>.
+- **Candidate invariant breath:** wrong assumption stops governing how the relationship is organised
+- **Review / uncertainty:** The corrected organisation is not explicitly specified.
 
 #### 34.8 — Perception
 
 - **Original:** A misleading perceptual prior loses dominance and veridical structure stabilises.
 - **TCP:** Repair × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Perception governed by a misleading prior
+- **Y:** Veridical structure standing stable beyond the prior
+- **X → Y:** Perception governed by a misleading prior → Veridical structure standing stable beyond the prior
+- **Operative Centre:** The misleading determination loses dominance and the sound perceptual structure stands.
+- **Underlined sentence:** A <u>misleading perceptual prior loses dominance and veridical structure stabilises</u>.
+- **Candidate invariant breath:** misleading perceptual prior loses dominance and veridical structure stabilises
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 34.9 — Computation
 
 - **Original:** An incorrect base assumption is removed so derived values are sound.
 - **TCP:** Repair × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Derived values governed by an incorrect base assumption
+- **Y:** Sound derived values beyond the assumption
+- **X → Y:** Derived values governed by an incorrect base assumption → Sound derived values beyond the assumption
+- **Operative Centre:** The governing error is removed and the corrected derived determinations stand.
+- **Underlined sentence:** An <u>incorrect base assumption is removed so derived values are sound</u>.
+- **Candidate invariant breath:** incorrect base assumption is removed so derived values are sound
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### Cell 34 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. recovers a stable vegetation line after trampling pressure stops | 2. wrong reference constant is replaced, eliminating systematic distortion in all derived values | 3. mistaken tempo assumption is discarded and a corrected tempo marking replaces the basis | 4. misleading perspective guide is rejected and a sound construction stands | 5. false founding premise stops governing the final account | 6. erroneous building datum is replaced so all floor levels are sound | 7. wrong assumption stops governing how the relationship is organised | 8. misleading perceptual prior loses dominance and veridical structure stabilises | 9. incorrect base assumption is removed so derived values are sound
+- **Shared structural movement:** … the erroneous governing basis loses authority and a sound determination stands …
+- **Differences / missing evidence:** The narrative and social examples state cessation more clearly than positive corrected soundness. Nature is analogical; the distinction from distributed repair depends on the governing basis being displaced.
+- **Consolidated recognition:** A better limit. Repair stands as correction of the governing basis itself. Compare 28: the local fault is corrected; 31: the configuration is corrected throughout; 34: the basis that governed the error is displaced. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -5020,116 +5020,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** Two formerly separate lava lobes coalesce into one continuous cooled flow field
 - **TCP:** Integration × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Separate lava lobes
+- **Y:** One continuous cooled flow field
+- **X → Y:** Separate lava lobes → One continuous cooled flow field
+- **Operative Centre:** The former division ceases to constitute separation and one continuous whole stands.
+- **Underlined sentence:** Two <u>formerly separate</u> lava lobes <u>coalesce into one continuous cooled flow field</u>
+- **Candidate invariant breath:** formerly separate … coalesce into one continuous cooled flow field
+- **Review / uncertainty:** Physical coalescence is explicit; prior governing authority is analogical.
 
 #### 43.2 — Mathematics
 
 - **Original:** A quotient construction produces one defined structure after representatives cease deciding membership.
 - **TCP:** Integration × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Membership determined through individual representatives
+- **Y:** One defined quotient structure independent of representative choice
+- **X → Y:** Membership determined through individual representatives → One defined quotient structure independent of representative choice
+- **Operative Centre:** The representative ceases to govern membership and a unified structure stands.
+- **Underlined sentence:** A quotient construction <u>produces one defined structure after representatives cease deciding membership</u>.
+- **Candidate invariant breath:** produces one defined structure after representatives cease deciding membership
+- **Review / uncertainty:** A quotient's membership is governed by equivalence; the choice of representative is what loses authority.
 
 #### 43.3 — Music
 
 - **Original:** A mixed-genre ensemble forms a determinate unified composition after rigid genre labels cease restricting membership.
 - **TCP:** Integration × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Musical contributions divided by rigid genre labels
+- **Y:** One composition beyond those genre restrictions
+- **X → Y:** Musical contributions divided by rigid genre labels → One composition beyond those genre restrictions
+- **Operative Centre:** The former genre divisions lose their governing force and one unified composition stands.
+- **Underlined sentence:** A mixed-genre ensemble <u>forms a determinate unified composition after rigid genre labels cease restricting membership</u>.
+- **Candidate invariant breath:** forms a determinate unified composition after rigid genre labels cease restricting membership
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 43.4 — Visual art
 
 - **Original:** Separate panels form one collage after borders formerly dictating their grouping lose authority.
 - **TCP:** Integration × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Panels whose grouping is governed by separate borders
+- **Y:** One collage organised beyond the former borders
+- **X → Y:** Panels whose grouping is governed by separate borders → One collage organised beyond the former borders
+- **Operative Centre:** The formerly governing divisions lose authority and the panels stand as one whole.
+- **Underlined sentence:** <u>Separate panels form one collage after borders formerly dictating their grouping lose authority</u>.
+- **Candidate invariant breath:** Separate panels form one collage after borders formerly dictating their grouping lose authority
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 43.5 — Narrative
 
 - **Original:** Formerly divided storylines acquire one definite shared world.
 - **TCP:** Integration × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Storylines divided into separate worlds
+- **Y:** One shared world encompassing the storylines
+- **X → Y:** Storylines divided into separate worlds → One shared world encompassing the storylines
+- **Operative Centre:** The former narrative division ceases to govern membership and a common world stands.
+- **Underlined sentence:** <u>Formerly divided storylines acquire one definite shared world</u>.
+- **Candidate invariant breath:** Formerly divided storylines acquire one definite shared world
+- **Review / uncertainty:** The mechanism of release is implicit.
 
 #### 43.6 — Architecture
 
 - **Original:** Previously partitioned rooms form one identifiable shared hall.
 - **TCP:** Integration × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Rooms governed by physical partitions
+- **Y:** One identifiable shared hall
+- **X → Y:** Rooms governed by physical partitions → One identifiable shared hall
+- **Operative Centre:** The former partitions cease to determine separation and the spatial whole stands.
+- **Underlined sentence:** <u>Previously partitioned rooms form one identifiable shared hall</u>.
+- **Candidate invariant breath:** Previously partitioned rooms form one identifiable shared hall
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 43.7 — Social
 
 - **Original:** Separated neighbourhood groups form one organisation beyond inherited boundaries.
 - **TCP:** Integration × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Groups divided by inherited boundaries
+- **Y:** One organisation beyond those boundaries
+- **X → Y:** Groups divided by inherited boundaries → One organisation beyond those boundaries
+- **Operative Centre:** Inherited divisions cease to govern membership and a collective whole stands.
+- **Underlined sentence:** <u>Separated neighbourhood groups form one organisation beyond inherited boundaries</u>.
+- **Candidate invariant breath:** Separated neighbourhood groups form one organisation beyond inherited boundaries
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 43.8 — Perception
 
 - **Original:** Formerly divided sensory streams become one identifiable event.
 - **TCP:** Integration × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Sensory streams apprehended separately
+- **Y:** One identifiable multisensory event
+- **X → Y:** Sensory streams apprehended separately → One identifiable multisensory event
+- **Operative Centre:** The former separation ceases to govern perceptual membership and one event stands.
+- **Underlined sentence:** <u>Formerly divided sensory streams become one identifiable event</u>.
+- **Candidate invariant breath:** Formerly divided sensory streams become one identifiable event
+- **Review / uncertainty:** The governing mechanism of prior separation is implicit.
 
 #### 43.9 — Computation
 
 - **Original:** Formerly isolated services become one deployable system beyond their silo boundaries.
 - **TCP:** Integration × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Services divided by silo boundaries
+- **Y:** One system established beyond silo boundaries
+- **X → Y:** Services divided by silo boundaries → One system established beyond silo boundaries
+- **Operative Centre:** The inherited service divisions cease to govern membership and one system stands.
+- **Underlined sentence:** <u>Formerly isolated services become one deployable system beyond their silo boundaries</u>.
+- **Candidate invariant breath:** Formerly isolated services become one deployable system beyond their silo boundaries
+- **Review / uncertainty:** Deployable also speaks Efficacy; the selected achievement is the established unified system.
 
 #### Cell 43 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. formerly separate … coalesce into one continuous cooled flow field | 2. produces one defined structure after representatives cease deciding membership | 3. forms a determinate unified composition after rigid genre labels cease restricting membership | 4. Separate panels form one collage after borders formerly dictating their grouping lose authority | 5. Formerly divided storylines acquire one definite shared world | 6. Previously partitioned rooms form one identifiable shared hall | 7. Separated neighbourhood groups form one organisation beyond inherited boundaries | 8. Formerly divided sensory streams become one identifiable event | 9. Formerly isolated services become one deployable system beyond their silo boundaries
+- **Shared structural movement:** … formerly governing divisions lose authority and the parts stand as one whole …
+- **Differences / missing evidence:** Several examples imply the release of a governing division through physical or conceptual coalescence. Deployability introduces an Efficacy neighbour.
+- **Consolidated recognition:** Able to remain. A definite unity stands beyond its former fragmenting basis. Compare 37: a centred whole stands; 40: an articulated whole stands; 43: a whole stands beyond the divisions that formerly governed separation. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -6093,116 +6093,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** A cooled igneous intrusion retains its new rock identity despite residual thermal stresses
 - **TCP:** Settlement × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A newly formed rock with residual stresses at issue
+- **Y:** A rock identity standing despite residual stresses
+- **X → Y:** A newly formed rock with residual stresses at issue → A rock identity standing despite residual stresses
+- **Operative Centre:** The remaining stresses do not determine whether the achieved rock identity stands.
+- **Underlined sentence:** A cooled igneous intrusion <u>retains its new rock identity despite residual thermal stresses</u>
+- **Candidate invariant breath:** retains its new rock identity despite residual thermal stresses
+- **Review / uncertainty:** A live demand or adjudication is analogical; identity persistence alone could suggest Differentiation.
 
 #### 52.2 — Mathematics
 
 - **Original:** A terminating confluent rewriting system yields one normal form despite different reduction paths.
 - **TCP:** Settlement × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Reduction paths whose results might be considered separately
+- **Y:** One normal form independent of reduction path
+- **X → Y:** Reduction paths whose results might be considered separately → One normal form independent of reduction path
+- **Operative Centre:** The reduction demand stands discharged in one normal form independently of path variation.
+- **Underlined sentence:** A terminating confluent rewriting system <u>yields one normal form despite different reduction paths</u>.
+- **Candidate invariant breath:** yields one normal form despite different reduction paths
+- **Review / uncertainty:** Confluence and termination establish path independence; an outstanding remainder is not explicit, making 25 a neighbour.
 
 #### 52.3 — Music
 
 - **Original:** A piece closes despite a remaining non-tonic colour tone that no longer obliges a further phrase.
 - **TCP:** Settlement × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A musical closure apparently still subject to a remaining tone
+- **Y:** A closed piece despite the non-obliging remainder
+- **X → Y:** A musical closure apparently still subject to a remaining tone → A closed piece despite the non-obliging remainder
+- **Operative Centre:** The remaining tone loses its authority to require further musical continuation and closure stands.
+- **Underlined sentence:** A piece <u>closes despite a remaining non-tonic colour tone that no longer obliges a further phrase</u>.
+- **Candidate invariant breath:** closes despite a remaining non-tonic colour tone that no longer obliges a further phrase
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 52.4 — Visual art
 
 - **Original:** A work is declared complete despite minor variations no longer counted as defects.
 - **TCP:** Settlement × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A work whose minor variations could require further correction
+- **Y:** A completed work despite accepted variations
+- **X → Y:** A work whose minor variations could require further correction → A completed work despite accepted variations
+- **Operative Centre:** The variations cease to govern whether further work is required and completion stands.
+- **Underlined sentence:** A work <u>is declared complete despite minor variations no longer counted as defects</u>.
+- **Candidate invariant breath:** is declared complete despite minor variations no longer counted as defects
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 52.5 — Narrative
 
 - **Original:** An objection remains but no longer requires the court to reopen its judgment.
 - **TCP:** Settlement × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A judgment potentially subject to reopening by an objection
+- **Y:** A settled judgment despite the remaining objection
+- **X → Y:** A judgment potentially subject to reopening by an objection → A settled judgment despite the remaining objection
+- **Operative Centre:** The objection loses its authority to require renewed adjudication and the judgment stands.
+- **Underlined sentence:** An <u>objection remains but no longer requires</u> the court <u>to reopen its judgment</u>.
+- **Candidate invariant breath:** objection remains but no longer requires … to reopen its judgment
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 52.6 — Architecture
 
 - **Original:** Minor finish objections stop blocking handover after the stated acceptance condition is met.
 - **TCP:** Settlement × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Handover blocked by remaining finish objections
+- **Y:** Accepted handover despite remaining objections
+- **X → Y:** Handover blocked by remaining finish objections → Accepted handover despite remaining objections
+- **Operative Centre:** The residual objections cease to govern whether acceptance stands.
+- **Underlined sentence:** Minor finish <u>objections stop blocking handover after the stated acceptance condition is met</u>.
+- **Candidate invariant breath:** objections stop blocking handover after the stated acceptance condition is met
+- **Review / uncertainty:** Handover also introduces practical Efficacy; the selected achievement is accepted completion.
 
 #### 52.7 — Social
 
 - **Original:** Residual dissent no longer requires another vote under accepted rules.
 - **TCP:** Settlement × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A decision potentially kept open by residual dissent
+- **Y:** A settled decision despite residual dissent
+- **X → Y:** A decision potentially kept open by residual dissent → A settled decision despite residual dissent
+- **Operative Centre:** The dissent ceases to govern the demand for renewed voting and the decision stands.
+- **Underlined sentence:** <u>Residual dissent no longer requires another vote under accepted rules</u>.
+- **Candidate invariant breath:** Residual dissent no longer requires another vote under accepted rules
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 52.8 — Perception
 
 - **Original:** Residual visual uncertainty ceases requiring renewed search under a stopping rule.
 - **TCP:** Settlement × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A search kept open by residual uncertainty
+- **Y:** A settled perceptual determination despite remaining uncertainty
+- **X → Y:** A search kept open by residual uncertainty → A settled perceptual determination despite remaining uncertainty
+- **Operative Centre:** The residual uncertainty loses its authority to demand further search.
+- **Underlined sentence:** <u>Residual visual uncertainty ceases requiring renewed search under a stopping rule</u>.
+- **Candidate invariant breath:** Residual visual uncertainty ceases requiring renewed search under a stopping rule
+- **Review / uncertainty:** Cessation of search also speaks Efficacy; the settled perceptual determination is implicit.
 
 #### 52.9 — Computation
 
 - **Original:** Remaining warnings no longer block release once formally designated nonblocking.
 - **TCP:** Settlement × Release × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Release kept open by remaining warnings
+- **Y:** Release accepted despite nonblocking warnings
+- **X → Y:** Release kept open by remaining warnings → Release accepted despite nonblocking warnings
+- **Operative Centre:** The warnings lose their authority to keep the release decision open and closure stands.
+- **Underlined sentence:** <u>Remaining warnings no longer block release once formally designated nonblocking</u>.
+- **Candidate invariant breath:** Remaining warnings no longer block release once formally designated nonblocking
+- **Review / uncertainty:** Actual deployment is not asserted.
 
 #### Cell 52 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. retains its new rock identity despite residual thermal stresses | 2. yields one normal form despite different reduction paths | 3. closes despite a remaining non-tonic colour tone that no longer obliges a further phrase | 4. is declared complete despite minor variations no longer counted as defects | 5. objection remains but no longer requires … to reopen its judgment | 6. objections stop blocking handover after the stated acceptance condition is met | 7. Residual dissent no longer requires another vote under accepted rules | 8. Residual visual uncertainty ceases requiring renewed search under a stopping rule | 9. Remaining warnings no longer block release once formally designated nonblocking
+- **Shared structural movement:** … the remainder persists but no longer requires the matter to remain open …
+- **Differences / missing evidence:** Nature is analogical and the rewriting example foregrounds invariance rather than residual demands. Architecture and perception also speak practical continuation or cessation, inviting Efficacy readings.
+- **Consolidated recognition:** Still itself. Settlement stands beyond residual demands that have lost adjudicating authority. Compare 46: one answer stands; 49: the entire required range is answered; 52: closure stands despite what no longer requires an answer. Provisional examination; canonical assignments unchanged.
 
 ---
 
