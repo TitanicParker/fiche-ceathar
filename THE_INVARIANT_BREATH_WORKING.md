@@ -1,6 +1,6 @@
 # The Invariant Breath — Working Atlas
 
-Status: 108/486 examined; 12/54 comparative studies completed.
+Status: 162/486 examined; 18/54 comparative studies completed.
 
 Source: [Selected Atlas](THE_54_BEST_EXAMPLES_01-54.md), blob 745d576ac7543d9c9398a383e204947ee7709b96. Canonical reference: [The 54](THE_54_CONTROL.md).
 
@@ -133,116 +133,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** A melanistic moth against pale lichen-covered bark
 - **TCP:** Differentiation × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A moth without salient distinctness
+- **Y:** A moth conspicuous against pale bark
+- **X → Y:** A moth without salient distinctness → A moth conspicuous against pale bark
+- **Operative Centre:** The moth's distinctness is constituted by its contrast with the bark.
+- **Underlined sentence:** A <u>melanistic</u> moth <u>against pale</u> lichen-covered bark
+- **Candidate invariant breath:** melanistic … against pale
+- **Review / uncertainty:** Nominal fragment; salience and its emergence are inferred.
 
 #### 02.2 — Mathematics
 
 - **Original:** A point's signed distance becomes definite relative to a chosen oriented line.
 - **TCP:** Differentiation × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A point without specified signed distance
+- **Y:** A point distinguished by its signed distance relative to the line
+- **X → Y:** A point without specified signed distance → A point distinguished by its signed distance relative to the line
+- **Operative Centre:** The point acquires a definite distinguishing determination through its reference line.
+- **Underlined sentence:** A point's <u>signed distance becomes definite relative to a chosen oriented line</u>.
+- **Candidate invariant breath:** signed distance becomes definite relative to a chosen oriented line
+- **Review / uncertainty:** Relating 20 is a close neighbour; the reading foregrounds the distinguishing value.
 
 #### 02.3 — Music
 
 - **Original:** A quiet solo flute becomes strikingly exposed when a loud orchestra falls silent.
 - **TCP:** Differentiation × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A solo not distinctly exposed
+- **Y:** A solo salient against the changed orchestral background
+- **X → Y:** A solo not distinctly exposed → A solo salient against the changed orchestral background
+- **Operative Centre:** The solo becomes conspicuous through its contrast with the surrounding sound or silence.
+- **Underlined sentence:** A <u>quiet solo</u> flute <u>becomes strikingly exposed when a loud orchestra falls silent</u>.
+- **Candidate invariant breath:** quiet solo … becomes strikingly exposed when a loud orchestra falls silent
+- **Review / uncertainty:** The contrast changes over time; the result is the exposed solo, not the cessation itself.
 
 #### 02.4 — Visual art
 
 - **Original:** One small red square becomes conspicuous only amid grey squares.
 - **TCP:** Differentiation × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A square without established salience
+- **Y:** One square conspicuous through colour contrast
+- **X → Y:** A square without established salience → One square conspicuous through colour contrast
+- **Operative Centre:** The particular square's salience is constituted by its surrounding contrast.
+- **Underlined sentence:** <u>One small red</u> square <u>becomes conspicuous only amid grey</u> squares.
+- **Candidate invariant breath:** One small red … becomes conspicuous only amid grey
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 02.5 — Narrative
 
 - **Original:** One silence becomes meaningful as unusually prolonged beside the dialogue.
 - **TCP:** Differentiation × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A silence without distinctive significance
+- **Y:** A silence distinguished as unusually prolonged relative to dialogue
+- **X → Y:** A silence without distinctive significance → A silence distinguished as unusually prolonged relative to dialogue
+- **Operative Centre:** The silence acquires exceptional standing through comparison with the dialogue.
+- **Underlined sentence:** <u>One silence becomes meaningful as unusually prolonged beside the dialogue</u>.
+- **Candidate invariant breath:** One silence becomes meaningful as unusually prolonged beside the dialogue
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 02.6 — Architecture
 
 - **Original:** One narrow tower becomes prominent relative to its low surroundings.
 - **TCP:** Differentiation × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A tower without established prominence
+- **Y:** A tower prominent relative to its surroundings
+- **X → Y:** A tower without established prominence → A tower prominent relative to its surroundings
+- **Operative Centre:** The tower's prominence is constituted by the contrast with its surroundings.
+- **Underlined sentence:** <u>One narrow</u> tower <u>becomes prominent relative to its low surroundings</u>.
+- **Candidate invariant breath:** One narrow … becomes prominent relative to its low surroundings
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 02.7 — Social
 
 - **Original:** A particular gesture becomes unusually generous against the relationship's established pattern.
 - **TCP:** Differentiation × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A gesture without exceptional standing
+- **Y:** A gesture distinguished as unusually generous relative to the established pattern
+- **X → Y:** A gesture without exceptional standing → A gesture distinguished as unusually generous relative to the established pattern
+- **Operative Centre:** The gesture's exceptional character is constituted by the relational baseline.
+- **Underlined sentence:** A <u>particular</u> gesture <u>becomes unusually generous against the relationship's established pattern</u>.
+- **Candidate invariant breath:** particular … becomes unusually generous against the relationship's established pattern
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 02.8 — Perception
 
 - **Original:** One grey patch becomes conspicuous only against its surround.
 - **TCP:** Differentiation × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A patch without established salience
+- **Y:** A patch salient through its surround
+- **X → Y:** A patch without established salience → A patch salient through its surround
+- **Operative Centre:** The patch becomes distinctly conspicuous through its constitutive contrast.
+- **Underlined sentence:** <u>One grey</u> patch <u>becomes conspicuous only against its surround</u>.
+- **Candidate invariant breath:** One grey … becomes conspicuous only against its surround
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 02.9 — Computation
 
 - **Original:** A value counts as outlier relative to the current sample.
 - **TCP:** Differentiation × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A value without determined exceptional standing
+- **Y:** A value distinguished as an outlier relative to its sample
+- **X → Y:** A value without determined exceptional standing → A value distinguished as an outlier relative to its sample
+- **Operative Centre:** The value's exceptional standing is constituted by the reference sample.
+- **Underlined sentence:** A value <u>counts as outlier relative to the current sample</u>.
+- **Candidate invariant breath:** counts as outlier relative to the current sample
+- **Review / uncertainty:** The statistical criterion is implicit.
 
 #### Cell 02 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. melanistic … against pale | 2. signed distance becomes definite relative to a chosen oriented line | 3. quiet solo … becomes strikingly exposed when a loud orchestra falls silent | 4. One small red … becomes conspicuous only amid grey | 5. One silence becomes meaningful as unusually prolonged beside the dialogue | 6. One narrow … becomes prominent relative to its low surroundings | 7. particular … becomes unusually generous against the relationship's established pattern | 8. One grey … becomes conspicuous only against its surround | 9. counts as outlier relative to the current sample
+- **Shared structural movement:** … becomes distinctly exceptional against …
+- **Differences / missing evidence:** The Nature fragment does not explicitly speak completion. Mathematics borders on Relating; the solo example involves a changing background.
+- **Consolidated recognition:** This, not that. A particular's achieved distinctness remains constituted by contrast. Compare 01: identity stands; 02: distinctness is situated. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -1206,116 +1206,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** A virus binds the requisite cellular receptor for entry competence
 - **TCP:** Opening × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A virus without established entry competence at the cell
+- **Y:** Entry competence through requisite receptor binding
+- **X → Y:** A virus without established entry competence at the cell → Entry competence through requisite receptor binding
+- **Operative Centre:** Admission becomes available through the requisite focal connection.
+- **Underlined sentence:** A virus <u>binds the requisite cellular receptor for entry competence</u>
+- **Candidate invariant breath:** binds the requisite cellular receptor for entry competence
+- **Review / uncertainty:** Binding is presented as enabling competence, not proof of actual entry.
 
 #### 11.2 — Mathematics
 
 - **Original:** An inverse function exists locally because the derivative is nonzero under the theorem's hypotheses.
 - **TCP:** Opening × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Local invertibility not yet established
+- **Y:** Local invertibility warranted by the nonzero derivative under the hypotheses
+- **X → Y:** Local invertibility not yet established → Local invertibility warranted by the nonzero derivative under the hypotheses
+- **Operative Centre:** The local inverse becomes available under its constitutive enabling condition.
+- **Underlined sentence:** An inverse function <u>exists locally because the derivative is nonzero under the theorem's hypotheses</u>.
+- **Candidate invariant breath:** exists locally because the derivative is nonzero under the theorem's hypotheses
+- **Review / uncertainty:** The full hypotheses matter; this is mathematical availability rather than temporal change.
 
 #### 11.3 — Music
 
 - **Original:** A singer's entry becomes available through a stable pitch supplied by an accompanying drone.
 - **TCP:** Opening × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A singer without a secure point of entry
+- **Y:** An available entry grounded in a supplied pitch
+- **X → Y:** A singer without a secure point of entry → An available entry grounded in a supplied pitch
+- **Operative Centre:** The musical entrance becomes available through its anchoring pitch.
+- **Underlined sentence:** A singer's <u>entry becomes available through a stable pitch supplied by</u> an accompanying drone.
+- **Candidate invariant breath:** entry becomes available through a stable pitch supplied by
+- **Review / uncertainty:** The reading treats the pitch as indispensable to this entrance.
 
 #### 11.4 — Visual art
 
 - **Original:** A viewing slit admits the scene only from a specified sightline.
 - **TCP:** Opening × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A scene not otherwise accessible through the slit
+- **Y:** A scene available through the specified sightline
+- **X → Y:** A scene not otherwise accessible through the slit → A scene available through the specified sightline
+- **Operative Centre:** Visual access is constituted by the qualifying line of sight.
+- **Underlined sentence:** A viewing slit <u>admits the scene only from a specified sightline</u>.
+- **Candidate invariant breath:** admits the scene only from a specified sightline
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 11.5 — Narrative
 
 - **Original:** A hidden passage is accessible only through the knowledge in one inherited diary.
 - **TCP:** Opening × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A hidden passage without available access
+- **Y:** Access constituted by the diary's knowledge
+- **X → Y:** A hidden passage without available access → Access constituted by the diary's knowledge
+- **Operative Centre:** The passage becomes accessible through an indispensable source of knowledge.
+- **Underlined sentence:** A hidden passage <u>is accessible only through the knowledge in one inherited diary</u>.
+- **Candidate invariant breath:** is accessible only through the knowledge in one inherited diary
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 11.6 — Architecture
 
 - **Original:** A ramp gives admission through the entrance under its necessary slope condition.
 - **TCP:** Opening × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An entrance without the required avenue of admission
+- **Y:** Admission available under the requisite slope condition
+- **X → Y:** An entrance without the required avenue of admission → Admission available under the requisite slope condition
+- **Operative Centre:** The avenue of admission is constituted by its qualifying slope.
+- **Underlined sentence:** A ramp <u>gives admission through the entrance under its necessary slope condition</u>.
+- **Candidate invariant breath:** gives admission through the entrance under its necessary slope condition
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 11.7 — Social
 
 - **Original:** An invitation enables entry through the inviter's standing.
 - **TCP:** Opening × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Entry not available to the invitee
+- **Y:** Entry available through the inviter's standing
+- **X → Y:** Entry not available to the invitee → Entry available through the inviter's standing
+- **Operative Centre:** Admission becomes available through the authority of the enabling relationship.
+- **Underlined sentence:** An invitation <u>enables entry through the inviter's standing</u>.
+- **Candidate invariant breath:** enables entry through the inviter's standing
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 11.8 — Perception
 
 - **Original:** A cue opens access to a target through a necessary attentional set.
 - **TCP:** Opening × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A target not available to attention
+- **Y:** A target accessible through the required attentional set
+- **X → Y:** A target not available to attention → A target accessible through the required attentional set
+- **Operative Centre:** Access becomes available through its indispensable attentional condition.
+- **Underlined sentence:** A cue <u>opens access to a target through a necessary attentional set</u>.
+- **Candidate invariant breath:** opens access to a target through a necessary attentional set
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 11.9 — Computation
 
 - **Original:** An authentication token enables access through a required credential link.
 - **TCP:** Opening × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Access not established
+- **Y:** Access constituted through the required credential link
+- **X → Y:** Access not established → Access constituted through the required credential link
+- **Operative Centre:** Admission becomes available through its indispensable credential connection.
+- **Underlined sentence:** An authentication token <u>enables access through a required credential link</u>.
+- **Candidate invariant breath:** enables access through a required credential link
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### Cell 11 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. binds the requisite cellular receptor for entry competence | 2. exists locally because the derivative is nonzero under the theorem's hypotheses | 3. entry becomes available through a stable pitch supplied by | 4. admits the scene only from a specified sightline | 5. is accessible only through the knowledge in one inherited diary | 6. gives admission through the entrance under its necessary slope condition | 7. enables entry through the inviter's standing | 8. opens access to a target through a necessary attentional set | 9. enables access through a required credential link
+- **Shared structural movement:** … opens access only through its enabling connection …
+- **Differences / missing evidence:** Through and only through recur, but the enabling condition must constitute access rather than merely cause it. Some examples leave necessity implicit.
+- **Consolidated recognition:** From here, either way. A definite opening remains constituted by its enabling source. Compare 10: an entrance stands; 11: entrance is available through its qualifying bearing. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -2279,116 +2279,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** Opposing threads hold a central junction of an orb-weaver's web in mechanical balance
 - **TCP:** Relating × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A junction without established balance
+- **Y:** A junction held in balance by opposing threads
+- **X → Y:** A junction without established balance → A junction held in balance by opposing threads
+- **Operative Centre:** The junction's achieved balance is constituted by opposed tensions at its focal point.
+- **Underlined sentence:** <u>Opposing threads hold a central junction</u> of an orb-weaver's web <u>in mechanical balance</u>
+- **Candidate invariant breath:** Opposing threads hold a central junction … in mechanical balance
+- **Review / uncertainty:** The opening condition is implicit.
 
 #### 20.2 — Mathematics
 
 - **Original:** A coordinate is defined by a signed displacement from a fixed origin.
 - **TCP:** Relating × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A position without specified coordinate
+- **Y:** A coordinate determined relative to a fixed origin
+- **X → Y:** A position without specified coordinate → A coordinate determined relative to a fixed origin
+- **Operative Centre:** The position acquires its determination through its bearing on the origin.
+- **Underlined sentence:** A coordinate <u>is defined by a signed displacement from a fixed origin</u>.
+- **Candidate invariant breath:** is defined by a signed displacement from a fixed origin
+- **Review / uncertainty:** The traversal is logical, not necessarily temporal.
 
 #### 20.3 — Music
 
 - **Original:** One instrumental line maintains a counterweight to a steady pedal tone.
 - **TCP:** Relating × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A line without established counterbalancing role
+- **Y:** A line held in counterbalance to the pedal tone
+- **X → Y:** A line without established counterbalancing role → A line held in counterbalance to the pedal tone
+- **Operative Centre:** The line's musical weight is constituted through its bearing on the steady tone.
+- **Underlined sentence:** One instrumental line <u>maintains a counterweight to a steady pedal tone</u>.
+- **Candidate invariant breath:** maintains a counterweight to a steady pedal tone
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 20.4 — Visual art
 
 - **Original:** A tilted figure appears balanced about a specific visual axis.
 - **TCP:** Relating × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A figure without established visual balance
+- **Y:** A figure balanced relative to an axis
+- **X → Y:** A figure without established visual balance → A figure balanced relative to an axis
+- **Operative Centre:** The visual balance is constituted by its bearing about a privileged axis.
+- **Underlined sentence:** A tilted figure <u>appears balanced about a specific visual axis</u>.
+- **Candidate invariant breath:** appears balanced about a specific visual axis
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 20.5 — Narrative
 
 - **Original:** A promise acquires meaning through a specified earlier bargain.
 - **TCP:** Relating × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A promise of undetermined significance
+- **Y:** A promise whose significance is constituted by an earlier bargain
+- **X → Y:** A promise of undetermined significance → A promise whose significance is constituted by an earlier bargain
+- **Operative Centre:** The promise acquires its significance through its bearing on the specified bargain.
+- **Underlined sentence:** A promise <u>acquires meaning through a specified earlier bargain</u>.
+- **Candidate invariant breath:** acquires meaning through a specified earlier bargain
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 20.6 — Architecture
 
 - **Original:** A cantilever's position is determined relative to its fixed support.
 - **TCP:** Relating × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A position without established reference
+- **Y:** A position determined through the fixed support
+- **X → Y:** A position without established reference → A position determined through the fixed support
+- **Operative Centre:** The cantilever's positional determination resides in its bearing on the support.
+- **Underlined sentence:** A cantilever's position <u>is determined relative to its fixed support</u>.
+- **Candidate invariant breath:** is determined relative to its fixed support
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 20.7 — Social
 
 - **Original:** A person's role is constituted by a reciprocal commitment with a specified other.
 - **TCP:** Relating × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A role without established relational determination
+- **Y:** A role constituted by a particular reciprocal commitment
+- **X → Y:** A role without established relational determination → A role constituted by a particular reciprocal commitment
+- **Operative Centre:** The person's role is determined through its bearing upon the specified other.
+- **Underlined sentence:** A person's role <u>is constituted by a reciprocal commitment with a specified other</u>.
+- **Candidate invariant breath:** is constituted by a reciprocal commitment with a specified other
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 20.8 — Perception
 
 - **Original:** Perceived orientation depends on a privileged vertical reference.
 - **TCP:** Relating × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Orientation without an established reference
+- **Y:** Orientation constituted relative to the vertical reference
+- **X → Y:** Orientation without an established reference → Orientation constituted relative to the vertical reference
+- **Operative Centre:** The perceived orientation is determined through its privileged reference.
+- **Underlined sentence:** Perceived orientation <u>depends on a privileged vertical reference</u>.
+- **Candidate invariant breath:** depends on a privileged vertical reference
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 20.9 — Computation
 
 - **Original:** A value is determined through an explicitly specified coordinate origin.
 - **TCP:** Relating × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A value without reference determination
+- **Y:** A value determined through the specified origin
+- **X → Y:** A value without reference determination → A value determined through the specified origin
+- **Operative Centre:** The value acquires its determination through its bearing on the origin.
+- **Underlined sentence:** A value <u>is determined through an explicitly specified coordinate origin</u>.
+- **Candidate invariant breath:** is determined through an explicitly specified coordinate origin
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### Cell 20 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. Opposing threads hold a central junction … in mechanical balance | 2. is defined by a signed displacement from a fixed origin | 3. maintains a counterweight to a steady pedal tone | 4. appears balanced about a specific visual axis | 5. acquires meaning through a specified earlier bargain | 6. is determined relative to its fixed support | 7. is constituted by a reciprocal commitment with a specified other | 8. depends on a privileged vertical reference | 9. is determined through an explicitly specified coordinate origin
+- **Shared structural movement:** … is determined in its bearing upon a privileged reference …
+- **Differences / missing evidence:** Some examples speak a reference rather than literal mechanical balance. The invariant is constitutive determination, not the physical metaphor.
+- **Consolidated recognition:** Held in counterbalance. The achieved determination is inseparable from its focal reference. Compare 19: a connection stands established; 20: what something is in the situation is constituted by that connection. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -3352,116 +3352,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** DNA polymerase proofreading replaces a mismatched terminal nucleotide
 - **TCP:** Repair × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A terminal nucleotide mismatched to the template
+- **Y:** A terminal nucleotide corrected relative to the template
+- **X → Y:** A terminal nucleotide mismatched to the template → A terminal nucleotide corrected relative to the template
+- **Operative Centre:** A local mismatch is repaired through the pairing requirement that constitutes correctness.
+- **Underlined sentence:** DNA polymerase proofreading <u>replaces a mismatched terminal nucleotide</u>
+- **Candidate invariant breath:** replaces a mismatched terminal nucleotide
+- **Review / uncertainty:** The replacement's correct pairing is implicit; the template is not named.
 
 #### 29.2 — Mathematics
 
 - **Original:** A numerical approximation is refined until its error meets a stated tolerance relative to the true quantity.
 - **TCP:** Repair × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An approximation outside the required tolerance
+- **Y:** An approximation within tolerance relative to the true quantity
+- **X → Y:** An approximation outside the required tolerance → An approximation within tolerance relative to the true quantity
+- **Operative Centre:** The approximation is corrected as an achieved fit to its specified tolerance.
+- **Underlined sentence:** A numerical approximation <u>is refined until its error meets a stated tolerance relative to the true quantity</u>.
+- **Candidate invariant breath:** is refined until its error meets a stated tolerance relative to the true quantity
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 29.3 — Music
 
 - **Original:** A violinist adjusts a sustained pitch until it matches an accompanying tuning reference.
 - **TCP:** Repair × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A pitch out of tune relative to its reference
+- **Y:** A pitch matching the tuning reference
+- **X → Y:** A pitch out of tune relative to its reference → A pitch matching the tuning reference
+- **Operative Centre:** The local pitch misfit is resolved as a match to its constitutive reference.
+- **Underlined sentence:** A violinist <u>adjusts a sustained pitch until it matches an accompanying tuning reference</u>.
+- **Candidate invariant breath:** adjusts a sustained pitch until it matches an accompanying tuning reference
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 29.4 — Visual art
 
 - **Original:** An edge is repainted until it fits the adjoining form.
 - **TCP:** Repair × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An edge misaligned with the adjoining form
+- **Y:** An edge fitting the adjoining form
+- **X → Y:** An edge misaligned with the adjoining form → An edge fitting the adjoining form
+- **Operative Centre:** The edge is repaired as an achieved fit with its counterpart.
+- **Underlined sentence:** An edge <u>is repainted until it fits the adjoining form</u>.
+- **Candidate invariant breath:** is repainted until it fits the adjoining form
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 29.5 — Narrative
 
 - **Original:** A suspect's account is adjusted to match the established train schedule.
 - **TCP:** Repair × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An account inconsistent with the schedule
+- **Y:** An account matching the schedule
+- **X → Y:** An account inconsistent with the schedule → An account matching the schedule
+- **Operative Centre:** The account's local discrepancy is corrected relative to the established reference.
+- **Underlined sentence:** A suspect's account <u>is adjusted to match the established train schedule</u>.
+- **Candidate invariant breath:** is adjusted to match the established train schedule
+- **Review / uncertainty:** Matching the schedule does not independently establish truthfulness.
 
 #### 29.6 — Architecture
 
 - **Original:** A seal is corrected to match its mating window frame.
 - **TCP:** Repair × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A seal misfitting the frame
+- **Y:** A seal matching the frame
+- **X → Y:** A seal misfitting the frame → A seal matching the frame
+- **Operative Centre:** The seal's repair is constituted by its achieved fit with the mating frame.
+- **Underlined sentence:** A seal <u>is corrected to match its mating window frame</u>.
+- **Candidate invariant breath:** is corrected to match its mating window frame
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 29.7 — Social
 
 - **Original:** A boundary is revised to fit the other person's actual consent.
 - **TCP:** Repair × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A boundary misaligned with actual consent
+- **Y:** A boundary fitted to actual consent
+- **X → Y:** A boundary misaligned with actual consent → A boundary fitted to actual consent
+- **Operative Centre:** The boundary becomes adequate through its fit to the other person's consent.
+- **Underlined sentence:** A boundary <u>is revised to fit the other person's actual consent</u>.
+- **Candidate invariant breath:** is revised to fit the other person's actual consent
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 29.8 — Perception
 
 - **Original:** Perceived size is recalibrated against a known-size reference.
 - **TCP:** Repair × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A miscalibrated size perception
+- **Y:** A size perception calibrated relative to a reference
+- **X → Y:** A miscalibrated size perception → A size perception calibrated relative to a reference
+- **Operative Centre:** The perceptual misfit is corrected through its reference measure.
+- **Underlined sentence:** Perceived size <u>is recalibrated against a known-size reference</u>.
+- **Candidate invariant breath:** is recalibrated against a known-size reference
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 29.9 — Computation
 
 - **Original:** An interface adapter is repaired to match a required type contract.
 - **TCP:** Repair × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An adapter failing the type contract
+- **Y:** An adapter matching the contract
+- **X → Y:** An adapter failing the type contract → An adapter matching the contract
+- **Operative Centre:** The adapter's repair is achieved as conformance to its required counterpart.
+- **Underlined sentence:** An interface adapter <u>is repaired to match a required type contract</u>.
+- **Candidate invariant breath:** is repaired to match a required type contract
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### Cell 29 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. replaces a mismatched terminal nucleotide | 2. is refined until its error meets a stated tolerance relative to the true quantity | 3. adjusts a sustained pitch until it matches an accompanying tuning reference | 4. is repainted until it fits the adjoining form | 5. is adjusted to match the established train schedule | 6. is corrected to match its mating window frame | 7. is revised to fit the other person's actual consent | 8. is recalibrated against a known-size reference | 9. is repaired to match a required type contract
+- **Shared structural movement:** … is corrected until it fits its required counterpart …
+- **Differences / missing evidence:** The DNA example leaves its reference implicit. Matching a criterion need not establish adequacy beyond that criterion.
+- **Consolidated recognition:** Rightly balanced. A local misfit becomes an achieved match whose adequacy is constituted by its reference. Compare 28: the corrected determination stands; 29: the correction holds as fit to something. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -4425,116 +4425,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** A sea anemone remains a coherent attached body under surf by its pedal disc
 - **TCP:** Integration × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A body's coherence and attachment at issue under surf
+- **Y:** A coherent attached body held through its pedal disc
+- **X → Y:** A body's coherence and attachment at issue under surf → A coherent attached body held through its pedal disc
+- **Operative Centre:** The body holds as a unity through its focal anchorage.
+- **Underlined sentence:** A sea anemone <u>remains a coherent attached body under surf by its pedal disc</u>
+- **Candidate invariant breath:** remains a coherent attached body under surf by its pedal disc
+- **Review / uncertainty:** The sentence speaks maintenance, not an explicit integration of previously separate parts; the pedal disc directly explains attachment more clearly than bodily coherence.
 
 #### 38.2 — Mathematics
 
 - **Original:** A star-shaped assembly becomes a single geometric object through a common defining centre and support condition.
 - **TCP:** Integration × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An assembly without established unity
+- **Y:** One geometric object constituted through its common centre and support condition
+- **X → Y:** An assembly without established unity → One geometric object constituted through its common centre and support condition
+- **Operative Centre:** The elements acquire unity through the defining common bearing.
+- **Underlined sentence:** A star-shaped assembly <u>becomes a single geometric object through a common defining centre and support condition</u>.
+- **Candidate invariant breath:** becomes a single geometric object through a common defining centre and support condition
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 38.3 — Music
 
 - **Original:** Heterogeneous improvisations become one piece through a continuing drone anchoring them.
 - **TCP:** Integration × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Heterogeneous improvisations
+- **Y:** One piece held together through the drone
+- **X → Y:** Heterogeneous improvisations → One piece held together through the drone
+- **Operative Centre:** Separate musical contributions become a held whole through their common anchor.
+- **Underlined sentence:** <u>Heterogeneous</u> improvisations <u>become one piece through a continuing drone anchoring them</u>.
+- **Candidate invariant breath:** Heterogeneous … become one piece through a continuing drone anchoring them
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 38.4 — Visual art
 
 - **Original:** Loose elements become one suspended work through a central cable.
 - **TCP:** Integration × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Loose elements
+- **Y:** One suspended whole held by a cable
+- **X → Y:** Loose elements → One suspended whole held by a cable
+- **Operative Centre:** Separate elements acquire unity through their indispensable common support.
+- **Underlined sentence:** <u>Loose elements become one suspended work through a central cable</u>.
+- **Candidate invariant breath:** Loose elements become one suspended work through a central cable
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 38.5 — Narrative
 
 - **Original:** Separate testimony becomes one case through a decisive organising question.
 - **TCP:** Integration × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Separate testimony
+- **Y:** One case constituted through an organising question
+- **X → Y:** Separate testimony → One case constituted through an organising question
+- **Operative Centre:** Distinct testimony becomes a coherent whole through its common organising frame.
+- **Underlined sentence:** <u>Separate</u> testimony <u>becomes one case through a decisive organising question</u>.
+- **Candidate invariant breath:** Separate … becomes one case through a decisive organising question
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 38.6 — Architecture
 
 - **Original:** Separate walkways become one frame-held concourse via a common truss.
 - **TCP:** Integration × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Separate walkways
+- **Y:** One concourse held through a common truss
+- **X → Y:** Separate walkways → One concourse held through a common truss
+- **Operative Centre:** The walkways acquire unity through their indispensable common structural support.
+- **Underlined sentence:** <u>Separate</u> walkways <u>become one frame-held concourse via a common truss</u>.
+- **Candidate invariant breath:** Separate … become one frame-held concourse via a common truss
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 38.7 — Social
 
 - **Original:** A mutual-aid circle acquires unity through a dependable common support.
 - **TCP:** Integration × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A circle without achieved coherence
+- **Y:** A circle held as one through common support
+- **X → Y:** A circle without achieved coherence → A circle held as one through common support
+- **Operative Centre:** The group's unity is constituted through its dependable common bearing.
+- **Underlined sentence:** A mutual-aid circle <u>acquires unity through a dependable common support</u>.
+- **Candidate invariant breath:** acquires unity through a dependable common support
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 38.8 — Perception
 
 - **Original:** Disparate sensations cohere through a stable body reference.
 - **TCP:** Integration × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Disparate sensations
+- **Y:** Sensations cohering through the body reference
+- **X → Y:** Disparate sensations → Sensations cohering through the body reference
+- **Operative Centre:** Distinct sensations acquire unity through their common bodily anchor.
+- **Underlined sentence:** <u>Disparate</u> sensations <u>cohere through a stable body reference</u>.
+- **Candidate invariant breath:** Disparate … cohere through a stable body reference
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 38.9 — Computation
 
 - **Original:** Modules cohere as one program through a required interface specification.
 - **TCP:** Integration × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Separate modules without established program unity
+- **Y:** One program constituted through the required interface specification
+- **X → Y:** Separate modules without established program unity → One program constituted through the required interface specification
+- **Operative Centre:** Separate modules acquire coherence through their indispensable common specification.
+- **Underlined sentence:** Modules <u>cohere as one program through a required interface specification</u>.
+- **Candidate invariant breath:** cohere as one program through a required interface specification
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### Cell 38 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. remains a coherent attached body under surf by its pedal disc | 2. becomes a single geometric object through a common defining centre and support condition | 3. Heterogeneous … become one piece through a continuing drone anchoring them | 4. Loose elements become one suspended work through a central cable | 5. Separate … becomes one case through a decisive organising question | 6. Separate … become one frame-held concourse via a common truss | 7. acquires unity through a dependable common support | 8. Disparate … cohere through a stable body reference | 9. cohere as one program through a required interface specification
+- **Shared structural movement:** … separate parts become and hold as one through a common support …
+- **Differences / missing evidence:** Nature is a weaker illustration of initial integration; the remaining examples more directly speak parts becoming a whole. A shared cause alone is not necessarily a constitutive support.
+- **Consolidated recognition:** Held as one. Unity is constituted by a focal frame or anchor. Compare 37: a centred whole stands; 38: the whole holds through its indispensable common bearing. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -5498,116 +5498,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** A lock-and-key-like enzyme complex relaxes into a stable substrate-bound conformation
 - **TCP:** Settlement × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A complex not yet in its settled bound conformation
+- **Y:** A stable conformation constituted by substrate binding
+- **X → Y:** A complex not yet in its settled bound conformation → A stable conformation constituted by substrate binding
+- **Operative Centre:** The conformational movement settles in a state held through substrate binding.
+- **Underlined sentence:** A lock-and-key-like enzyme complex <u>relaxes into a stable substrate-bound conformation</u>
+- **Candidate invariant breath:** relaxes into a stable substrate-bound conformation
+- **Review / uncertainty:** A live demand is analogical; binding and stability alone do not prove Settlement.
 
 #### 47.2 — Mathematics
 
 - **Original:** A solution satisfies the exact boundary condition that constitutes admissibility.
 - **TCP:** Settlement × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A solution whose admissibility is unresolved
+- **Y:** A solution admissible under the exact boundary condition
+- **X → Y:** A solution whose admissibility is unresolved → A solution admissible under the exact boundary condition
+- **Operative Centre:** The demand for admissibility is settled through satisfaction of its constitutive condition.
+- **Underlined sentence:** A solution <u>satisfies the exact boundary condition that constitutes admissibility</u>.
+- **Candidate invariant breath:** satisfies the exact boundary condition that constitutes admissibility
+- **Review / uncertainty:** The opening demand is implicit; Repair is a possible neighbouring reading if correction is foregrounded.
 
 #### 47.3 — Music
 
 - **Original:** A held dissonance resolves into a stable interval under the voice-leading conditions of the phrase.
 - **TCP:** Settlement × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A dissonance awaiting resolution
+- **Y:** A stable interval constituted as resolution under voice-leading conditions
+- **X → Y:** A dissonance awaiting resolution → A stable interval constituted as resolution under voice-leading conditions
+- **Operative Centre:** The musical demand is settled through the conditions that make the resolution sufficient.
+- **Underlined sentence:** A <u>held dissonance resolves into a stable interval under the voice-leading conditions</u> of the phrase.
+- **Candidate invariant breath:** held dissonance resolves into a stable interval under the voice-leading conditions
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 47.4 — Visual art
 
 - **Original:** A restoration decision closes under an agreed reference photograph.
 - **TCP:** Settlement × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A restoration decision awaiting closure
+- **Y:** A decision settled under the agreed reference
+- **X → Y:** A restoration decision awaiting closure → A decision settled under the agreed reference
+- **Operative Centre:** The outstanding decision is closed through its accepted reference condition.
+- **Underlined sentence:** A restoration decision <u>closes under an agreed reference photograph</u>.
+- **Candidate invariant breath:** closes under an agreed reference photograph
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 47.5 — Narrative
 
 - **Original:** The dispute ends under the terms of a clearly specified oath.
 - **TCP:** Settlement × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A live dispute
+- **Y:** A dispute settled under the oath's terms
+- **X → Y:** A live dispute → A dispute settled under the oath's terms
+- **Operative Centre:** The dispute's demand is discharged through the terms constituting its settlement.
+- **Underlined sentence:** The <u>dispute ends under the terms of a clearly specified oath</u>.
+- **Candidate invariant breath:** dispute ends under the terms of a clearly specified oath
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 47.6 — Architecture
 
 - **Original:** A facade design qualifies as approved under an exact conservation constraint.
 - **TCP:** Settlement × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A design whose approval is unresolved
+- **Y:** A design approved under the exact constraint
+- **X → Y:** A design whose approval is unresolved → A design approved under the exact constraint
+- **Operative Centre:** The approval demand is settled through satisfaction of the governing condition.
+- **Underlined sentence:** A facade design <u>qualifies as approved under an exact conservation constraint</u>.
+- **Candidate invariant breath:** qualifies as approved under an exact conservation constraint
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 47.7 — Social
 
 - **Original:** A dispute is settled under explicit mutually accepted terms.
 - **TCP:** Settlement × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An outstanding dispute
+- **Y:** A dispute settled under accepted terms
+- **X → Y:** An outstanding dispute → A dispute settled under accepted terms
+- **Operative Centre:** The dispute is discharged in a settlement constituted by its mutually accepted terms.
+- **Underlined sentence:** A <u>dispute is settled under explicit mutually accepted terms</u>.
+- **Candidate invariant breath:** dispute is settled under explicit mutually accepted terms
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 47.8 — Perception
 
 - **Original:** A recognition decision meets an explicitly set confidence criterion.
 - **TCP:** Settlement × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A recognition decision not yet sufficiently warranted
+- **Y:** A recognition decision sufficient under the confidence criterion
+- **X → Y:** A recognition decision not yet sufficiently warranted → A recognition decision sufficient under the confidence criterion
+- **Operative Centre:** The demand for recognition is settled through the stipulated sufficiency condition.
+- **Underlined sentence:** A recognition decision <u>meets an explicitly set confidence criterion</u>.
+- **Candidate invariant breath:** meets an explicitly set confidence criterion
+- **Review / uncertainty:** The sentence asserts meeting a criterion; the live demand is inferred.
 
 #### 47.9 — Computation
 
 - **Original:** An API transaction commits under a specified validity predicate.
 - **TCP:** Settlement × Focal × Bearing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A transaction awaiting valid commitment
+- **Y:** A committed transaction under the validity predicate
+- **X → Y:** A transaction awaiting valid commitment → A committed transaction under the validity predicate
+- **Operative Centre:** The demand for transaction closure is discharged under its constitutive validity condition.
+- **Underlined sentence:** An API transaction <u>commits under a specified validity predicate</u>.
+- **Candidate invariant breath:** commits under a specified validity predicate
+- **Review / uncertainty:** Actual commitment also admits an Efficacy reading; the focus is validity-conditioned closure.
 
 #### Cell 47 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. relaxes into a stable substrate-bound conformation | 2. satisfies the exact boundary condition that constitutes admissibility | 3. held dissonance resolves into a stable interval under the voice-leading conditions | 4. closes under an agreed reference photograph | 5. dispute ends under the terms of a clearly specified oath | 6. qualifies as approved under an exact conservation constraint | 7. dispute is settled under explicit mutually accepted terms | 8. meets an explicitly set confidence criterion | 9. commits under a specified validity predicate
+- **Shared structural movement:** … becomes settled under the condition that makes it sufficient …
+- **Differences / missing evidence:** Natural settlement is analogical; mathematics and perception imply the demand for closure. The API example also invites an Efficacy reading.
+- **Consolidated recognition:** Together now. The matter is discharged in a settlement whose status is constituted by its governing terms. Compare 46: the answer stands; 47: the answer holds as settlement under those terms. Provisional examination; canonical assignments unchanged.
 
 ---
 
