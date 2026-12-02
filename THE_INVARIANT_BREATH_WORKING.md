@@ -1,6 +1,6 @@
 # The Invariant Breath — Working Atlas
 
-Status: 0/486 examined; 0/54 comparative studies completed.
+Status: 9/486 examined; 1/54 comparative studies completed.
 
 Source: [Selected Atlas](THE_54_BEST_EXAMPLES_01-54.md), blob 745d576ac7543d9c9398a383e204947ee7709b96. Canonical reference: [The 54](THE_54_CONTROL.md).
 
@@ -14,116 +14,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** A newly formed frost crystal exhibits a sixfold centre
 - **TCP:** Differentiation × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A newly formed crystal whose central form is not yet distinguished.
+- **Y:** A distinctly recognisable sixfold centre.
+- **X → Y:** Unspecified form → Determinate form.
+- **Operative Centre:** The central form of the crystal becomes distinctly available as a particular configuration.
+- **Underlined sentence:** A newly formed frost crystal <u>exhibits a sixfold centre</u>
+- **Candidate invariant breath:** exhibits a sixfold centre
+- **Review / uncertainty:** The sentence presents the achieved determination rather than explicitly narrating its emergence into recognition. X is implicit.
 
 #### 01.2 — Mathematics
 
 - **Original:** A unique root is located and distinguished from other candidate roots.
 - **TCP:** Differentiation × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A root not yet individually determined among candidates.
+- **Y:** One definitely identified root.
+- **X → Y:** Unresolved particular → Uniquely determined particular.
+- **Operative Centre:** One root becomes distinctly established in its own identity.
+- **Underlined sentence:** A <u>unique root is located and distinguished</u> from other candidate roots.
+- **Candidate invariant breath:** unique root is located and distinguished
+- **Review / uncertainty:** The other candidates provide the setting for identification. The achievement stands in the identified root.
 
 #### 01.3 — Music
 
 - **Original:** A soft unpitched tap becomes recognisable as the start of one repeated motif.
 - **TCP:** Differentiation × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An audible but structurally unidentified tap.
+- **Y:** A recognised beginning of a motif.
+- **X → Y:** Unidentified occurrence → Identified occurrence.
+- **Operative Centre:** A previously unidentified sound becomes recognisable in its definite identity as a beginning.
+- **Underlined sentence:** A soft unpitched tap <u>becomes recognisable as the start</u> of one repeated motif.
+- **Candidate invariant breath:** becomes recognisable as the start
+- **Review / uncertainty:** The motif supplies the identity of the beginning; the reading foregrounds recognition, not the motif relation itself.
 
 #### 01.4 — Visual art
 
 - **Original:** A speck in a painted fog resolves as a distant boat.
 - **TCP:** Differentiation × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An indistinct particular.
+- **Y:** A distinctly identified particular.
+- **X → Y:** Indeterminacy → Determinate identity.
+- **Operative Centre:** The previously indistinct particular becomes recognisable as what it is.
+- **Underlined sentence:** A speck in a painted fog <u>resolves as</u> a distant boat.
+- **Candidate invariant breath:** resolves as
+- **Review / uncertainty:** Direct identification; the omitted complement supplies the particular identity.
 
 #### 01.5 — Narrative
 
 - **Original:** A shadow is revealed to be the missing character.
 - **TCP:** Differentiation × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A visible presence of unresolved identity.
+- **Y:** A definitely identified character.
+- **X → Y:** Unresolved identity → Revealed identity.
+- **Operative Centre:** A previously unidentified presence becomes distinctly available in its actual identity.
+- **Underlined sentence:** A shadow <u>is revealed to be</u> the missing character.
+- **Candidate invariant breath:** is revealed to be
+- **Review / uncertainty:** The revelation concerns the identity of the presence.
 
 #### 01.6 — Architecture
 
 - **Original:** A formerly anonymous threshold is established as the actual entrance.
 - **TCP:** Differentiation × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A threshold without determinate identification.
+- **Y:** A threshold established as the actual entrance.
+- **X → Y:** Anonymous particular → Definitely identified particular.
+- **Operative Centre:** A particular threshold acquires its definite identity as the entrance.
+- **Underlined sentence:** A <u>formerly anonymous</u> threshold <u>is established as the actual entrance</u>.
+- **Candidate invariant breath:** formerly anonymous … is established as the actual entrance
+- **Review / uncertainty:** Although the subject concerns access, the achievement spoken here is identification, not the creation of access.
 
 #### 01.7 — Social
 
 - **Original:** A previously unknown person is introduced by name and identity.
 - **TCP:** Differentiation × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A person whose identity is unavailable to those present.
+- **Y:** A person whose identity is distinctly established.
+- **X → Y:** Unknown particular → Identified particular.
+- **Operative Centre:** A previously unknown individual becomes distinctly available in their identity.
+- **Underlined sentence:** A <u>previously unknown</u> person <u>is introduced by name and identity</u>.
+- **Candidate invariant breath:** previously unknown … is introduced by name and identity
+- **Review / uncertainty:** The introduction is read as accomplishing identification.
 
 #### 01.8 — Perception
 
 - **Original:** A faint point resolves as a particular star.
 - **TCP:** Differentiation × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An indistinct perceptual particular.
+- **Y:** A definitely recognised star.
+- **X → Y:** Indistinct presence → Determinate identity.
+- **Operative Centre:** An indistinct perceptual presence becomes distinctly available as an identified particular.
+- **Underlined sentence:** A faint point <u>resolves as a particular</u> star.
+- **Candidate invariant breath:** resolves as a particular
+- **Review / uncertainty:** The particularity of the identified star is explicit.
 
 #### 01.9 — Computation
 
 - **Original:** A parser identifies one definite token kind.
 - **TCP:** Differentiation × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An input whose token kind is undetermined.
+- **Y:** An input of definitely identified token kind.
+- **X → Y:** Undetermined identity → Established identity.
+- **Operative Centre:** An unresolved input becomes distinctly available through its definite identification.
+- **Underlined sentence:** A parser <u>identifies one definite</u> token kind.
+- **Candidate invariant breath:** identifies one definite
+- **Review / uncertainty:** The reading foregrounds the determination, not subsequent parser action.
 
 #### Cell 01 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. exhibits a sixfold centre | 2. unique root is located and distinguished | 3. becomes recognisable as the start | 4. resolves as | 5. is revealed to be | 6. formerly anonymous … is established as the actual entrance | 7. previously unknown … is introduced by name and identity | 8. resolves as a particular | 9. identifies one definite
+- **Shared structural movement:** … becomes distinctly available as …
+- **Differences / missing evidence:** Different verbal expressions speak the identification. Some explicitly speak the traversal; others speak Y and allow X to be recognised implicitly through fluency. Nature is least explicit. Underlined fragments with omitted complements need the sentence to supply the identity.
+- **Consolidated recognition:** This. Something becomes available in its own definite identity. The completion resides in the identified particular. The invariant breath is the intelligible movement, not a fixed sequence of words. Provisional examination; canonical assignments unchanged.
 
 ---
 
