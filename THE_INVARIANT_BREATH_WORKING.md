@@ -1,0 +1,6446 @@
+# The Invariant Breath — Working Atlas
+
+Status: 0/486 examined; 0/54 comparative studies completed.
+
+Source: [Selected Atlas](THE_54_BEST_EXAMPLES_01-54.md), blob 745d576ac7543d9c9398a383e204947ee7709b96. Canonical reference: [The 54](THE_54_CONTROL.md).
+
+Purpose: Hear how each original expression speaks its Operative Centre. Preserve source wording and assigned TCP; derive X and Y in ordinary language, speak the unified Centre, then underline only the words that carry it using HTML `<u>…</u>` in the annotated copy. Read those exact spans in order as the candidate invariant breath, using ellipses for omitted material. Do not insert or rewrite words. Preserve ambiguity, implicit X, and missing structural evidence; do not force agreement. Compare the nine breaths only after completing the nine entries. The source assignments are working references, not independent validation. Work one cell at a time; update status only after review. Do not alter the canonical grammar or source atlas.
+
+## Differentiation
+
+### 01 — Focal mark
+
+#### 01.1 — Nature
+
+- **Original:** A newly formed frost crystal exhibits a sixfold centre
+- **TCP:** Differentiation × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 01.2 — Mathematics
+
+- **Original:** A unique root is located and distinguished from other candidate roots.
+- **TCP:** Differentiation × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 01.3 — Music
+
+- **Original:** A soft unpitched tap becomes recognisable as the start of one repeated motif.
+- **TCP:** Differentiation × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 01.4 — Visual art
+
+- **Original:** A speck in a painted fog resolves as a distant boat.
+- **TCP:** Differentiation × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 01.5 — Narrative
+
+- **Original:** A shadow is revealed to be the missing character.
+- **TCP:** Differentiation × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 01.6 — Architecture
+
+- **Original:** A formerly anonymous threshold is established as the actual entrance.
+- **TCP:** Differentiation × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 01.7 — Social
+
+- **Original:** A previously unknown person is introduced by name and identity.
+- **TCP:** Differentiation × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 01.8 — Perception
+
+- **Original:** A faint point resolves as a particular star.
+- **TCP:** Differentiation × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 01.9 — Computation
+
+- **Original:** A parser identifies one definite token kind.
+- **TCP:** Differentiation × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 01 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 02 — Binary bearing
+
+#### 02.1 — Nature
+
+- **Original:** A melanistic moth against pale lichen-covered bark
+- **TCP:** Differentiation × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 02.2 — Mathematics
+
+- **Original:** A point's signed distance becomes definite relative to a chosen oriented line.
+- **TCP:** Differentiation × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 02.3 — Music
+
+- **Original:** A quiet solo flute becomes strikingly exposed when a loud orchestra falls silent.
+- **TCP:** Differentiation × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 02.4 — Visual art
+
+- **Original:** One small red square becomes conspicuous only amid grey squares.
+- **TCP:** Differentiation × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 02.5 — Narrative
+
+- **Original:** One silence becomes meaningful as unusually prolonged beside the dialogue.
+- **TCP:** Differentiation × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 02.6 — Architecture
+
+- **Original:** One narrow tower becomes prominent relative to its low surroundings.
+- **TCP:** Differentiation × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 02.7 — Social
+
+- **Original:** A particular gesture becomes unusually generous against the relationship's established pattern.
+- **TCP:** Differentiation × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 02.8 — Perception
+
+- **Original:** One grey patch becomes conspicuous only against its surround.
+- **TCP:** Differentiation × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 02.9 — Computation
+
+- **Original:** A value counts as outlier relative to the current sample.
+- **TCP:** Differentiation × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 02 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 03 — Boundary act
+
+#### 03.1 — Nature
+
+- **Original:** Freezing front at the critical ice-nucleation event in supercooled water
+- **TCP:** Differentiation × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 03.2 — Mathematics
+
+- **Original:** A discriminant changes sign, distinguishing real-root regimes of a quadratic.
+- **TCP:** Differentiation × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 03.3 — Music
+
+- **Original:** A rising pitch crosses a programmed pitch threshold and triggers a new synthesiser register.
+- **TCP:** Differentiation × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 03.4 — Visual art
+
+- **Original:** A silhouette passes the contrast threshold and is selected by a camera-based installation.
+- **TCP:** Differentiation × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 03.5 — Narrative
+
+- **Original:** A revealed clue makes the detective choose a different suspect.
+- **TCP:** Differentiation × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 03.6 — Architecture
+
+- **Original:** A load threshold actuates a fire door's selective closure.
+- **TCP:** Differentiation × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 03.7 — Social
+
+- **Original:** A stated boundary determines whether a request will be accepted.
+- **TCP:** Differentiation × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 03.8 — Perception
+
+- **Original:** A contrast threshold triggers a reflexive orienting response.
+- **TCP:** Differentiation × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 03.9 — Computation
+
+- **Original:** A Boolean guard selects the operative program branch.
+- **TCP:** Differentiation × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 03 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 04 — Scope standing
+
+#### 04.1 — Nature
+
+- **Original:** An embryo develops a spatially ordered map of different cell fates
+- **TCP:** Differentiation × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 04.2 — Mathematics
+
+- **Original:** A symmetric matrix's orthogonal eigenspaces differentiate the whole vector space.
+- **TCP:** Differentiation × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 04.3 — Music
+
+- **Original:** A dense orchestral passage becomes audible as three clearly distinguishable instrumental lines after a change in orchestration.
+- **TCP:** Differentiation × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 04.4 — Visual art
+
+- **Original:** A painter separates overlapping colour regions across a once-flat canvas.
+- **TCP:** Differentiation × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 04.5 — Narrative
+
+- **Original:** Distinct timelines are separated across an intercut film.
+- **TCP:** Differentiation × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 04.6 — Architecture
+
+- **Original:** An undifferentiated complex receives legible distinct room zones.
+- **TCP:** Differentiation × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 04.7 — Social
+
+- **Original:** A group learns distinctions among members' different needs.
+- **TCP:** Differentiation × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 04.8 — Perception
+
+- **Original:** A once-undifferentiated texture separates into detectable regions.
+- **TCP:** Differentiation × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 04.9 — Computation
+
+- **Original:** A typechecker distinguishes constructors across an entire datatype.
+- **TCP:** Differentiation × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 04 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 05 — Context-bound mark
+
+#### 05.1 — Nature
+
+- **Original:** A single tall tree alternately stands out among seedlings and mature canopy trees
+- **TCP:** Differentiation × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 05.2 — Mathematics
+
+- **Original:** Percentile standing changes when the underlying reference distribution changes.
+- **TCP:** Differentiation × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 05.3 — Music
+
+- **Original:** The same middle C becomes a high point among bass tones and a low point among piccolos.
+- **TCP:** Differentiation × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 05.4 — Visual art
+
+- **Original:** Different shapes become salient depending on surrounding colours and scale.
+- **TCP:** Differentiation × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 05.5 — Narrative
+
+- **Original:** The same gesture has different significance in two social settings.
+- **TCP:** Differentiation × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 05.6 — Architecture
+
+- **Original:** A courtyard changes perceived scale relative to its surrounding buildings.
+- **TCP:** Differentiation × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 05.7 — Social
+
+- **Original:** A person's confidence appears different depending on the social group.
+- **TCP:** Differentiation × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 05.8 — Perception
+
+- **Original:** A patch changes perceived brightness across surrounding contexts.
+- **TCP:** Differentiation × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 05.9 — Computation
+
+- **Original:** The same datum receives a different rank in different reference datasets.
+- **TCP:** Differentiation × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 05 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 06 — Field separation
+
+#### 06.1 — Nature
+
+- **Original:** Morphogen dose zones induce different developmental gene programmes
+- **TCP:** Differentiation × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 06.2 — Mathematics
+
+- **Original:** A piecewise function assigns different output rules over its partitioned domain.
+- **TCP:** Differentiation × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 06.3 — Music
+
+- **Original:** A live instrument routes low, middle and high note ranges to different timbral layers.
+- **TCP:** Differentiation × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 06.4 — Visual art
+
+- **Original:** A responsive installation routes visitors to different projections by their silhouettes.
+- **TCP:** Differentiation × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 06.5 — Narrative
+
+- **Original:** Different clues send an investigator down different lines of inquiry.
+- **TCP:** Differentiation × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 06.6 — Architecture
+
+- **Original:** A range of door widths routes different sizes of equipment to appropriate entrances.
+- **TCP:** Differentiation × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 06.7 — Social
+
+- **Original:** Several needs receive appropriately different practical support.
+- **TCP:** Differentiation × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 06.8 — Perception
+
+- **Original:** A visual system guides different grasp responses across different object sizes.
+- **TCP:** Differentiation × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 06.9 — Computation
+
+- **Original:** Dispatch routes many input classes to their required handlers.
+- **TCP:** Differentiation × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 06 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 07 — Opposed standing
+
+#### 07.1 — Nature
+
+- **Original:** Cryptic species are resolved into distinct breeding lineages despite identical appearance
+- **TCP:** Differentiation × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 07.2 — Mathematics
+
+- **Original:** A quotient identifies genuinely distinct equivalence classes once arbitrary labels cease to decide identity.
+- **TCP:** Differentiation × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 07.3 — Music
+
+- **Original:** A supposedly single repeated note is revealed to contain two perceptually distinct alternating timbres when the masking layer fades.
+- **TCP:** Differentiation × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 07.4 — Visual art
+
+- **Original:** Removing a monochrome overlay reveals distinct underlying pigments.
+- **TCP:** Differentiation × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 07.5 — Narrative
+
+- **Original:** Two people earlier called identical are disclosed as pursuing opposite motives.
+- **TCP:** Differentiation × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 07.6 — Architecture
+
+- **Original:** Removing an opaque cladding system reveals distinct structural bays.
+- **TCP:** Differentiation × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 07.7 — Social
+
+- **Original:** A stereotype stops flattening two people's actual differences.
+- **TCP:** Differentiation × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 07.8 — Perception
+
+- **Original:** An ambiguous image ceases to impose one grouping and distinct forms are seen.
+- **TCP:** Differentiation × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 07.9 — Computation
+
+- **Original:** An obsolete schema label loses authority and distinct record types become explicit.
+- **TCP:** Differentiation × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 07 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 08 — Graded contrast
+
+#### 08.1 — Nature
+
+- **Original:** Two migrating fronts meet and form a measurable compositional gradient
+- **TCP:** Differentiation × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 08.2 — Mathematics
+
+- **Original:** Two quantities are compared by a ratio after rejecting one as the privileged unit.
+- **TCP:** Differentiation × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 08.3 — Music
+
+- **Original:** Two drummers compare timing deviations without one drummer being assumed the perfect metronome.
+- **TCP:** Differentiation × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 08.4 — Visual art
+
+- **Original:** Two colour gradients become comparable without declaring one the neutral standard.
+- **TCP:** Differentiation × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 08.5 — Narrative
+
+- **Original:** Rival narrators are compared without letting one version define normality.
+- **TCP:** Differentiation × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 08.6 — Architecture
+
+- **Original:** Two façades are assessed by relative proportions without a dominant reference style.
+- **TCP:** Differentiation × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 08.7 — Social
+
+- **Original:** Two friends compare their different capacities without assigning one the norm.
+- **TCP:** Differentiation × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 08.8 — Perception
+
+- **Original:** Two colours are compared without either being treated as neutral white.
+- **TCP:** Differentiation × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 08.9 — Computation
+
+- **Original:** Two algorithms are compared under symmetric cost measures rather than one privileged baseline.
+- **TCP:** Differentiation × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 08 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 09 — Exclusive cut
+
+#### 09.1 — Nature
+
+- **Original:** Floodwaters breach a levee and select new channels by topography
+- **TCP:** Differentiation × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 09.2 — Mathematics
+
+- **Original:** A classifier excludes a case based on an operative property rather than an obsolete category.
+- **TCP:** Differentiation × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 09.3 — Music
+
+- **Original:** An adaptive accompaniment rejects notes that clash with the performed chord after its old fixed key filter stops deciding acceptability.
+- **TCP:** Differentiation × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 09.4 — Visual art
+
+- **Original:** An installation stops sorting marks by artist label and instead projects them by measured hue.
+- **TCP:** Differentiation × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 09.5 — Narrative
+
+- **Original:** A protagonist abandons inherited status labels and chooses allies from their actual actions.
+- **TCP:** Differentiation × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 09.6 — Architecture
+
+- **Original:** A new safety scheme routes occupants by measured risk rather than legacy room labels.
+- **TCP:** Differentiation × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 09.7 — Social
+
+- **Original:** Decisions cease following status labels and respond to demonstrated needs.
+- **TCP:** Differentiation × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 09.8 — Perception
+
+- **Original:** A learned category ceases governing action and actual shapes determine grasp choice.
+- **TCP:** Differentiation × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 09.9 — Computation
+
+- **Original:** A rules engine replaces inherited labels with actual properties for admission decisions.
+- **TCP:** Differentiation × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 09 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+## Opening
+
+### 10 — Source field
+
+#### 10.1 — Nature
+
+- **Original:** A seed coat cracks at the radicle emergence site
+- **TCP:** Opening × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 10.2 — Mathematics
+
+- **Original:** A newly defined domain admits a previously undefined input to a function.
+- **TCP:** Opening × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 10.3 — Music
+
+- **Original:** A brief pickup establishes a recognisable entrance into an otherwise continuous instrumental texture.
+- **TCP:** Opening × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 10.4 — Visual art
+
+- **Original:** A dark aperture opens a definite line of sight through an installation.
+- **TCP:** Opening × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 10.5 — Narrative
+
+- **Original:** A letter establishes the entry point into an otherwise opaque mystery.
+- **TCP:** Opening × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 10.6 — Architecture
+
+- **Original:** A single opening creates a definite entrance to a walled court.
+- **TCP:** Opening × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 10.7 — Social
+
+- **Original:** An introduction opens a definite avenue to a new group.
+- **TCP:** Opening × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 10.8 — Perception
+
+- **Original:** An occluder moves and exposes one definite sightline.
+- **TCP:** Opening × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 10.9 — Computation
+
+- **Original:** A previously inaccessible endpoint gets an addressable interface.
+- **TCP:** Opening × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 10 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 11 — Source-carried divergence
+
+#### 11.1 — Nature
+
+- **Original:** A virus binds the requisite cellular receptor for entry competence
+- **TCP:** Opening × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 11.2 — Mathematics
+
+- **Original:** An inverse function exists locally because the derivative is nonzero under the theorem's hypotheses.
+- **TCP:** Opening × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 11.3 — Music
+
+- **Original:** A singer's entry becomes available through a stable pitch supplied by an accompanying drone.
+- **TCP:** Opening × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 11.4 — Visual art
+
+- **Original:** A viewing slit admits the scene only from a specified sightline.
+- **TCP:** Opening × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 11.5 — Narrative
+
+- **Original:** A hidden passage is accessible only through the knowledge in one inherited diary.
+- **TCP:** Opening × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 11.6 — Architecture
+
+- **Original:** A ramp gives admission through the entrance under its necessary slope condition.
+- **TCP:** Opening × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 11.7 — Social
+
+- **Original:** An invitation enables entry through the inviter's standing.
+- **TCP:** Opening × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 11.8 — Perception
+
+- **Original:** A cue opens access to a target through a necessary attentional set.
+- **TCP:** Opening × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 11.9 — Computation
+
+- **Original:** An authentication token enables access through a required credential link.
+- **TCP:** Opening × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 11 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 12 — Branching output
+
+#### 12.1 — Nature
+
+- **Original:** An axillary plant meristem begins producing a new shoot branch
+- **TCP:** Opening × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 12.2 — Mathematics
+
+- **Original:** A narrow feasible bottleneck becomes traversable when its constraint is relaxed.
+- **TCP:** Opening × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 12.3 — Music
+
+- **Original:** A player learns the crossing technique needed to execute a previously blocked rapid shift on a violin.
+- **TCP:** Opening × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 12.4 — Visual art
+
+- **Original:** Changing a single occluding plane makes light pass through an otherwise blocked opening.
+- **TCP:** Opening × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 12.5 — Narrative
+
+- **Original:** A single coded phrase opens a practical route through a sealed archive.
+- **TCP:** Opening × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 12.6 — Architecture
+
+- **Original:** A bottleneck is made traversable by the users it had excluded.
+- **TCP:** Opening × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 12.7 — Social
+
+- **Original:** A previously excluded guest becomes able to join a gathering.
+- **TCP:** Opening × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 12.8 — Perception
+
+- **Original:** A narrow visual bottleneck becomes traversable by pursuit.
+- **TCP:** Opening × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 12.9 — Computation
+
+- **Original:** A fixed gateway begins passing requests successfully.
+- **TCP:** Opening × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 12 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 13 — Alternate passage
+
+#### 13.1 — Nature
+
+- **Original:** A braided river develops multiple channels around shifting sediment bars
+- **TCP:** Opening × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 13.2 — Mathematics
+
+- **Original:** A graph gains alternative routes between previously disconnected vertices.
+- **TCP:** Opening × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 13.3 — Music
+
+- **Original:** A melodic cell develops two distinct viable continuations at a fork.
+- **TCP:** Opening × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 13.4 — Visual art
+
+- **Original:** Several paths through a sculpture garden become visible at once.
+- **TCP:** Opening × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 13.5 — Narrative
+
+- **Original:** The plot opens three credible futures for a protagonist.
+- **TCP:** Opening × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 13.6 — Architecture
+
+- **Original:** Several alternate public routes through a site become available.
+- **TCP:** Opening × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 13.7 — Social
+
+- **Original:** A community develops several workable routes for participation.
+- **TCP:** Opening × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 13.8 — Perception
+
+- **Original:** Several perceptual interpretations become genuinely available.
+- **TCP:** Opening × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 13.9 — Computation
+
+- **Original:** A service exposes multiple independent API routes.
+- **TCP:** Opening × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 13 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 14 — Span-carried reach
+
+#### 14.1 — Nature
+
+- **Original:** A fungal hypha spans nutrient-poor soil to reach a distant patch
+- **TCP:** Opening × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 14.2 — Mathematics
+
+- **Original:** A feasible region is described by inequalities whose conditions determine membership.
+- **TCP:** Opening × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 14.3 — Music
+
+- **Original:** A modulation passage affords several melodic continuations, each under different accompanying chords.
+- **TCP:** Opening × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 14.4 — Visual art
+
+- **Original:** Mirrors open sightlines across rooms under particular angles.
+- **TCP:** Opening × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 14.5 — Narrative
+
+- **Original:** Different characters gain access to separate truths through distinct confidants.
+- **TCP:** Opening × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 14.6 — Architecture
+
+- **Original:** Access across floors depends on a functioning lift-and-ramp network.
+- **TCP:** Opening × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 14.7 — Social
+
+- **Original:** Different members participate through their own enabling supports.
+- **TCP:** Opening × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 14.8 — Perception
+
+- **Original:** Attention can access different targets through distinct cue conditions.
+- **TCP:** Opening × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 14.9 — Computation
+
+- **Original:** Different routes are available under their respective authorization scopes.
+- **TCP:** Opening × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 14 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 15 — Field distribution
+
+#### 15.1 — Nature
+
+- **Original:** An established vascular network delivers water across a growing leaf
+- **TCP:** Opening × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 15.2 — Mathematics
+
+- **Original:** A connected graph supports a path across every necessary intermediate link.
+- **TCP:** Opening × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 15.3 — Music
+
+- **Original:** A formerly fragmented ensemble can now sustain a complete passage through all coordinated entrances and handovers.
+- **TCP:** Opening × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 15.4 — Visual art
+
+- **Original:** A continuous chain of openings permits sight through an entire pavilion.
+- **TCP:** Opening × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 15.5 — Narrative
+
+- **Original:** A sequence of discoveries makes an entire previously blocked journey possible.
+- **TCP:** Opening × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 15.6 — Architecture
+
+- **Original:** A step-free route becomes practicable throughout the full building.
+- **TCP:** Opening × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 15.7 — Social
+
+- **Original:** An entire support chain makes attendance practicable from home to meeting.
+- **TCP:** Opening × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 15.8 — Perception
+
+- **Original:** Scanning becomes possible across the whole previously masked display.
+- **TCP:** Opening × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 15.9 — Computation
+
+- **Original:** End-to-end connectivity works across the entire requested network path.
+- **TCP:** Opening × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 15 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 16 — Released option
+
+#### 16.1 — Nature
+
+- **Original:** A landslide dam erodes open and exposes the river's former downstream channel
+- **TCP:** Opening × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 16.2 — Mathematics
+
+- **Original:** Relaxing a bound enlarges the feasible set without selecting an optimum.
+- **TCP:** Opening × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 16.3 — Music
+
+- **Original:** A player discovers an unconstrained alternative after a previously obligatory repeated ending is waived.
+- **TCP:** Opening × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 16.4 — Visual art
+
+- **Original:** A removed frame makes a previously excluded edge visible as compositional space.
+- **TCP:** Opening × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 16.5 — Narrative
+
+- **Original:** A censored ending becomes a genuine alternative once its veto is withdrawn.
+- **TCP:** Opening × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 16.6 — Architecture
+
+- **Original:** Removal of a former gate makes a courtyard genuinely accessible.
+- **TCP:** Opening × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 16.7 — Social
+
+- **Original:** An old prohibition ceases to govern membership and an option stands.
+- **TCP:** Opening × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 16.8 — Perception
+
+- **Original:** A rigid perceptual prohibition relaxes and a second interpretation is available.
+- **TCP:** Opening × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 16.9 — Computation
+
+- **Original:** A deprecated permission veto is removed and an option is truly enabled.
+- **TCP:** Opening × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 16 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 17 — Continual passage
+
+#### 17.1 — Nature
+
+- **Original:** Seasonal river flow becomes perennial after a persistent groundwater connection develops
+- **TCP:** Opening × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 17.2 — Mathematics
+
+- **Original:** A spanning route remains available through an alternate edge after the old bottleneck loses authority.
+- **TCP:** Opening × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 17.3 — Music
+
+- **Original:** A sustained drone allows melodic passage across a former harmony-dependent break.
+- **TCP:** Opening × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 17.4 — Visual art
+
+- **Original:** An alternate sightline allows a mural to be encountered despite an old barrier.
+- **TCP:** Opening × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 17.5 — Narrative
+
+- **Original:** A friendship opens a route to truth no longer dependent on a gatekeeper's permission.
+- **TCP:** Opening × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 17.6 — Architecture
+
+- **Original:** A supported bridge provides access despite a formerly governing blocked route.
+- **TCP:** Opening × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 17.7 — Social
+
+- **Original:** A member's durable entitlement permits access independently of gatekeeper approval.
+- **TCP:** Opening × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 17.8 — Perception
+
+- **Original:** A stable contextual cue supports detection despite a formerly governing mask.
+- **TCP:** Opening × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 17.9 — Computation
+
+- **Original:** Capability tokens support access independently of an old central approval.
+- **TCP:** Opening × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 17 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 18 — Edge opening
+
+#### 18.1 — Nature
+
+- **Original:** A river avulsion establishes flow into a previously inaccessible floodplain course
+- **TCP:** Opening × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 18.2 — Mathematics
+
+- **Original:** A solution trajectory crosses a former constraint and continues within the newly admissible region.
+- **TCP:** Opening × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 18.3 — Music
+
+- **Original:** An improviser can sustain a phrase beyond a cue that formerly required it to stop.
+- **TCP:** Opening × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 18.4 — Visual art
+
+- **Original:** Projection escapes a former masking edge and covers a newly accessible surface.
+- **TCP:** Opening × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 18.5 — Narrative
+
+- **Original:** A formerly suppressed character can act beyond the institution's veto.
+- **TCP:** Opening × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 18.6 — Architecture
+
+- **Original:** A continuous path now passes beyond the earlier terminal barrier.
+- **TCP:** Opening × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 18.7 — Social
+
+- **Original:** A participant can now act despite the former veto over initiative.
+- **TCP:** Opening × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 18.8 — Perception
+
+- **Original:** Eye movements now continue beyond a formerly limiting fixation pattern.
+- **TCP:** Opening × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 18.9 — Computation
+
+- **Original:** A process now executes beyond a former sandbox restriction under an authorized policy.
+- **TCP:** Opening × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 18 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+## Relating
+
+### 19 — Direct bearing
+
+#### 19.1 — Nature
+
+- **Original:** A mycorrhizal fungus establishes a functional interface inside a plant root cell
+- **TCP:** Relating × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 19.2 — Mathematics
+
+- **Original:** A designated map sends an element to one uniquely specified image.
+- **TCP:** Relating × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 19.3 — Music
+
+- **Original:** A bass note is established as the destination of a suspended upper voice.
+- **TCP:** Relating × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 19.4 — Visual art
+
+- **Original:** A drawn line attaches unambiguously to one depicted figure.
+- **TCP:** Relating × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 19.5 — Narrative
+
+- **Original:** A pronoun is definitively attached to the person it denotes.
+- **TCP:** Relating × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 19.6 — Architecture
+
+- **Original:** A beam's end acquires a definite seat at a column.
+- **TCP:** Relating × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 19.7 — Social
+
+- **Original:** Two people settle where a message is directed.
+- **TCP:** Relating × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 19.8 — Perception
+
+- **Original:** A pointing gesture acquires one definite visual referent.
+- **TCP:** Relating × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 19.9 — Computation
+
+- **Original:** A symbolic reference resolves to its exact target object.
+- **TCP:** Relating × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 19 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 20 — Pivoted balance
+
+#### 20.1 — Nature
+
+- **Original:** Opposing threads hold a central junction of an orb-weaver's web in mechanical balance
+- **TCP:** Relating × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 20.2 — Mathematics
+
+- **Original:** A coordinate is defined by a signed displacement from a fixed origin.
+- **TCP:** Relating × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 20.3 — Music
+
+- **Original:** One instrumental line maintains a counterweight to a steady pedal tone.
+- **TCP:** Relating × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 20.4 — Visual art
+
+- **Original:** A tilted figure appears balanced about a specific visual axis.
+- **TCP:** Relating × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 20.5 — Narrative
+
+- **Original:** A promise acquires meaning through a specified earlier bargain.
+- **TCP:** Relating × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 20.6 — Architecture
+
+- **Original:** A cantilever's position is determined relative to its fixed support.
+- **TCP:** Relating × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 20.7 — Social
+
+- **Original:** A person's role is constituted by a reciprocal commitment with a specified other.
+- **TCP:** Relating × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 20.8 — Perception
+
+- **Original:** Perceived orientation depends on a privileged vertical reference.
+- **TCP:** Relating × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 20.9 — Computation
+
+- **Original:** A value is determined through an explicitly specified coordinate origin.
+- **TCP:** Relating × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 20 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 21 — Responsive return
+
+#### 21.1 — Nature
+
+- **Original:** A Venus flytrap's trigger hair initiates an electrical response that can cause trap closure
+- **TCP:** Relating × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 21.2 — Mathematics
+
+- **Original:** A function evaluation produces its specified output, rather than merely being defined.
+- **TCP:** Relating × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 21.3 — Music
+
+- **Original:** A caller plays a short phrase and a second musician answers with a definite response motif.
+- **TCP:** Relating × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 21.4 — Visual art
+
+- **Original:** A touch on one spot activates a particular projected image.
+- **TCP:** Relating × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 21.5 — Narrative
+
+- **Original:** A cry at the door is answered by the person addressed.
+- **TCP:** Relating × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 21.6 — Architecture
+
+- **Original:** A sensor at the entrance receives and answers an access request.
+- **TCP:** Relating × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 21.7 — Social
+
+- **Original:** A call receives its requested acknowledgment.
+- **TCP:** Relating × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 21.8 — Perception
+
+- **Original:** A sudden looming stimulus produces an orienting response.
+- **TCP:** Relating × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 21.9 — Computation
+
+- **Original:** A request receives an acknowledged reply.
+- **TCP:** Relating × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 21 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 22 — Sequential link
+
+#### 22.1 — Nature
+
+- **Original:** Successive sedimentary strata become a preserved order of deposition
+- **TCP:** Relating × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 22.2 — Mathematics
+
+- **Original:** A partial order establishes how elements are related, including incomparabilities.
+- **TCP:** Relating × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 22.3 — Music
+
+- **Original:** A canon establishes the entry order of three voices and their shared melodic sequence.
+- **TCP:** Relating × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 22.4 — Visual art
+
+- **Original:** An arrangement of illustrated panels establishes their reading order.
+- **TCP:** Relating × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 22.5 — Narrative
+
+- **Original:** Intercut scenes establish which event preceded the others.
+- **TCP:** Relating × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 22.6 — Architecture
+
+- **Original:** The circulation plan establishes how corridors and stairs interconnect.
+- **TCP:** Relating × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 22.7 — Social
+
+- **Original:** An organisation establishes a complete succession of responsibilities.
+- **TCP:** Relating × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 22.8 — Perception
+
+- **Original:** A sequence of flashes becomes ordered in experienced time.
+- **TCP:** Relating × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 22.9 — Computation
+
+- **Original:** A dependency graph establishes a complete required ordering.
+- **TCP:** Relating × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 22 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 23 — Reciprocal shift
+
+#### 23.1 — Nature
+
+- **Original:** The Earth and Moon orbit their common barycentre: neither is simply an immobile centre for the other
+- **TCP:** Relating × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 23.2 — Mathematics
+
+- **Original:** Barycentric coordinates specify a point through all three vertices of its triangle.
+- **TCP:** Relating × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 23.3 — Music
+
+- **Original:** Three notes acquire chord functions through their pitch relations within a voiced triad.
+- **TCP:** Relating × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 23.4 — Visual art
+
+- **Original:** A set of shapes acquires ratios defined by their shared grid.
+- **TCP:** Relating × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 23.5 — Narrative
+
+- **Original:** The standing of each witness is determined by their relationships to the contested event.
+- **TCP:** Relating × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 23.6 — Architecture
+
+- **Original:** Mutually loaded members acquire determinate positions through their force relations.
+- **TCP:** Relating × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 23.7 — Social
+
+- **Original:** Each participant's standing depends on the group's actual obligations.
+- **TCP:** Relating × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 23.8 — Perception
+
+- **Original:** Relative motion is perceived through the joint trajectories of several dots.
+- **TCP:** Relating × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 23.9 — Computation
+
+- **Original:** A distributed snapshot's meanings depend on vector-clock relations.
+- **TCP:** Relating × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 23 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 24 — Relational cycle
+
+#### 24.1 — Nature
+
+- **Original:** Ants create and reinforce a pheromone-guided foraging trail
+- **TCP:** Relating × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 24.2 — Mathematics
+
+- **Original:** Iterating a coupled map makes cross-dependence govern subsequent states.
+- **TCP:** Relating × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 24.3 — Music
+
+- **Original:** Two performers' timing adjustments propagate through a rehearsal feedback cycle.
+- **TCP:** Relating × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 24.4 — Visual art
+
+- **Original:** Moving one panel changes illumination of subsequent panels through a sensor chain.
+- **TCP:** Relating × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 24.5 — Narrative
+
+- **Original:** Rumour, response and retaliation form an operative cycle across characters.
+- **TCP:** Relating × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 24.6 — Architecture
+
+- **Original:** Ventilation changes travel through an operating feedback system.
+- **TCP:** Relating × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 24.7 — Social
+
+- **Original:** Offers, responses and changed offers create ongoing cooperative feedback.
+- **TCP:** Relating × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 24.8 — Perception
+
+- **Original:** Visuomotor feedback regulates an extended reaching trajectory.
+- **TCP:** Relating × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 24.9 — Computation
+
+- **Original:** A feedback controller sends effects through sensor, controller and actuator.
+- **TCP:** Relating × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 24 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 25 — Pattern alignment
+
+#### 25.1 — Nature
+
+- **Original:** River capture produces an established drainage arrangement across a former watershed divide
+- **TCP:** Relating × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 25.2 — Mathematics
+
+- **Original:** Two differently labelled graphs are shown isomorphic by an adjacency-preserving bijection.
+- **TCP:** Relating × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 25.3 — Music
+
+- **Original:** A tune survives transposition as the same interval-and-rhythm pattern despite changed absolute notes.
+- **TCP:** Relating × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 25.4 — Visual art
+
+- **Original:** An image retains its adjacency pattern when resized or rotated.
+- **TCP:** Relating × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 25.5 — Narrative
+
+- **Original:** A narrative preserves the same causal structure after its setting changes.
+- **TCP:** Relating × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 25.6 — Architecture
+
+- **Original:** A building's circulation graph remains invariant under a scale change of its drawing.
+- **TCP:** Relating × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 25.7 — Social
+
+- **Original:** A friendship remains the same relational structure after an exchange of locations.
+- **TCP:** Relating × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 25.8 — Perception
+
+- **Original:** A rotated silhouette is recognised as the same contour arrangement.
+- **TCP:** Relating × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 25.9 — Computation
+
+- **Original:** A graph remains isomorphic after arbitrary consistent vertex renaming.
+- **TCP:** Relating × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 25 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 26 — Role correspondence
+
+#### 26.1 — Nature
+
+- **Original:** A lichen-forming fungus acquires a different compatible photosynthetic partner while retaining a role-defined symbiosis
+- **TCP:** Relating × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 26.2 — Mathematics
+
+- **Original:** Two extensionally equivalent functions can replace one another in a context that depends only on their outputs.
+- **TCP:** Relating × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 26.3 — Music
+
+- **Original:** A new instrumental theme replaces an old one as the answering phrase in a fixed formal slot.
+- **TCP:** Relating × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 26.4 — Visual art
+
+- **Original:** A neutral replacement shape takes over a missing panel's compositional role.
+- **TCP:** Relating × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 26.5 — Narrative
+
+- **Original:** An understudy becomes the rescuer because they take over that story role.
+- **TCP:** Relating × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 26.6 — Architecture
+
+- **Original:** A new structural member takes over the load-bearing role of a failed one.
+- **TCP:** Relating × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 26.7 — Social
+
+- **Original:** An unfamiliar member takes over a former mediator's role through accepted practice.
+- **TCP:** Relating × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 26.8 — Perception
+
+- **Original:** A different tool tip becomes the effective pointer through learned functional role.
+- **TCP:** Relating × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 26.9 — Computation
+
+- **Original:** A replacement function implements the same role after an old implementation ceases to be mandatory.
+- **TCP:** Relating × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 26 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 27 — Emergent coordination
+
+#### 27.1 — Nature
+
+- **Original:** A flock of starlings develops collective alignment and coordinated turns from local interactions
+- **TCP:** Relating × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 27.2 — Mathematics
+
+- **Original:** Coupled phase equations exhibit an attracting relative-phase fixed point where uncoupled motion drifts.
+- **TCP:** Relating × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 27.3 — Music
+
+- **Original:** Two improvisers abandon isolated pulse grids and settle into an attracting shared groove.
+- **TCP:** Relating × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 27.4 — Visual art
+
+- **Original:** Two projected patterns gradually phase-align by responding to each other's motion.
+- **TCP:** Relating × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 27.5 — Narrative
+
+- **Original:** Formerly separate plots begin changing one another's course through direct interaction.
+- **TCP:** Relating × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 27.6 — Architecture
+
+- **Original:** Distributed climate zones learn a coordinated operating pattern beyond isolated thermostats.
+- **TCP:** Relating × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 27.7 — Social
+
+- **Original:** Formerly independent partners develop responsive coordination that changes both schedules.
+- **TCP:** Relating × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 27.8 — Perception
+
+- **Original:** Two observers establish joint attention that governs their subsequent looking.
+- **TCP:** Relating × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 27.9 — Computation
+
+- **Original:** Independent workers achieve dynamic workload coordination through live feedback.
+- **TCP:** Relating × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 27 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+## Repair
+
+### 28 — Focal adjustment
+
+#### 28.1 — Nature
+
+- **Original:** A small epithelial wound regains a continuous surface barrier
+- **TCP:** Repair × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 28.2 — Mathematics
+
+- **Original:** A mistaken numerical entry is replaced by the correct value under a specified constraint.
+- **TCP:** Repair × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 28.3 — Music
+
+- **Original:** A wrong accidental is corrected at one decisive note in a score.
+- **TCP:** Repair × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 28.4 — Visual art
+
+- **Original:** A misplaced mark is corrected to restore the intended contour.
+- **TCP:** Repair × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 28.5 — Narrative
+
+- **Original:** A mistaken date in a confession is corrected.
+- **TCP:** Repair × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 28.6 — Architecture
+
+- **Original:** A wrongly positioned support is reset.
+- **TCP:** Repair × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 28.7 — Social
+
+- **Original:** A false claim about one person's availability is corrected.
+- **TCP:** Repair × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 28.8 — Perception
+
+- **Original:** An illusion's local mistaken boundary is corrected by added depth information.
+- **TCP:** Repair × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 28.9 — Computation
+
+- **Original:** A bad constant is corrected in source code.
+- **TCP:** Repair × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 28 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 29 — Proportional correction
+
+#### 29.1 — Nature
+
+- **Original:** DNA polymerase proofreading replaces a mismatched terminal nucleotide
+- **TCP:** Repair × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 29.2 — Mathematics
+
+- **Original:** A numerical approximation is refined until its error meets a stated tolerance relative to the true quantity.
+- **TCP:** Repair × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 29.3 — Music
+
+- **Original:** A violinist adjusts a sustained pitch until it matches an accompanying tuning reference.
+- **TCP:** Repair × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 29.4 — Visual art
+
+- **Original:** An edge is repainted until it fits the adjoining form.
+- **TCP:** Repair × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 29.5 — Narrative
+
+- **Original:** A suspect's account is adjusted to match the established train schedule.
+- **TCP:** Repair × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 29.6 — Architecture
+
+- **Original:** A seal is corrected to match its mating window frame.
+- **TCP:** Repair × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 29.7 — Social
+
+- **Original:** A boundary is revised to fit the other person's actual consent.
+- **TCP:** Repair × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 29.8 — Perception
+
+- **Original:** Perceived size is recalibrated against a known-size reference.
+- **TCP:** Repair × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 29.9 — Computation
+
+- **Original:** An interface adapter is repaired to match a required type contract.
+- **TCP:** Repair × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 29 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 30 — Load transfer
+
+#### 30.1 — Nature
+
+- **Original:** A damaged animal axon regrows and recovers conduction across a short lesion
+- **TCP:** Repair × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 30.2 — Mathematics
+
+- **Original:** A defective algorithmic branch is repaired and now returns a valid output.
+- **TCP:** Repair × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 30.3 — Music
+
+- **Original:** A stuck piano key is repaired so a struck note reliably sounds.
+- **TCP:** Repair × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 30.4 — Visual art
+
+- **Original:** A restored pigment layer again reflects the intended spectral band.
+- **TCP:** Repair × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 30.5 — Narrative
+
+- **Original:** A failed rescue signal is repaired and now summons help.
+- **TCP:** Repair × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 30.6 — Architecture
+
+- **Original:** A repaired door closer again shuts the door reliably.
+- **TCP:** Repair × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 30.7 — Social
+
+- **Original:** A broken communication channel is restored and messages receive replies.
+- **TCP:** Repair × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 30.8 — Perception
+
+- **Original:** A disrupted gaze reflex regains correct tracking.
+- **TCP:** Repair × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 30.9 — Computation
+
+- **Original:** A failing event handler now performs its required operation.
+- **TCP:** Repair × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 30 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 31 — Cross-position validation
+
+#### 31.1 — Nature
+
+- **Original:** A plant leaf's early distorted vein pattern is reorganised through development
+- **TCP:** Repair × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 31.2 — Mathematics
+
+- **Original:** A system of equations is corrected until all its constraints are jointly satisfied.
+- **TCP:** Repair × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 31.3 — Music
+
+- **Original:** A copied four-part score is corrected until all referenced entries and rhythmic totals agree.
+- **TCP:** Repair × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 31.4 — Visual art
+
+- **Original:** A warped tiled image is corrected coherently across every tile.
+- **TCP:** Repair × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 31.5 — Narrative
+
+- **Original:** All chapters are revised until the chronology is consistent.
+- **TCP:** Repair × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 31.6 — Architecture
+
+- **Original:** A misaligned façade grid is corrected across all bays.
+- **TCP:** Repair × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 31.7 — Social
+
+- **Original:** Several conflicting commitments are corrected into one consistent schedule.
+- **TCP:** Repair × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 31.8 — Perception
+
+- **Original:** A visual account is corrected across multiple inconsistent cues.
+- **TCP:** Repair × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 31.9 — Computation
+
+- **Original:** Inconsistencies are removed across all database replicas.
+- **TCP:** Repair × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 31 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 32 — Joint-bound repair
+
+#### 32.1 — Nature
+
+- **Original:** An intestinal epithelial sheet re-establishes coordinated tight junction sealing after injury
+- **TCP:** Repair × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 32.2 — Mathematics
+
+- **Original:** A mesh is adjusted until neighbouring element boundaries fit consistently.
+- **TCP:** Repair × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 32.3 — Music
+
+- **Original:** A choir adjusts vowel placement and intonation until adjacent harmonies fit across voices.
+- **TCP:** Repair × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 32.4 — Visual art
+
+- **Original:** Mosaic tiles are repositioned until their shared seams fit.
+- **TCP:** Repair × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 32.5 — Narrative
+
+- **Original:** Conflicting witness accounts are reconciled at their interfaces.
+- **TCP:** Repair × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 32.6 — Architecture
+
+- **Original:** Interlocking floor panels are adjusted until their joints fit.
+- **TCP:** Repair × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 32.7 — Social
+
+- **Original:** A household fixes handovers so each person's timing matches the next.
+- **TCP:** Repair × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 32.8 — Perception
+
+- **Original:** Binocular disparities are brought into stable mutual registration.
+- **TCP:** Repair × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 32.9 — Computation
+
+- **Original:** Message formats are corrected across every inter-service interface.
+- **TCP:** Repair × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 32 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 33 — In-course correction
+
+#### 33.1 — Nature
+
+- **Original:** A stream ecosystem regains fish passage after an obstructing debris jam is naturally breached
+- **TCP:** Repair × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 33.2 — Mathematics
+
+- **Original:** A repaired algorithm produces valid results for every input in its stated class.
+- **TCP:** Repair × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 33.3 — Music
+
+- **Original:** A faulty ensemble transition is repaired so the piece runs through every required handoff.
+- **TCP:** Repair × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 33.4 — Visual art
+
+- **Original:** A projection-mapping system is repaired so the image tracks the entire moving surface.
+- **TCP:** Repair × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 33.5 — Narrative
+
+- **Original:** A broken causal chain is repaired so the plot's action becomes possible end-to-end.
+- **TCP:** Repair × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 33.6 — Architecture
+
+- **Original:** Ventilation is repaired from inlet to outlet rather than at one fan.
+- **TCP:** Repair × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 33.7 — Social
+
+- **Original:** A care arrangement works reliably through its full sequence after repair.
+- **TCP:** Repair × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 33.8 — Perception
+
+- **Original:** Adaptive control restores reliable reaching through the full motion.
+- **TCP:** Repair × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 33.9 — Computation
+
+- **Original:** A repaired pipeline successfully executes from input to persisted output.
+- **TCP:** Repair × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 33 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 34 — Limit reset
+
+#### 34.1 — Nature
+
+- **Original:** A coastal dune recovers a stable vegetation line after trampling pressure stops
+- **TCP:** Repair × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 34.2 — Mathematics
+
+- **Original:** A wrong reference constant is replaced, eliminating systematic distortion in all derived values.
+- **TCP:** Repair × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 34.3 — Music
+
+- **Original:** A mistaken tempo assumption is discarded and a corrected tempo marking replaces the basis of rehearsals.
+- **TCP:** Repair × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 34.4 — Visual art
+
+- **Original:** A misleading perspective guide is rejected and a sound construction stands.
+- **TCP:** Repair × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 34.5 — Narrative
+
+- **Original:** A false founding premise stops governing the final account.
+- **TCP:** Repair × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 34.6 — Architecture
+
+- **Original:** An erroneous building datum is replaced so all floor levels are sound.
+- **TCP:** Repair × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 34.7 — Social
+
+- **Original:** A wrong assumption stops governing how the relationship is organised.
+- **TCP:** Repair × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 34.8 — Perception
+
+- **Original:** A misleading perceptual prior loses dominance and veridical structure stabilises.
+- **TCP:** Repair × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 34.9 — Computation
+
+- **Original:** An incorrect base assumption is removed so derived values are sound.
+- **TCP:** Repair × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 34 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 35 — Condition reversal
+
+#### 35.1 — Nature
+
+- **Original:** A plant switches root growth away from rigid vertical pursuit toward a moisture-rich soil path
+- **TCP:** Repair × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 35.2 — Mathematics
+
+- **Original:** An approximation method changes criterion from raw error to the actual required weighted error after the former criterion misled.
+- **TCP:** Repair × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 35.3 — Music
+
+- **Original:** A performer abandons a rigid legato rule and adopts articulation fitting a short resonant room.
+- **TCP:** Repair × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 35.4 — Visual art
+
+- **Original:** A repaint abandons a uniform colour rule to fit the actual light on a curved surface.
+- **TCP:** Repair × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 35.5 — Narrative
+
+- **Original:** A character's response is reworked to suit the actual danger rather than an old custom.
+- **TCP:** Repair × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 35.6 — Architecture
+
+- **Original:** Accessibility is redesigned for the actual user's needs rather than a misleading nominal standard.
+- **TCP:** Repair × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 35.7 — Social
+
+- **Original:** Help is adapted to the actual need rather than a paternalistic convention.
+- **TCP:** Repair × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 35.8 — Perception
+
+- **Original:** Sensory weighting adjusts to actual reliability beyond a rigid inherited cue.
+- **TCP:** Repair × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 35.9 — Computation
+
+- **Original:** The implementation satisfies the real specification once an obsolete convention is abandoned.
+- **TCP:** Repair × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 35 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 36 — Disorder released
+
+#### 36.1 — Nature
+
+- **Original:** A wild animal recovers normal gait after a healed minor limb injury
+- **TCP:** Repair × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 36.2 — Mathematics
+
+- **Original:** A solver no longer requires a special exception for the previous bug and works on the full domain.
+- **TCP:** Repair × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 36.3 — Music
+
+- **Original:** A player corrects faulty fingering so no compensating pauses are required.
+- **TCP:** Repair × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 36.4 — Visual art
+
+- **Original:** An installation functions without the compensating alignment filter after its lens is fixed.
+- **TCP:** Repair × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 36.5 — Narrative
+
+- **Original:** A recurring misunderstanding is resolved so future exchanges need no workaround.
+- **TCP:** Repair × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 36.6 — Architecture
+
+- **Original:** The lift resumes operation without the manual reset formerly needed every cycle.
+- **TCP:** Repair × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 36.7 — Social
+
+- **Original:** A recurring conflict is resolved so daily activity no longer needs constant compensation.
+- **TCP:** Repair × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 36.8 — Perception
+
+- **Original:** Movement proceeds without repeated conscious correction after recalibration.
+- **TCP:** Repair × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 36.9 — Computation
+
+- **Original:** A defect is fixed so the program runs without an exception-retry workaround.
+- **TCP:** Repair × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 36 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+## Integration
+
+### 37 — Focal whole
+
+#### 37.1 — Nature
+
+- **Original:** A radiolarian builds a symmetrical mineral skeleton around a central capsule
+- **TCP:** Integration × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 37.2 — Mathematics
+
+- **Original:** Points and rays acquire membership in a single geometric configuration centred at a common origin.
+- **TCP:** Integration × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 37.3 — Music
+
+- **Original:** Instrumental fragments become a definite movement organized around a recurring central theme.
+- **TCP:** Integration × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 37.4 — Visual art
+
+- **Original:** Disconnected lines form one radial composition around a definite centre.
+- **TCP:** Integration × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 37.5 — Narrative
+
+- **Original:** Scattered vignettes become one biography around a central life.
+- **TCP:** Integration × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 37.6 — Architecture
+
+- **Original:** Rooms acquire a coherent plan around one atrium.
+- **TCP:** Integration × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 37.7 — Social
+
+- **Original:** Several people establish a definite association around one purpose.
+- **TCP:** Integration × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 37.8 — Perception
+
+- **Original:** Scattered points are perceived as a centred figure.
+- **TCP:** Integration × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 37.9 — Computation
+
+- **Original:** Separate operations form one syntax tree under a root node.
+- **TCP:** Integration × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 37 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 38 — Frame-held whole
+
+#### 38.1 — Nature
+
+- **Original:** A sea anemone remains a coherent attached body under surf by its pedal disc
+- **TCP:** Integration × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 38.2 — Mathematics
+
+- **Original:** A star-shaped assembly becomes a single geometric object through a common defining centre and support condition.
+- **TCP:** Integration × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 38.3 — Music
+
+- **Original:** Heterogeneous improvisations become one piece through a continuing drone anchoring them.
+- **TCP:** Integration × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 38.4 — Visual art
+
+- **Original:** Loose elements become one suspended work through a central cable.
+- **TCP:** Integration × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 38.5 — Narrative
+
+- **Original:** Separate testimony becomes one case through a decisive organising question.
+- **TCP:** Integration × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 38.6 — Architecture
+
+- **Original:** Separate walkways become one frame-held concourse via a common truss.
+- **TCP:** Integration × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 38.7 — Social
+
+- **Original:** A mutual-aid circle acquires unity through a dependable common support.
+- **TCP:** Integration × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 38.8 — Perception
+
+- **Original:** Disparate sensations cohere through a stable body reference.
+- **TCP:** Integration × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 38.9 — Computation
+
+- **Original:** Modules cohere as one program through a required interface specification.
+- **TCP:** Integration × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 38 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 39 — Joint capacity
+
+#### 39.1 — Nature
+
+- **Original:** A nervous-system pacemaker region coordinates a jellyfish swim contraction
+- **TCP:** Integration × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 39.2 — Mathematics
+
+- **Original:** Several transformations compose into a single map through one specified composition operator.
+- **TCP:** Integration × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 39.3 — Music
+
+- **Original:** Several percussion parts gain a unified executable downbeat through a conductor's visible cue.
+- **TCP:** Integration × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 39.4 — Visual art
+
+- **Original:** Many projected images jointly form one moving figure via a central controller.
+- **TCP:** Integration × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 39.5 — Narrative
+
+- **Original:** Independent flashbacks combine into an actionable rescue plan through one coordinator.
+- **TCP:** Integration × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 39.6 — Architecture
+
+- **Original:** One central plant coordinates the heating capacity of many zones.
+- **TCP:** Integration × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 39.7 — Social
+
+- **Original:** A coordinator enables isolated contributions to become one collective response.
+- **TCP:** Integration × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 39.8 — Perception
+
+- **Original:** A common motor plan brings multiple movements into one action.
+- **TCP:** Integration × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 39.9 — Computation
+
+- **Original:** A central scheduler coordinates separate processes into one runnable job.
+- **TCP:** Integration × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 39 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 40 — Role array
+
+#### 40.1 — Nature
+
+- **Original:** A mature leaf exhibits epidermis, mesophyll and vascular tissues as one organised organ
+- **TCP:** Integration × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 40.2 — Mathematics
+
+- **Original:** A direct-sum decomposition gives each subspace a determinate place in the whole vector space.
+- **TCP:** Integration × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 40.3 — Music
+
+- **Original:** A string quartet arrangement assigns distinct melodic, bass, rhythmic and inner-voice roles.
+- **TCP:** Integration × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 40.4 — Visual art
+
+- **Original:** Pieces settle into a complete modular arrangement with differentiated places.
+- **TCP:** Integration × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 40.5 — Narrative
+
+- **Original:** Episodes acquire roles within a coherent full narrative arc.
+- **TCP:** Integration × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 40.6 — Architecture
+
+- **Original:** A building acquires a definite array of rooms and service cores.
+- **TCP:** Integration × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 40.7 — Social
+
+- **Original:** A community establishes determinate roles across its members.
+- **TCP:** Integration × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 40.8 — Perception
+
+- **Original:** Contour fragments acquire roles in a completed perceptual figure.
+- **TCP:** Integration × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 40.9 — Computation
+
+- **Original:** Components acquire defined roles across an application architecture.
+- **TCP:** Integration × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 40 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 41 — Mutual-support structure
+
+#### 41.1 — Nature
+
+- **Original:** A coral reef framework resists waves through interlocking carbonate structures and cementation
+- **TCP:** Integration × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 41.2 — Mathematics
+
+- **Original:** Compatible overlapping constraints define one global structure held by their consistency conditions.
+- **TCP:** Integration × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 41.3 — Music
+
+- **Original:** A polyphonic texture becomes coherent through mutual voice-leading constraints across every voice.
+- **TCP:** Integration × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 41.4 — Visual art
+
+- **Original:** Interlaced strips become a coherent woven image through mutual tension.
+- **TCP:** Integration × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 41.5 — Narrative
+
+- **Original:** Characters' mutual obligations constitute the story's social whole.
+- **TCP:** Integration × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 41.6 — Architecture
+
+- **Original:** A reciprocal timber frame holds through mutual member support.
+- **TCP:** Integration × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 41.7 — Social
+
+- **Original:** A household remains viable through reciprocal care and support.
+- **TCP:** Integration × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 41.8 — Perception
+
+- **Original:** Interdependent visual features support a coherent object perception.
+- **TCP:** Integration × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 41.9 — Computation
+
+- **Original:** A replicated system's coherence depends on mutual consistency constraints.
+- **TCP:** Integration × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 41 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 42 — Role activation
+
+#### 42.1 — Nature
+
+- **Original:** A termite colony ventilates a mound through architecture and collective behaviour
+- **TCP:** Integration × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 42.2 — Mathematics
+
+- **Original:** A system of coupled equations determines a jointly executable update, not merely a list of parts.
+- **TCP:** Integration × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 42.3 — Music
+
+- **Original:** A small chamber ensemble executes a passage that no single instrument can realise alone.
+- **TCP:** Integration × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 42.4 — Visual art
+
+- **Original:** Distributed light modules carry out a choreographed visual sequence together.
+- **TCP:** Integration × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 42.5 — Narrative
+
+- **Original:** The ensemble can execute a plan only through complementary contributions.
+- **TCP:** Integration × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 42.6 — Architecture
+
+- **Original:** Different service systems work as one building-wide operational ensemble.
+- **TCP:** Integration × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 42.7 — Social
+
+- **Original:** A rescue group can accomplish a task through complementary roles.
+- **TCP:** Integration × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 42.8 — Perception
+
+- **Original:** Vision and touch jointly guide a practical task.
+- **TCP:** Integration × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 42.9 — Computation
+
+- **Original:** Distributed workers jointly execute one service through complementary tasks.
+- **TCP:** Integration × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 42 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 43 — Self-maintaining equilibrium
+
+#### 43.1 — Nature
+
+- **Original:** Two formerly separate lava lobes coalesce into one continuous cooled flow field
+- **TCP:** Integration × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 43.2 — Mathematics
+
+- **Original:** A quotient construction produces one defined structure after representatives cease deciding membership.
+- **TCP:** Integration × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 43.3 — Music
+
+- **Original:** A mixed-genre ensemble forms a determinate unified composition after rigid genre labels cease restricting membership.
+- **TCP:** Integration × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 43.4 — Visual art
+
+- **Original:** Separate panels form one collage after borders formerly dictating their grouping lose authority.
+- **TCP:** Integration × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 43.5 — Narrative
+
+- **Original:** Formerly divided storylines acquire one definite shared world.
+- **TCP:** Integration × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 43.6 — Architecture
+
+- **Original:** Previously partitioned rooms form one identifiable shared hall.
+- **TCP:** Integration × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 43.7 — Social
+
+- **Original:** Separated neighbourhood groups form one organisation beyond inherited boundaries.
+- **TCP:** Integration × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 43.8 — Perception
+
+- **Original:** Formerly divided sensory streams become one identifiable event.
+- **TCP:** Integration × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 43.9 — Computation
+
+- **Original:** Formerly isolated services become one deployable system beyond their silo boundaries.
+- **TCP:** Integration × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 43 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 44 — Sustained equilibrium
+
+#### 44.1 — Nature
+
+- **Original:** Two plant root systems form a natural root graft supporting shared transport
+- **TCP:** Integration × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 44.2 — Mathematics
+
+- **Original:** Locally defined functions glue to a global function when overlaps agree, regardless of chart boundaries.
+- **TCP:** Integration × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 44.3 — Music
+
+- **Original:** Musicians from separate ensembles establish a shared form through mutually supporting phrases despite former group boundaries.
+- **TCP:** Integration × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 44.4 — Visual art
+
+- **Original:** Previously separated pieces become one fabric through cross-boundary weaving.
+- **TCP:** Integration × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 44.5 — Narrative
+
+- **Original:** Former antagonists constitute one group through real reciprocal protection.
+- **TCP:** Integration × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 44.6 — Architecture
+
+- **Original:** Two structures become one through real bracing that crosses old divisions.
+- **TCP:** Integration × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 44.7 — Social
+
+- **Original:** A former division no longer controls membership because cross-group support holds.
+- **TCP:** Integration × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 44.8 — Perception
+
+- **Original:** Cross-modal temporal correspondence holds a unified percept beyond modality division.
+- **TCP:** Integration × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 44.9 — Computation
+
+- **Original:** Cross-service contracts sustain one application despite old namespace divisions.
+- **TCP:** Integration × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 44 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 45 — Convergent whole
+
+#### 45.1 — Nature
+
+- **Original:** Two merging wildfire fronts become one propagating fire perimeter
+- **TCP:** Integration × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 45.2 — Mathematics
+
+- **Original:** Local contributions sum into one global integral independent of the arbitrary subdivision chosen.
+- **TCP:** Integration × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 45.3 — Music
+
+- **Original:** Two formerly competing sections become able to deliver a single unbroken performance after control of entrances becomes shared.
+- **TCP:** Integration × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 45.4 — Visual art
+
+- **Original:** Independent brushes jointly execute one mural without exclusive territorial sections.
+- **TCP:** Integration × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 45.5 — Narrative
+
+- **Original:** Rival teams act jointly after their territorial command claims cease to govern.
+- **TCP:** Integration × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 45.6 — Architecture
+
+- **Original:** Formerly rival building services run as an integrated energy system without exclusive controls.
+- **TCP:** Integration × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 45.7 — Social
+
+- **Original:** Formerly divided volunteers jointly execute a response without separate command claims.
+- **TCP:** Integration × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 45.8 — Perception
+
+- **Original:** Joint sensorimotor control operates without isolated modality vetoes.
+- **TCP:** Integration × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 45.9 — Computation
+
+- **Original:** The application executes a workflow without departmental service ownership deciding every step.
+- **TCP:** Integration × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 45 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+## Settlement
+
+### 46 — Settled alternative
+
+#### 46.1 — Nature
+
+- **Original:** A bistable chemical reaction locally switches to one stable colour state
+- **TCP:** Settlement × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 46.2 — Mathematics
+
+- **Original:** A proof establishes one definite theorem, discharging the target proposition's proof obligation.
+- **TCP:** Settlement × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 46.3 — Music
+
+- **Original:** A tonal phrase arrives at a locally definitive closing tonic in a stipulated idiom.
+- **TCP:** Settlement × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 46.4 — Visual art
+
+- **Original:** A disputed focal colour is finally fixed by a selected pigment swatch.
+- **TCP:** Settlement × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 46.5 — Narrative
+
+- **Original:** A mystery's decisive identity is established.
+- **TCP:** Settlement × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 46.6 — Architecture
+
+- **Original:** One site choice finally discharges the unresolved location decision.
+- **TCP:** Settlement × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 46.7 — Social
+
+- **Original:** One unresolved invitation receives a definitive answer.
+- **TCP:** Settlement × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 46.8 — Perception
+
+- **Original:** An ambiguous percept settles on one interpretation for the present task.
+- **TCP:** Settlement × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 46.9 — Computation
+
+- **Original:** A theorem prover closes one exact goal with a proof term.
+- **TCP:** Settlement × Focal × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 46 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 47 — Unified settlement
+
+#### 47.1 — Nature
+
+- **Original:** A lock-and-key-like enzyme complex relaxes into a stable substrate-bound conformation
+- **TCP:** Settlement × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 47.2 — Mathematics
+
+- **Original:** A solution satisfies the exact boundary condition that constitutes admissibility.
+- **TCP:** Settlement × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 47.3 — Music
+
+- **Original:** A held dissonance resolves into a stable interval under the voice-leading conditions of the phrase.
+- **TCP:** Settlement × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 47.4 — Visual art
+
+- **Original:** A restoration decision closes under an agreed reference photograph.
+- **TCP:** Settlement × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 47.5 — Narrative
+
+- **Original:** The dispute ends under the terms of a clearly specified oath.
+- **TCP:** Settlement × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 47.6 — Architecture
+
+- **Original:** A facade design qualifies as approved under an exact conservation constraint.
+- **TCP:** Settlement × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 47.7 — Social
+
+- **Original:** A dispute is settled under explicit mutually accepted terms.
+- **TCP:** Settlement × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 47.8 — Perception
+
+- **Original:** A recognition decision meets an explicitly set confidence criterion.
+- **TCP:** Settlement × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 47.9 — Computation
+
+- **Original:** An API transaction commits under a specified validity predicate.
+- **TCP:** Settlement × Focal × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 47 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 48 — Path completion
+
+#### 48.1 — Nature
+
+- **Original:** A neuron commits to and propagates an all-or-none action potential
+- **TCP:** Settlement × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 48.2 — Mathematics
+
+- **Original:** An algorithm returns a verified witness and terminates on the specified instance.
+- **TCP:** Settlement × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 48.3 — Music
+
+- **Original:** An ensemble receives and executes a final cue that determines its cut-off together.
+- **TCP:** Settlement × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 48.4 — Visual art
+
+- **Original:** A decisive final brushstroke resolves the previously open compositional choice.
+- **TCP:** Settlement × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 48.5 — Narrative
+
+- **Original:** A final instruction determines the character's next action.
+- **TCP:** Settlement × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 48.6 — Architecture
+
+- **Original:** A final route selection determines how construction proceeds.
+- **TCP:** Settlement × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 48.7 — Social
+
+- **Original:** A decision ends the need to choose the next step.
+- **TCP:** Settlement × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 48.8 — Perception
+
+- **Original:** An orienting search ends when the actual target is reached.
+- **TCP:** Settlement × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 48.9 — Computation
+
+- **Original:** A compiler picks a final code path for a resolved dispatch.
+- **TCP:** Settlement × Focal × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 48 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 49 — Recurrence settlement
+
+#### 49.1 — Nature
+
+- **Original:** An annual leaf-fall and regrowth cycle reaches a repeatable seasonal regime
+- **TCP:** Settlement × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 49.2 — Mathematics
+
+- **Original:** A finite case split proves a proposition in every required branch.
+- **TCP:** Settlement × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 49.3 — Music
+
+- **Original:** A multi-part cyclic song returns to a prepared refrain after each of several verses, completing its designed cycle.
+- **TCP:** Settlement × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 49.4 — Visual art
+
+- **Original:** Every section of a multi-panel work receives its required finishing decision.
+- **TCP:** Settlement × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 49.5 — Narrative
+
+- **Original:** All outstanding strands in an ensemble mystery receive adequate answers.
+- **TCP:** Settlement × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 49.6 — Architecture
+
+- **Original:** All necessary zoning cases are resolved in one coherent site plan.
+- **TCP:** Settlement × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 49.7 — Social
+
+- **Original:** Outstanding commitments across a group are accounted for.
+- **TCP:** Settlement × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 49.8 — Perception
+
+- **Original:** All target locations in a visual search are accounted for.
+- **TCP:** Settlement × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 49.9 — Computation
+
+- **Original:** All required subgoals are discharged in a proof tree.
+- **TCP:** Settlement × Distributed × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 49 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 50 — Condition-bound settlement
+
+#### 50.1 — Nature
+
+- **Original:** A snowpack stabilises on a slope only below a stress-to-strength failure condition
+- **TCP:** Settlement × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 50.2 — Mathematics
+
+- **Original:** A system of constraints is jointly satisfiable under a common model.
+- **TCP:** Settlement × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 50.3 — Music
+
+- **Original:** A piece's closure is established only if a specific concluding harmonic and rhythmic condition is met across voices.
+- **TCP:** Settlement × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 50.4 — Visual art
+
+- **Original:** A joint restoration closes when cross-panel colour tolerances all agree.
+- **TCP:** Settlement × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 50.5 — Narrative
+
+- **Original:** The rivals' settlement depends on their mutual recognition of what is owed.
+- **TCP:** Settlement × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 50.6 — Architecture
+
+- **Original:** A negotiated land-use settlement holds through the owners' mutual agreement.
+- **TCP:** Settlement × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 50.7 — Social
+
+- **Original:** The group closes a disagreement through mutual recognition of obligations.
+- **TCP:** Settlement × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 50.8 — Perception
+
+- **Original:** Two observers agree on a percept under a shared operational criterion.
+- **TCP:** Settlement × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 50.9 — Computation
+
+- **Original:** Consensus agents accept a common committed value under the protocol's quorum condition.
+- **TCP:** Settlement × Distributed × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 50 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 51 — Case settlement
+
+#### 51.1 — Nature
+
+- **Original:** A microbial immune defence repertoire neutralises several phage variants in a defined environment
+- **TCP:** Settlement × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 51.2 — Mathematics
+
+- **Original:** A total algorithm's proof provides an executable outcome for every permitted input.
+- **TCP:** Settlement × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 51.3 — Music
+
+- **Original:** A scored ensemble finale resolves all necessary cue choices in an executable sequence, from ritardando through cutoff.
+- **TCP:** Settlement × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 51.4 — Visual art
+
+- **Original:** A production score specifies executable instructions for each part of a kinetic sculpture.
+- **TCP:** Settlement × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 51.5 — Narrative
+
+- **Original:** A step-by-step plan closes every remaining procedural choice in an escape story.
+- **TCP:** Settlement × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 51.6 — Architecture
+
+- **Original:** The project sequence specifies all necessary dependent stages for execution.
+- **TCP:** Settlement × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 51.7 — Social
+
+- **Original:** A shared action plan removes undecided handoffs across the undertaking.
+- **TCP:** Settlement × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 51.8 — Perception
+
+- **Original:** A scanning procedure specifies how remaining targets will be inspected.
+- **TCP:** Settlement × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 51.9 — Computation
+
+- **Original:** A workflow engine holds executable instructions across all required stages.
+- **TCP:** Settlement × Distributed × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 51 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 52 — Transformation release
+
+#### 52.1 — Nature
+
+- **Original:** A cooled igneous intrusion retains its new rock identity despite residual thermal stresses
+- **TCP:** Settlement × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 52.2 — Mathematics
+
+- **Original:** A terminating confluent rewriting system yields one normal form despite different reduction paths.
+- **TCP:** Settlement × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 52.3 — Music
+
+- **Original:** A piece closes despite a remaining non-tonic colour tone that no longer obliges a further phrase.
+- **TCP:** Settlement × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 52.4 — Visual art
+
+- **Original:** A work is declared complete despite minor variations no longer counted as defects.
+- **TCP:** Settlement × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 52.5 — Narrative
+
+- **Original:** An objection remains but no longer requires the court to reopen its judgment.
+- **TCP:** Settlement × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 52.6 — Architecture
+
+- **Original:** Minor finish objections stop blocking handover after the stated acceptance condition is met.
+- **TCP:** Settlement × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 52.7 — Social
+
+- **Original:** Residual dissent no longer requires another vote under accepted rules.
+- **TCP:** Settlement × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 52.8 — Perception
+
+- **Original:** Residual visual uncertainty ceases requiring renewed search under a stopping rule.
+- **TCP:** Settlement × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 52.9 — Computation
+
+- **Original:** Remaining warnings no longer block release once formally designated nonblocking.
+- **TCP:** Settlement × Release × Standing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 52 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 53 — Retrospective settlement
+
+#### 53.1 — Nature
+
+- **Original:** A reversible chemical reaction reaches dynamic equilibrium under fixed conditions
+- **TCP:** Settlement × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 53.2 — Mathematics
+
+- **Original:** A conservation law closes an apparent discrepancy by accounting for all terms in the balance.
+- **TCP:** Settlement × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 53.3 — Music
+
+- **Original:** A surprising ending becomes coherent when an earlier motif returns in an altered harmonic role.
+- **TCP:** Settlement × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 53.4 — Visual art
+
+- **Original:** Competing restorers settle the account by a shared material-standard test.
+- **TCP:** Settlement × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 53.5 — Narrative
+
+- **Original:** A late revelation explains the earlier events and discharges the demand for an account.
+- **TCP:** Settlement × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 53.6 — Architecture
+
+- **Original:** Accounts for construction variation are reconciled and no further payment claim remains.
+- **TCP:** Settlement × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 53.7 — Social
+
+- **Original:** An acknowledged exchange of obligations settles what remains owed.
+- **TCP:** Settlement × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 53.8 — Perception
+
+- **Original:** A contextual explanation resolves why an earlier percept was misleading.
+- **TCP:** Settlement × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 53.9 — Computation
+
+- **Original:** An audit trail explains and discharges a previously unresolved mismatch.
+- **TCP:** Settlement × Release × Bearing
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 53 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
+### 54 — Continuation discharge
+
+#### 54.1 — Nature
+
+- **Original:** A river that has fully bypassed a landslide dam continues without requiring renewed overtopping or breach
+- **TCP:** Settlement × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 54.2 — Mathematics
+
+- **Original:** A verified terminating procedure can proceed without revisiting a discharged proof obligation.
+- **TCP:** Settlement × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 54.3 — Music
+
+- **Original:** A free-improvisation group reaches a collective final silence and does not need a further cue to reopen the piece.
+- **TCP:** Settlement × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 54.4 — Visual art
+
+- **Original:** The exhibition can open without reopening already discharged installation decisions.
+- **TCP:** Settlement × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 54.5 — Narrative
+
+- **Original:** The characters can proceed without renewed inquiry into an already resolved secret.
+- **TCP:** Settlement × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 54.6 — Architecture
+
+- **Original:** Occupancy can proceed without reopening the concluded inspection issue.
+- **TCP:** Settlement × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 54.7 — Social
+
+- **Original:** Participants can continue together without compulsory reopening of the resolved issue.
+- **TCP:** Settlement × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 54.8 — Perception
+
+- **Original:** Action proceeds without reopening an already adequate perceptual choice.
+- **TCP:** Settlement × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### 54.9 — Computation
+
+- **Original:** A process advances without reopening a previously completed transaction.
+- **TCP:** Settlement × Release × Efficacy
+- **X:** [pending]
+- **Y:** [pending]
+- **X → Y:** [pending]
+- **Operative Centre:** [pending]
+- **Underlined sentence:** [pending]
+- **Candidate invariant breath:** [pending]
+- **Review / uncertainty:** [pending]
+
+#### Cell 54 — Nine-breath comparison
+
+- **Nine extracted breaths:** [pending]
+- **Shared structural movement:** [pending]
+- **Differences / missing evidence:** [pending]
+- **Consolidated recognition:** [pending]
+
+---
+
