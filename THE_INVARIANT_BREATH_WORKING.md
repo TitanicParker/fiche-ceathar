@@ -1,6 +1,6 @@
 # The Invariant Breath — Working Atlas
 
-Status: 54/486 examined; 6/54 comparative studies completed.
+Status: 108/486 examined; 12/54 comparative studies completed.
 
 Source: [Selected Atlas](THE_54_BEST_EXAMPLES_01-54.md), blob 745d576ac7543d9c9398a383e204947ee7709b96. Canonical reference: [The 54](THE_54_CONTROL.md).
 
@@ -252,116 +252,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** Freezing front at the critical ice-nucleation event in supercooled water
 - **TCP:** Differentiation × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Supercooled water without initiated freezing
+- **Y:** A decisive nucleation event initiating a freezing front
+- **X → Y:** Supercooled water without initiated freezing → A decisive nucleation event initiating a freezing front
+- **Operative Centre:** A critical distinction becomes operative as the onset of freezing.
+- **Underlined sentence:** <u>Freezing front at the critical ice-nucleation event</u> in supercooled water
+- **Candidate invariant breath:** Freezing front at the critical ice-nucleation event
+- **Review / uncertainty:** Fragment rather than complete sentence; continuation is inferred.
 
 #### 03.2 — Mathematics
 
 - **Original:** A discriminant changes sign, distinguishing real-root regimes of a quadratic.
 - **TCP:** Differentiation × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Undifferentiated root regimes
+- **Y:** Sign-determined root regimes
+- **X → Y:** Undifferentiated root regimes → Sign-determined root regimes
+- **Operative Centre:** The sign distinction determines which root regime applies.
+- **Underlined sentence:** A <u>discriminant changes sign, distinguishing real-root regimes</u> of a quadratic.
+- **Candidate invariant breath:** discriminant changes sign, distinguishing real-root regimes
+- **Review / uncertainty:** The efficacy is mathematical classification, not a physical effect.
 
 #### 03.3 — Music
 
 - **Original:** A rising pitch crosses a programmed pitch threshold and triggers a new synthesiser register.
 - **TCP:** Differentiation × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Pitch below the switching threshold
+- **Y:** Pitch activating a different register
+- **X → Y:** Pitch below the switching threshold → Pitch activating a different register
+- **Operative Centre:** Crossing the decisive threshold determines the register that operates.
+- **Underlined sentence:** A rising pitch <u>crosses a programmed pitch threshold and triggers a new</u> synthesiser register.
+- **Candidate invariant breath:** crosses a programmed pitch threshold and triggers a new
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 03.4 — Visual art
 
 - **Original:** A silhouette passes the contrast threshold and is selected by a camera-based installation.
 - **TCP:** Differentiation × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Silhouette not admitted by the selection criterion
+- **Y:** Silhouette selected through crossing the criterion
+- **X → Y:** Silhouette not admitted by the selection criterion → Silhouette selected through crossing the criterion
+- **Operative Centre:** A contrast distinction becomes effective as selection.
+- **Underlined sentence:** A silhouette <u>passes the contrast threshold and is selected</u> by a camera-based installation.
+- **Candidate invariant breath:** passes the contrast threshold and is selected
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 03.5 — Narrative
 
 - **Original:** A revealed clue makes the detective choose a different suspect.
 - **TCP:** Differentiation × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Inquiry directed toward an earlier suspect
+- **Y:** Inquiry redirected by a decisive clue
+- **X → Y:** Inquiry directed toward an earlier suspect → Inquiry redirected by a decisive clue
+- **Operative Centre:** A newly available distinction determines a different investigative choice.
+- **Underlined sentence:** A <u>revealed clue makes</u> the detective <u>choose a different suspect</u>.
+- **Candidate invariant breath:** revealed clue makes … choose a different suspect
+- **Review / uncertainty:** The differentiating content of the clue is unspecified.
 
 #### 03.6 — Architecture
 
 - **Original:** A load threshold actuates a fire door's selective closure.
 - **TCP:** Differentiation × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Load not triggering closure
+- **Y:** Threshold-determined closure
+- **X → Y:** Load not triggering closure → Threshold-determined closure
+- **Operative Centre:** A decisive load distinction determines whether closure operates.
+- **Underlined sentence:** A <u>load threshold actuates</u> a fire door's <u>selective closure</u>.
+- **Candidate invariant breath:** load threshold actuates … selective closure
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 03.7 — Social
 
 - **Original:** A stated boundary determines whether a request will be accepted.
 - **TCP:** Differentiation × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Requests without an operative acceptance distinction
+- **Y:** Requests governed by the stated acceptance boundary
+- **X → Y:** Requests without an operative acceptance distinction → Requests governed by the stated acceptance boundary
+- **Operative Centre:** A boundary becomes the discriminator determining admission.
+- **Underlined sentence:** A <u>stated boundary determines whether</u> a request <u>will be accepted</u>.
+- **Candidate invariant breath:** stated boundary determines whether … will be accepted
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 03.8 — Perception
 
 - **Original:** A contrast threshold triggers a reflexive orienting response.
 - **TCP:** Differentiation × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Contrast below the response criterion
+- **Y:** Contrast eliciting orientation
+- **X → Y:** Contrast below the response criterion → Contrast eliciting orientation
+- **Operative Centre:** A decisive contrast becomes effective in determining response.
+- **Underlined sentence:** A <u>contrast threshold triggers a reflexive orienting response</u>.
+- **Candidate invariant breath:** contrast threshold triggers a reflexive orienting response
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 03.9 — Computation
 
 - **Original:** A Boolean guard selects the operative program branch.
 - **TCP:** Differentiation × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Alternative branches awaiting selection
+- **Y:** One branch selected for execution
+- **X → Y:** Alternative branches awaiting selection → One branch selected for execution
+- **Operative Centre:** A Boolean distinction determines which continuation operates.
+- **Underlined sentence:** A <u>Boolean guard selects the operative</u> program <u>branch</u>.
+- **Candidate invariant breath:** Boolean guard selects the operative … branch
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### Cell 03 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. Freezing front at the critical ice-nucleation event | 2. discriminant changes sign, distinguishing real-root regimes | 3. crosses a programmed pitch threshold and triggers a new | 4. passes the contrast threshold and is selected | 5. revealed clue makes … choose a different suspect | 6. load threshold actuates … selective closure | 7. stated boundary determines whether … will be accepted | 8. contrast threshold triggers a reflexive orienting response | 9. Boolean guard selects the operative … branch
+- **Shared structural movement:** … crosses a decisive distinction and determines what happens …
+- **Differences / missing evidence:** The Nature fragment and mathematical example differ in explicitness; the narrative clue leaves the discriminating content unstated.
+- **Consolidated recognition:** This far. A distinction is accomplished as discrimination that governs continuation. Compare 01: identification stands; 03: distinction selects or triggers. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -1325,116 +1325,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** An axillary plant meristem begins producing a new shoot branch
 - **TCP:** Opening × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A site without an emerging branch
+- **Y:** A site producing a new growth continuation
+- **X → Y:** A site without an emerging branch → A site producing a new growth continuation
+- **Operative Centre:** A focal growth site becomes operative as a new passage of growth.
+- **Underlined sentence:** An axillary plant <u>meristem begins producing a new shoot branch</u>
+- **Candidate invariant breath:** meristem begins producing a new shoot branch
+- **Review / uncertainty:** Prior constraint is implicit; branching alone does not establish a former bottleneck.
 
 #### 12.2 — Mathematics
 
 - **Original:** A narrow feasible bottleneck becomes traversable when its constraint is relaxed.
 - **TCP:** Opening × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A constrained passage not practically traversable
+- **Y:** A passage capable of traversal
+- **X → Y:** A constrained passage not practically traversable → A passage capable of traversal
+- **Operative Centre:** The bottleneck becomes passable in practice.
+- **Underlined sentence:** A <u>narrow feasible bottleneck becomes traversable</u> when its constraint is relaxed.
+- **Candidate invariant breath:** narrow feasible bottleneck becomes traversable
+- **Review / uncertainty:** Relaxation invites a Release reading; focus is the acquired traversability.
 
 #### 12.3 — Music
 
 - **Original:** A player learns the crossing technique needed to execute a previously blocked rapid shift on a violin.
 - **TCP:** Opening × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A rapid shift the player cannot execute
+- **Y:** A rapid shift now executable through technique
+- **X → Y:** A rapid shift the player cannot execute → A rapid shift now executable through technique
+- **Operative Centre:** A decisive technical impediment becomes a practically passable movement.
+- **Underlined sentence:** A player <u>learns the crossing technique needed to execute a previously blocked rapid shift</u> on a violin.
+- **Candidate invariant breath:** learns the crossing technique needed to execute a previously blocked rapid shift
+- **Review / uncertainty:** The sentence states learning the needed technique, not an actual successful performance.
 
 #### 12.4 — Visual art
 
 - **Original:** Changing a single occluding plane makes light pass through an otherwise blocked opening.
 - **TCP:** Opening × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A blocked light passage
+- **Y:** Light passing through the opening
+- **X → Y:** A blocked light passage → Light passing through the opening
+- **Operative Centre:** A focal obstruction is altered so passage becomes effective.
+- **Underlined sentence:** <u>Changing a single occluding plane makes light pass through an otherwise blocked opening</u>.
+- **Candidate invariant breath:** Changing a single occluding plane makes light pass through an otherwise blocked opening
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 12.5 — Narrative
 
 - **Original:** A single coded phrase opens a practical route through a sealed archive.
 - **TCP:** Opening × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An archive inaccessible in practice
+- **Y:** A route made practically available by a phrase
+- **X → Y:** An archive inaccessible in practice → A route made practically available by a phrase
+- **Operative Centre:** One decisive entry enables practical passage.
+- **Underlined sentence:** A <u>single coded phrase opens a practical route through</u> a sealed archive.
+- **Candidate invariant breath:** single coded phrase opens a practical route through
+- **Review / uncertainty:** Actual traversal is not stated.
 
 #### 12.6 — Architecture
 
 - **Original:** A bottleneck is made traversable by the users it had excluded.
 - **TCP:** Opening × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Users unable to pass the bottleneck
+- **Y:** Previously excluded users able to traverse it
+- **X → Y:** Users unable to pass the bottleneck → Previously excluded users able to traverse it
+- **Operative Centre:** The focal impediment becomes passable for those formerly excluded.
+- **Underlined sentence:** A <u>bottleneck is made traversable by the users it had excluded</u>.
+- **Candidate invariant breath:** bottleneck is made traversable by the users it had excluded
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 12.7 — Social
 
 - **Original:** A previously excluded guest becomes able to join a gathering.
 - **TCP:** Opening × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A guest unable to participate
+- **Y:** A guest able to participate
+- **X → Y:** A guest unable to participate → A guest able to participate
+- **Operative Centre:** A previously blocked avenue of participation becomes practically available.
+- **Underlined sentence:** A <u>previously excluded</u> guest <u>becomes able to join</u> a gathering.
+- **Candidate invariant breath:** previously excluded … becomes able to join
+- **Review / uncertainty:** The focal admission point is implicit.
 
 #### 12.8 — Perception
 
 - **Original:** A narrow visual bottleneck becomes traversable by pursuit.
 - **TCP:** Opening × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Visual pursuit impeded at a narrow passage
+- **Y:** Pursuit able to traverse that passage
+- **X → Y:** Visual pursuit impeded at a narrow passage → Pursuit able to traverse that passage
+- **Operative Centre:** A focal visual impediment becomes passable in pursuit.
+- **Underlined sentence:** A <u>narrow visual bottleneck becomes traversable by pursuit</u>.
+- **Candidate invariant breath:** narrow visual bottleneck becomes traversable by pursuit
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 12.9 — Computation
 
 - **Original:** A fixed gateway begins passing requests successfully.
 - **TCP:** Opening × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Requests unable to pass a gateway
+- **Y:** Requests successfully passing the gateway
+- **X → Y:** Requests unable to pass a gateway → Requests successfully passing the gateway
+- **Operative Centre:** A decisive gateway becomes operative as a passage.
+- **Underlined sentence:** A <u>fixed gateway begins passing requests successfully</u>.
+- **Candidate invariant breath:** fixed gateway begins passing requests successfully
+- **Review / uncertainty:** Repair is a rival emphasis; the reading foregrounds passage.
 
 #### Cell 12 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. meristem begins producing a new shoot branch | 2. narrow feasible bottleneck becomes traversable | 3. learns the crossing technique needed to execute a previously blocked rapid shift | 4. Changing a single occluding plane makes light pass through an otherwise blocked opening | 5. single coded phrase opens a practical route through | 6. bottleneck is made traversable by the users it had excluded | 7. previously excluded … becomes able to join | 8. narrow visual bottleneck becomes traversable by pursuit | 9. fixed gateway begins passing requests successfully
+- **Shared structural movement:** … what blocked passage becomes practically traversable …
+- **Differences / missing evidence:** Some examples state new capacity rather than actual passage; Nature leaves the former impediment implicit, and gateway repair invites a Repair reading.
+- **Consolidated recognition:** More ways open. The opening is accomplished as the ability to get through. Compare 10: a way stands available; 12: passage becomes practicable. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -2398,116 +2398,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** A Venus flytrap's trigger hair initiates an electrical response that can cause trap closure
 - **TCP:** Relating × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Stimulation without initiated response
+- **Y:** Stimulation taken up as an electrical response
+- **X → Y:** Stimulation without initiated response → Stimulation taken up as an electrical response
+- **Operative Centre:** Contact at a responsive locus becomes effective as an initiated response.
+- **Underlined sentence:** A Venus flytrap's <u>trigger hair initiates an electrical response that can cause trap closure</u>
+- **Candidate invariant breath:** trigger hair initiates an electrical response that can cause trap closure
+- **Review / uncertainty:** Closure is possible, not asserted as accomplished.
 
 #### 21.2 — Mathematics
 
 - **Original:** A function evaluation produces its specified output, rather than merely being defined.
 - **TCP:** Relating × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A defined correspondence not yet evaluated
+- **Y:** A correspondence realised in its output
+- **X → Y:** A defined correspondence not yet evaluated → A correspondence realised in its output
+- **Operative Centre:** The specified bearing becomes effective in producing its response.
+- **Underlined sentence:** A <u>function evaluation produces its specified output, rather than merely being defined</u>.
+- **Candidate invariant breath:** function evaluation produces its specified output, rather than merely being defined
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 21.3 — Music
 
 - **Original:** A caller plays a short phrase and a second musician answers with a definite response motif.
 - **TCP:** Relating × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A musical call awaiting uptake
+- **Y:** A musical call answered in a motif
+- **X → Y:** A musical call awaiting uptake → A musical call answered in a motif
+- **Operative Centre:** A musical bearing is consummated through a definite answer.
+- **Underlined sentence:** A caller <u>plays a short phrase</u> and a second musician <u>answers with a definite response motif</u>.
+- **Candidate invariant breath:** plays a short phrase … answers with a definite response motif
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 21.4 — Visual art
 
 - **Original:** A touch on one spot activates a particular projected image.
 - **TCP:** Relating × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A touch without activated projection
+- **Y:** A touch taken up as a particular projection
+- **X → Y:** A touch without activated projection → A touch taken up as a particular projection
+- **Operative Centre:** Contact at a focal locus becomes effective in its specified response.
+- **Underlined sentence:** A <u>touch on one spot activates a particular projected image</u>.
+- **Candidate invariant breath:** touch on one spot activates a particular projected image
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 21.5 — Narrative
 
 - **Original:** A cry at the door is answered by the person addressed.
 - **TCP:** Relating × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An address awaiting response
+- **Y:** An address taken up by its recipient
+- **X → Y:** An address awaiting response → An address taken up by its recipient
+- **Operative Centre:** A directed call becomes accomplished as an answer.
+- **Underlined sentence:** A <u>cry at the door is answered by the person addressed</u>.
+- **Candidate invariant breath:** cry at the door is answered by the person addressed
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 21.6 — Architecture
 
 - **Original:** A sensor at the entrance receives and answers an access request.
 - **TCP:** Relating × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An access request awaiting uptake
+- **Y:** A request answered at the entrance
+- **X → Y:** An access request awaiting uptake → A request answered at the entrance
+- **Operative Centre:** A directed request becomes effective through its reception and response.
+- **Underlined sentence:** A sensor at the entrance <u>receives and answers an access request</u>.
+- **Candidate invariant breath:** receives and answers an access request
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 21.7 — Social
 
 - **Original:** A call receives its requested acknowledgment.
 - **TCP:** Relating × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A call awaiting acknowledgment
+- **Y:** A call acknowledged
+- **X → Y:** A call awaiting acknowledgment → A call acknowledged
+- **Operative Centre:** The call's bearing is consummated in its requested response.
+- **Underlined sentence:** A <u>call receives its requested acknowledgment</u>.
+- **Candidate invariant breath:** call receives its requested acknowledgment
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 21.8 — Perception
 
 - **Original:** A sudden looming stimulus produces an orienting response.
 - **TCP:** Relating × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A stimulus not yet answered by orientation
+- **Y:** A stimulus taken up in orientation
+- **X → Y:** A stimulus not yet answered by orientation → A stimulus taken up in orientation
+- **Operative Centre:** A stimulus becomes effective through the response it elicits.
+- **Underlined sentence:** A sudden looming <u>stimulus produces an orienting response</u>.
+- **Candidate invariant breath:** stimulus produces an orienting response
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 21.9 — Computation
 
 - **Original:** A request receives an acknowledged reply.
 - **TCP:** Relating × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A request awaiting reply
+- **Y:** A request answered by an acknowledged reply
+- **X → Y:** A request awaiting reply → A request answered by an acknowledged reply
+- **Operative Centre:** The request's bearing becomes accomplished in a definite response.
+- **Underlined sentence:** A <u>request receives an acknowledged reply</u>.
+- **Candidate invariant breath:** request receives an acknowledged reply
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### Cell 21 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. trigger hair initiates an electrical response that can cause trap closure | 2. function evaluation produces its specified output, rather than merely being defined | 3. plays a short phrase … answers with a definite response motif | 4. touch on one spot activates a particular projected image | 5. cry at the door is answered by the person addressed | 6. receives and answers an access request | 7. call receives its requested acknowledgment | 8. stimulus produces an orienting response | 9. request receives an acknowledged reply
+- **Shared structural movement:** … what reaches a responsive point is taken up in an answer …
+- **Differences / missing evidence:** Nature asserts an electrical response, not necessarily closure. Some causal responses are less dialogical than others; the shared movement is uptake, not conscious reciprocity.
+- **Consolidated recognition:** Answered. The connection is consummated in response. Compare 19: a bearing stands established; 21: it becomes effective in uptake. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -3471,116 +3471,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** A damaged animal axon regrows and recovers conduction across a short lesion
 - **TCP:** Repair × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An axon with disrupted conduction
+- **Y:** An axon conducting across the repaired lesion
+- **X → Y:** An axon with disrupted conduction → An axon conducting across the repaired lesion
+- **Operative Centre:** Repair at the lesion is accomplished as recovered conduction.
+- **Underlined sentence:** A <u>damaged</u> animal axon <u>regrows and recovers conduction across a short lesion</u>
+- **Candidate invariant breath:** damaged … regrows and recovers conduction across a short lesion
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 30.2 — Mathematics
 
 - **Original:** A defective algorithmic branch is repaired and now returns a valid output.
 - **TCP:** Repair × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A branch failing to return valid output
+- **Y:** A branch returning valid output
+- **X → Y:** A branch failing to return valid output → A branch returning valid output
+- **Operative Centre:** Correction at the failing branch is accomplished as valid operation.
+- **Underlined sentence:** A <u>defective</u> algorithmic branch <u>is repaired and now returns a valid output</u>.
+- **Candidate invariant breath:** defective … is repaired and now returns a valid output
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 30.3 — Music
 
 - **Original:** A stuck piano key is repaired so a struck note reliably sounds.
 - **TCP:** Repair × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A key failing to sound its note
+- **Y:** A repaired key reliably sounding its note
+- **X → Y:** A key failing to sound its note → A repaired key reliably sounding its note
+- **Operative Centre:** Repair of the decisive fault restores the key's operation.
+- **Underlined sentence:** A <u>stuck</u> piano key <u>is repaired so a struck note reliably sounds</u>.
+- **Candidate invariant breath:** stuck … is repaired so a struck note reliably sounds
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 30.4 — Visual art
 
 - **Original:** A restored pigment layer again reflects the intended spectral band.
 - **TCP:** Repair × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A pigment layer failing its intended reflection
+- **Y:** A layer again reflecting the intended band
+- **X → Y:** A pigment layer failing its intended reflection → A layer again reflecting the intended band
+- **Operative Centre:** Restoration is accomplished as recovered optical function.
+- **Underlined sentence:** A <u>restored</u> pigment layer <u>again reflects the intended spectral band</u>.
+- **Candidate invariant breath:** restored … again reflects the intended spectral band
+- **Review / uncertainty:** The prior failure is implied by restored and again.
 
 #### 30.5 — Narrative
 
 - **Original:** A failed rescue signal is repaired and now summons help.
 - **TCP:** Repair × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A signal failing to summon help
+- **Y:** A signal effectively summoning help
+- **X → Y:** A signal failing to summon help → A signal effectively summoning help
+- **Operative Centre:** The signal's repair becomes accomplished in its restored effect.
+- **Underlined sentence:** A <u>failed</u> rescue signal <u>is repaired and now summons help</u>.
+- **Candidate invariant breath:** failed … is repaired and now summons help
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 30.6 — Architecture
 
 - **Original:** A repaired door closer again shuts the door reliably.
 - **TCP:** Repair × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A closer failing its operation
+- **Y:** A closer reliably shutting the door
+- **X → Y:** A closer failing its operation → A closer reliably shutting the door
+- **Operative Centre:** The repair stands accomplished as reliable closure.
+- **Underlined sentence:** A <u>repaired</u> door closer <u>again shuts the door reliably</u>.
+- **Candidate invariant breath:** repaired … again shuts the door reliably
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 30.7 — Social
 
 - **Original:** A broken communication channel is restored and messages receive replies.
 - **TCP:** Repair × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A channel failing communication
+- **Y:** A channel through which messages receive replies
+- **X → Y:** A channel failing communication → A channel through which messages receive replies
+- **Operative Centre:** Repair of the channel restores operative communication.
+- **Underlined sentence:** A <u>broken</u> communication channel <u>is restored and messages receive replies</u>.
+- **Candidate invariant breath:** broken … is restored and messages receive replies
+- **Review / uncertainty:** The channel is treated as the decisive functional locus.
 
 #### 30.8 — Perception
 
 - **Original:** A disrupted gaze reflex regains correct tracking.
 - **TCP:** Repair × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A reflex failing correct tracking
+- **Y:** A reflex tracking correctly again
+- **X → Y:** A reflex failing correct tracking → A reflex tracking correctly again
+- **Operative Centre:** The disrupted function becomes restored in its actual performance.
+- **Underlined sentence:** A <u>disrupted</u> gaze reflex <u>regains correct tracking</u>.
+- **Candidate invariant breath:** disrupted … regains correct tracking
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 30.9 — Computation
 
 - **Original:** A failing event handler now performs its required operation.
 - **TCP:** Repair × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A handler failing its required operation
+- **Y:** A handler performing that operation
+- **X → Y:** A handler failing its required operation → A handler performing that operation
+- **Operative Centre:** The functional fault is resolved as restored performance.
+- **Underlined sentence:** A <u>failing</u> event handler <u>now performs its required operation</u>.
+- **Candidate invariant breath:** failing … now performs its required operation
+- **Review / uncertainty:** Mechanism of correction is unstated.
 
 #### Cell 30 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. damaged … regrows and recovers conduction across a short lesion | 2. defective … is repaired and now returns a valid output | 3. stuck … is repaired so a struck note reliably sounds | 4. restored … again reflects the intended spectral band | 5. failed … is repaired and now summons help | 6. repaired … again shuts the door reliably | 7. broken … is restored and messages receive replies | 8. disrupted … regains correct tracking | 9. failing … now performs its required operation
+- **Shared structural movement:** … what failed again performs its required function …
+- **Differences / missing evidence:** The original algebraic image of load transfer is not literally spoken in all examples; restored operation is the controlling structural characteristic.
+- **Consolidated recognition:** The burden shifts. The repaired locus is accomplished as restored operation. Compare 28: the corrected determination stands; 30: the corrected locus works. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -4544,116 +4544,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** A nervous-system pacemaker region coordinates a jellyfish swim contraction
 - **TCP:** Integration × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Separate potential contractions
+- **Y:** A coordinated swimming contraction
+- **X → Y:** Separate potential contractions → A coordinated swimming contraction
+- **Operative Centre:** A coordinating centre integrates contributions into a joint swimming action.
+- **Underlined sentence:** A <u>nervous-system pacemaker region coordinates a jellyfish swim contraction</u>
+- **Candidate invariant breath:** nervous-system pacemaker region coordinates a jellyfish swim contraction
+- **Review / uncertainty:** Separate contributions are implicit.
 
 #### 39.2 — Mathematics
 
 - **Original:** Several transformations compose into a single map through one specified composition operator.
 - **TCP:** Integration × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Separate transformations
+- **Y:** One composite mapping capacity
+- **X → Y:** Separate transformations → One composite mapping capacity
+- **Operative Centre:** Distinct transformations become one executable mapping through composition.
+- **Underlined sentence:** <u>Several transformations compose into a single map through one specified composition operator</u>.
+- **Candidate invariant breath:** Several transformations compose into a single map through one specified composition operator
+- **Review / uncertainty:** The operator is a formal coordinating locus; actual evaluation is not asserted.
 
 #### 39.3 — Music
 
 - **Original:** Several percussion parts gain a unified executable downbeat through a conductor's visible cue.
 - **TCP:** Integration × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Separate percussion parts without a unified downbeat
+- **Y:** Parts able to execute one downbeat
+- **X → Y:** Separate percussion parts without a unified downbeat → Parts able to execute one downbeat
+- **Operative Centre:** A central cue integrates separate parts into a joint musical action.
+- **Underlined sentence:** <u>Several</u> percussion parts <u>gain a unified executable downbeat through a conductor's visible cue</u>.
+- **Candidate invariant breath:** Several … gain a unified executable downbeat through a conductor's visible cue
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 39.4 — Visual art
 
 - **Original:** Many projected images jointly form one moving figure via a central controller.
 - **TCP:** Integration × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Separate projections
+- **Y:** One centrally coordinated moving figure
+- **X → Y:** Separate projections → One centrally coordinated moving figure
+- **Operative Centre:** A central controller integrates projections into a joint dynamic output.
+- **Underlined sentence:** <u>Many</u> projected images <u>jointly form one moving figure via a central controller</u>.
+- **Candidate invariant breath:** Many … jointly form one moving figure via a central controller
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 39.5 — Narrative
 
 - **Original:** Independent flashbacks combine into an actionable rescue plan through one coordinator.
 - **TCP:** Integration × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Independent narrative contributions
+- **Y:** One actionable rescue plan
+- **X → Y:** Independent narrative contributions → One actionable rescue plan
+- **Operative Centre:** A coordinating locus integrates separate contributions into a capacity to act.
+- **Underlined sentence:** <u>Independent</u> flashbacks <u>combine into an actionable rescue plan through one coordinator</u>.
+- **Candidate invariant breath:** Independent … combine into an actionable rescue plan through one coordinator
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 39.6 — Architecture
 
 - **Original:** One central plant coordinates the heating capacity of many zones.
 - **TCP:** Integration × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Separate zone heating requirements
+- **Y:** Centrally coordinated heating capacity
+- **X → Y:** Separate zone heating requirements → Centrally coordinated heating capacity
+- **Operative Centre:** A central plant integrates multiple zones into one heating operation.
+- **Underlined sentence:** <u>One central</u> plant <u>coordinates the heating capacity of many zones</u>.
+- **Candidate invariant breath:** One central … coordinates the heating capacity of many zones
+- **Review / uncertainty:** Prior disunity is implicit.
 
 #### 39.7 — Social
 
 - **Original:** A coordinator enables isolated contributions to become one collective response.
 - **TCP:** Integration × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Isolated contributions
+- **Y:** One collective response made possible
+- **X → Y:** Isolated contributions → One collective response made possible
+- **Operative Centre:** A coordinating centre integrates separate contributions into joint action.
+- **Underlined sentence:** A <u>coordinator enables isolated contributions to become one collective response</u>.
+- **Candidate invariant breath:** coordinator enables isolated contributions to become one collective response
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 39.8 — Perception
 
 - **Original:** A common motor plan brings multiple movements into one action.
 - **TCP:** Integration × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Multiple movements not yet unified
+- **Y:** One coordinated action
+- **X → Y:** Multiple movements not yet unified → One coordinated action
+- **Operative Centre:** A common plan integrates separate movements into one enacted capacity.
+- **Underlined sentence:** A <u>common motor plan brings multiple movements into one action</u>.
+- **Candidate invariant breath:** common motor plan brings multiple movements into one action
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 39.9 — Computation
 
 - **Original:** A central scheduler coordinates separate processes into one runnable job.
 - **TCP:** Integration × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Separate processes
+- **Y:** One runnable coordinated job
+- **X → Y:** Separate processes → One runnable coordinated job
+- **Operative Centre:** A central scheduling locus integrates processes into a joint executable capacity.
+- **Underlined sentence:** A <u>central scheduler coordinates separate processes into one runnable job</u>.
+- **Candidate invariant breath:** central scheduler coordinates separate processes into one runnable job
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### Cell 39 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. nervous-system pacemaker region coordinates a jellyfish swim contraction | 2. Several transformations compose into a single map through one specified composition operator | 3. Several … gain a unified executable downbeat through a conductor's visible cue | 4. Many … jointly form one moving figure via a central controller | 5. Independent … combine into an actionable rescue plan through one coordinator | 6. One central … coordinates the heating capacity of many zones | 7. coordinator enables isolated contributions to become one collective response | 8. common motor plan brings multiple movements into one action | 9. central scheduler coordinates separate processes into one runnable job
+- **Shared structural movement:** … separate contributions become jointly able through one coordinating centre …
+- **Differences / missing evidence:** Several examples imply rather than narrate prior separation; mathematics speaks a composable capacity, not necessarily its execution.
+- **Consolidated recognition:** Together able. Centred unity is achieved as joint capacity. Compare 37: one whole stands organised; 39: one whole becomes able to act. Provisional examination; canonical assignments unchanged.
 
 ---
 
@@ -5617,116 +5617,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** A neuron commits to and propagates an all-or-none action potential
 - **TCP:** Settlement × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An excitation not yet committed to firing
+- **Y:** A committed propagating action potential
+- **X → Y:** An excitation not yet committed to firing → A committed propagating action potential
+- **Operative Centre:** A decisive threshold resolves the continuation as an enacted impulse.
+- **Underlined sentence:** A neuron <u>commits to and propagates an all-or-none action potential</u>
+- **Candidate invariant breath:** commits to and propagates an all-or-none action potential
+- **Review / uncertainty:** Live demand is analogical; Differentiation 03 is a plausible neighbour.
 
 #### 48.2 — Mathematics
 
 - **Original:** An algorithm returns a verified witness and terminates on the specified instance.
 - **TCP:** Settlement × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A search awaiting a verified witness
+- **Y:** A verified witness returned and search terminated
+- **X → Y:** A search awaiting a verified witness → A verified witness returned and search terminated
+- **Operative Centre:** The search demand is discharged in a verified result that ends execution.
+- **Underlined sentence:** An algorithm <u>returns a verified witness and terminates</u> on the specified instance.
+- **Candidate invariant breath:** returns a verified witness and terminates
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 48.3 — Music
 
 - **Original:** An ensemble receives and executes a final cue that determines its cut-off together.
 - **TCP:** Settlement × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Performance awaiting its cut-off
+- **Y:** A jointly executed definitive cut-off
+- **X → Y:** Performance awaiting its cut-off → A jointly executed definitive cut-off
+- **Operative Centre:** A decisive final cue discharges the demand for closure in accomplished action.
+- **Underlined sentence:** An ensemble <u>receives and executes a final cue that determines its cut-off together</u>.
+- **Candidate invariant breath:** receives and executes a final cue that determines its cut-off together
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 48.4 — Visual art
 
 - **Original:** A decisive final brushstroke resolves the previously open compositional choice.
 - **TCP:** Settlement × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An open compositional choice
+- **Y:** A choice resolved through a final executed stroke
+- **X → Y:** An open compositional choice → A choice resolved through a final executed stroke
+- **Operative Centre:** The outstanding choice is discharged in a decisive compositional act.
+- **Underlined sentence:** A <u>decisive final</u> brushstroke <u>resolves the previously open compositional choice</u>.
+- **Candidate invariant breath:** decisive final … resolves the previously open compositional choice
+- **Review / uncertainty:** The operative effect beyond the achieved determination is not explicit; 46 is a neighbour.
 
 #### 48.5 — Narrative
 
 - **Original:** A final instruction determines the character's next action.
 - **TCP:** Settlement × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An undetermined next action
+- **Y:** A next action determined by final instruction
+- **X → Y:** An undetermined next action → A next action determined by final instruction
+- **Operative Centre:** The demand for direction is discharged as a determinate continuation.
+- **Underlined sentence:** A <u>final instruction determines</u> the character's <u>next action</u>.
+- **Candidate invariant breath:** final instruction determines … next action
+- **Review / uncertainty:** Execution itself is not asserted.
 
 #### 48.6 — Architecture
 
 - **Original:** A final route selection determines how construction proceeds.
 - **TCP:** Settlement × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Construction awaiting route selection
+- **Y:** Construction with its continuation determined
+- **X → Y:** Construction awaiting route selection → Construction with its continuation determined
+- **Operative Centre:** The route decision is discharged in a determinate course of construction.
+- **Underlined sentence:** A <u>final route selection determines how</u> construction <u>proceeds</u>.
+- **Candidate invariant breath:** final route selection determines how … proceeds
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 48.7 — Social
 
 - **Original:** A decision ends the need to choose the next step.
 - **TCP:** Settlement × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Continuation awaiting choice
+- **Y:** Continuation no longer requiring that choice
+- **X → Y:** Continuation awaiting choice → Continuation no longer requiring that choice
+- **Operative Centre:** A decisive choice discharges the demand for further selection of the next step.
+- **Underlined sentence:** A <u>decision ends the need to choose the next step</u>.
+- **Candidate invariant breath:** decision ends the need to choose the next step
+- **Review / uncertainty:** Release is a neighbour; the focal decision is foregrounded.
 
 #### 48.8 — Perception
 
 - **Original:** An orienting search ends when the actual target is reached.
 - **TCP:** Settlement × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An ongoing search for a target
+- **Y:** A reached target ending the search
+- **X → Y:** An ongoing search for a target → A reached target ending the search
+- **Operative Centre:** Arrival at the target discharges the demand that sustained the search.
+- **Underlined sentence:** An <u>orienting search ends when the actual target is reached</u>.
+- **Candidate invariant breath:** orienting search ends when the actual target is reached
+- **Review / uncertainty:** The governing achievement is explicit in the selected reading.
 
 #### 48.9 — Computation
 
 - **Original:** A compiler picks a final code path for a resolved dispatch.
 - **TCP:** Settlement × Focal × Efficacy
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** Dispatch awaiting a definite executable path
+- **Y:** A final code path selected
+- **X → Y:** Dispatch awaiting a definite executable path → A final code path selected
+- **Operative Centre:** The dispatch demand is discharged as a determined executable continuation.
+- **Underlined sentence:** A compiler <u>picks a final code path for a resolved dispatch</u>.
+- **Candidate invariant breath:** picks a final code path for a resolved dispatch
+- **Review / uncertainty:** Selection is asserted, not actual execution.
 
 #### Cell 48 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. commits to and propagates an all-or-none action potential | 2. returns a verified witness and terminates | 3. receives and executes a final cue that determines its cut-off together | 4. decisive final … resolves the previously open compositional choice | 5. final instruction determines … next action | 6. final route selection determines how … proceeds | 7. decision ends the need to choose the next step | 8. orienting search ends when the actual target is reached | 9. picks a final code path for a resolved dispatch
+- **Shared structural movement:** … a decisive arrival or choice ends seeking and determines continuation …
+- **Differences / missing evidence:** Nature is analogical; Visual art may speak Standing more explicitly than Efficacy; Social admits a Release reading. Preserve these distinctions.
+- **Consolidated recognition:** Arrived. Settlement is accomplished as the end of seeking or choosing at the decisive locus, with continuation determined. Compare 46: the answer stands; 48: the resolution determines what happens. Provisional examination; canonical assignments unchanged.
 
 ---
 
