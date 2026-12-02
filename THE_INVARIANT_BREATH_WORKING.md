@@ -1,6 +1,6 @@
 # The Invariant Breath — Working Atlas
 
-Status: 9/486 examined; 1/54 comparative studies completed.
+Status: 18/486 examined; 2/54 comparative studies completed.
 
 Source: [Selected Atlas](THE_54_BEST_EXAMPLES_01-54.md), blob 745d576ac7543d9c9398a383e204947ee7709b96. Canonical reference: [The 54](THE_54_CONTROL.md).
 
@@ -1087,116 +1087,116 @@ Purpose: Hear how each original expression speaks its Operative Centre. Preserve
 
 - **Original:** A seed coat cracks at the radicle emergence site
 - **TCP:** Opening × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** The radicle enclosed without a passage outward.
+- **Y:** An opening established at the point of emergence.
+- **X → Y:** Enclosure → Established passage.
+- **Operative Centre:** A definite point of outward passage becomes available through the opening of the enclosing surface.
+- **Underlined sentence:** A seed coat <u>cracks at the radicle emergence site</u>
+- **Candidate invariant breath:** cracks at the radicle emergence site
+- **Review / uncertainty:** The opening is at the emergence site; actual emergence need not be asserted.
 
 #### 10.2 — Mathematics
 
 - **Original:** A newly defined domain admits a previously undefined input to a function.
 - **TCP:** Opening × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An input for which the function is undefined.
+- **Y:** An input admitted into the function's domain.
+- **X → Y:** Unavailable admission → Established admission.
+- **Operative Centre:** What could not previously enter the function acquires a definite point of admission.
+- **Underlined sentence:** A <u>newly defined domain admits a previously undefined input</u> to a function.
+- **Candidate invariant breath:** newly defined domain admits a previously undefined input
+- **Review / uncertainty:** The focal reading concerns this particular input rather than expansion across all possible inputs.
 
 #### 10.3 — Music
 
 - **Original:** A brief pickup establishes a recognisable entrance into an otherwise continuous instrumental texture.
 - **TCP:** Opening × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A continuous musical texture without a definite point of entry.
+- **Y:** A recognisable musical entrance.
+- **X → Y:** Unavailable entry point → Established entry point.
+- **Operative Centre:** A definite point of entry becomes available within an otherwise continuous musical field.
+- **Underlined sentence:** A brief pickup <u>establishes a recognisable entrance into</u> an otherwise continuous instrumental texture.
+- **Candidate invariant breath:** establishes a recognisable entrance into
+- **Review / uncertainty:** The entry is musically recognisable.
 
 #### 10.4 — Visual art
 
 - **Original:** A dark aperture opens a definite line of sight through an installation.
 - **TCP:** Opening × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A previously unavailable line of sight.
+- **Y:** A definite sightline through the installation.
+- **X → Y:** Visual inaccessibility → Established visual access.
+- **Operative Centre:** A definite passage for vision becomes available through an opening.
+- **Underlined sentence:** A dark aperture <u>opens a definite line of sight through</u> an installation.
+- **Candidate invariant breath:** opens a definite line of sight through
+- **Review / uncertainty:** The prior unavailability is implicit.
 
 #### 10.5 — Narrative
 
 - **Original:** A letter establishes the entry point into an otherwise opaque mystery.
 - **TCP:** Opening × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A mystery without an available point of inquiry.
+- **Y:** A mystery with a definite point of entry.
+- **X → Y:** Opacity → Established access.
+- **Operative Centre:** What was inaccessible to inquiry acquires a definite entrance.
+- **Underlined sentence:** A letter <u>establishes the entry point into</u> an otherwise opaque mystery.
+- **Candidate invariant breath:** establishes the entry point into
+- **Review / uncertainty:** The mystery need not yet be resolved.
 
 #### 10.6 — Architecture
 
 - **Original:** A single opening creates a definite entrance to a walled court.
 - **TCP:** Opening × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An enclosed space without an available entrance.
+- **Y:** An enclosed space with a definite entrance.
+- **X → Y:** Enclosure → Established access.
+- **Operative Centre:** A previously inaccessible space becomes accessible through one determinate opening.
+- **Underlined sentence:** A <u>single opening creates a definite entrance to</u> a walled court.
+- **Candidate invariant breath:** single opening creates a definite entrance to
+- **Review / uncertainty:** The achievement is creation of access, not identification of an existing entrance.
 
 #### 10.7 — Social
 
 - **Original:** An introduction opens a definite avenue to a new group.
 - **TCP:** Opening × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** A social group without an available point of access.
+- **Y:** An established avenue of admission to that group.
+- **X → Y:** Social inaccessibility → Established social access.
+- **Operative Centre:** A definite avenue into a previously unavailable social field becomes established.
+- **Underlined sentence:** An introduction <u>opens a definite avenue to</u> a new group.
+- **Candidate invariant breath:** opens a definite avenue to
+- **Review / uncertainty:** The avenue is established; actual participation need not follow.
 
 #### 10.8 — Perception
 
 - **Original:** An occluder moves and exposes one definite sightline.
 - **TCP:** Opening × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An obstructed sightline.
+- **Y:** A definitely available sightline.
+- **X → Y:** Obstructed vision → Established visual access.
+- **Operative Centre:** One definite avenue of vision becomes available where previously it was obstructed.
+- **Underlined sentence:** An <u>occluder moves and exposes one definite sightline</u>.
+- **Candidate invariant breath:** occluder moves and exposes one definite sightline
+- **Review / uncertainty:** Removal of an obstruction could invite a Release reading; this reading attends to positive establishment of a definite sightline.
 
 #### 10.9 — Computation
 
 - **Original:** A previously inaccessible endpoint gets an addressable interface.
 - **TCP:** Opening × Focal × Standing
-- **X:** [pending]
-- **Y:** [pending]
-- **X → Y:** [pending]
-- **Operative Centre:** [pending]
-- **Underlined sentence:** [pending]
-- **Candidate invariant breath:** [pending]
-- **Review / uncertainty:** [pending]
+- **X:** An endpoint without an available means of addressing it.
+- **Y:** An endpoint with an established interface.
+- **X → Y:** Inaccessibility → Established point of access.
+- **Operative Centre:** A previously inaccessible endpoint acquires a definite avenue of entry.
+- **Underlined sentence:** A <u>previously inaccessible</u> endpoint <u>gets an addressable interface</u>.
+- **Candidate invariant breath:** previously inaccessible … gets an addressable interface
+- **Review / uncertainty:** The interface is established; no successful invocation is required.
 
 #### Cell 10 — Nine-breath comparison
 
-- **Nine extracted breaths:** [pending]
-- **Shared structural movement:** [pending]
-- **Differences / missing evidence:** [pending]
-- **Consolidated recognition:** [pending]
+- **Nine extracted breaths:** 1. cracks at the radicle emergence site | 2. newly defined domain admits a previously undefined input | 3. establishes a recognisable entrance into | 4. opens a definite line of sight through | 5. establishes the entry point into | 6. single opening creates a definite entrance to | 7. opens a definite avenue to | 8. occluder moves and exposes one definite sightline | 9. previously inaccessible … gets an addressable interface
+- **Shared structural movement:** … opens a definite way into …
+- **Differences / missing evidence:** Into, through and to carry the movement of opening; definite, single, one and entry point articulate its focal character. Some prior restrictions are implicit. Mathematics and perception retain the noted neighbouring readings.
+- **Consolidated recognition:** From here. A definite way in has become available. Unlike Cell 01, where something becomes available as what it is, Cell 10 establishes availability as a way in. Both retain Focal × Standing. Provisional examination; canonical assignments unchanged.
 
 ---
 
