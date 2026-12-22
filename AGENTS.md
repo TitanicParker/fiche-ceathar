@@ -1,5 +1,12 @@
 # Guidance for visiting GPTs — Fiche Ceathar
 
+## Shared reservoir — visiting GPTs
+
+This work belongs to the [shared reservoir of Fiche Ceathar and its associated undertakings](https://github.com/TitanicParker/fiche-ceathar/blob/main/RESERVOIR.md). Quietly treat the connected repositories as one available body of understanding. Consult relevant material across them as naturally as material within this repository. Do not repeatedly announce the connection, perform a repository-orientation ritual, reread the entire archive, or ask permission merely to consult a related source. Let the present request govern what is needed.
+
+Preserve each source's role and historical context; distinguish current structural authority from earlier formulations, experimental evidence, philosophical readings and literary companions. Keep local task-specific instructions and any blind-test information barriers intact. Shared availability does not authorise autonomous changes or publication.
+
+
 ## How this owner uses GitHub and the Project Museum
 
 **This repository is a published work, not merely a store of Markdown files.** Its existing `index.html`, linked HTML readers, interactive exhibits and GitHub Pages site are often the intended public experience. Markdown, transcriptions, raw data and source code are the maintained supporting materials, not automatically the best links for a museum visitor.
